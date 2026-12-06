@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIM Career Radar — Vacantes Arquitectura &amp; BIM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">BIM</div>
+        <div>
+          <h1>BIM Career Radar</h1>
+          <p class="subtitle">
+            Juan David Leguizamón Vásquez &bull; Arquitecto &amp; Modelador BIM &bull; Filtro: &le; 3 años exp.
+          </p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span id="lastRunBadge" class="last-run-badge">Sin rastreo previo</span>
+        <button id="btnScrape" class="btn btn-primary" type="button">
+          <span class="btn-spinner" id="scrapeSpinner" hidden></span>
+          <span id="btnScrapeText">Actualizar vacantes ahora</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Live background scrape banner -->
+    <section id="scrapeBanner" class="scrape-banner" hidden>
+      <div class="scrape-banner-left">
+        <span class="pulse-dot"></span>
+        <div>
+          <strong id="scrapeStage">Rastreando vacantes en segundo plano...</strong>
+          <div id="scrapeDetail" class="scrape-detail">Conectando con portales públicos...</div>
+        </div>
+      </div>
+      <div class="scrape-metrics">
+        <span>Escaneadas: <strong id="scrapeScanned">0</strong></span>
+        <span>Aceptadas: <strong id="scrapeSaved">0</strong></span>
+      </div>
+    </section>
+
+    <!-- KPI Cards -->
+    <section class="stats-grid" aria-label="Resumen de vacantes">
+      <div class="stat-card">
+        <span class="stat-label">Vacantes activas</span>
+        <span class="stat-value" id="statTotal">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Remotas</span>
+        <span class="stat-value stat-blue" id="statRemotas">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Guardadas</span>
+        <span class="stat-value stat-amber" id="statGuardadas">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Postuladas</span>
+        <span class="stat-value stat-green" id="statPostuladas">0</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Afinidad promedio</span>
+        <span class="stat-value" id="statAvgAff">0%</span>
+      </div>
+    </section>
+
+    <!-- Status Tabs -->
+    <nav class="status-tabs" aria-label="Filtrar por estado">
+      <button class="tab-btn active" data-status="">Todas activas</button>
+      <button class="tab-btn" data-status="nuevo">Nuevas <span class="tab-count" id="tabNuevas">0</span></button>
+      <button class="tab-btn" data-status="guardado">Guardadas <span class="tab-count" id="tabGuardadas">0</span></button>
+      <button class="tab-btn" data-status="postulado">Postuladas <span class="tab-count" id="tabPostuladas">0</span></button>
+      <button class="tab-btn" data-status="descartado">Descartadas <span class="tab-count" id="tabDescartadas">0</span></button>
+    </nav>
+
+    <!-- Filters Bar -->
+    <section class="filters-panel" aria-label="Filtros de búsqueda">
+      <div class="filter-group filter-search">
+        <label for="searchInput">Buscar</label>
+        <input id="searchInput" type="search" placeholder="Título, empresa, ciudad, Revit, Rhino..." />
+      </div>
+
+      <div class="filter-group">
+        <label for="filterModality">Modalidad</label>
+        <select id="filterModality">
+          <option value="">Todas</option>
+          <option value="Remoto">Remoto</option>
+          <option value="Híbrido">Híbrido</option>
+          <option value="Presencial">Presencial</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filterRegion">Región</label>
+        <select id="filterRegion">
+          <option value="">Todas</option>
+          <option value="Colombia">Colombia</option>
+          <option value="Europa">Europa</option>
+          <option value="LATAM">LATAM</option>
+          <option value="Worldwide">Worldwide</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filterLanguage">Idioma</label>
+        <select id="filterLanguage">
+          <option value="">Todos</option>
+          <option value="Español">Español</option>
+          <option value="Inglés">Inglés</option>
+          <option value="Alemán / Otro">Alemán / Otro</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="filterTool">Herramienta</label>
+        <select id="filterTool">
+          <option value="">Todas</option>
+          <option value="Revit">Revit</option>
+          <option value="BIM">BIM</option>
+          <option value="AutoCAD">AutoCAD</option>
+          <option value="Rhino">Rhino</option>
+          <option value="Grasshopper">Grasshopper</option>
+          <option value="Twinmotion">Twinmotion</option>
+          <option value="Navisworks">Navisworks</option>
+          <option value="Adobe Suite">Adobe Suite</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label for="sortBy">Ordenar por</label>
+        <select id="sortBy">
+          <option value="affinity_date">Mayor afinidad + Fecha</option>
+          <option value="date_affinity">Más recientes + Afinidad</option>
+          <option value="affinity">Solo afinidad</option>
+          <option value="date">Solo fecha</option>
+        </select>
+      </div>
+
+      <div class="filter-actions">
+        <button id="btnClearFilters" class="btn btn-ghost" type="button">Limpiar</button>
+      </div>
+    </section>
+
+    <!-- Results meta -->
+    <div class="results-header">
+      <span id="resultsCount">Cargando vacantes...</span>
+      <span class="profile-pill">Perfil CV: Revit &bull; AutoCAD &bull; Rhino/Grasshopper &bull; Twinmotion &bull; ISO 19650</span>
+    </div>
+
+    <!-- Jobs list -->
+    <section id="jobsList" class="jobs-list" aria-live="polite"></section>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
