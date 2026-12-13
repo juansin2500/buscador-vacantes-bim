@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12 13:07 UTC",
+  "generated_at": "2026-12-13 13:09 UTC",
   "stats": {
-    "total": 239,
+    "total": 249,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 8,
-      "started_at": "2026-12-12 13:03:44",
-      "finished_at": "2026-12-12 13:07:19",
+      "id": 9,
+      "started_at": "2026-12-13 13:06:24",
+      "finished_at": "2026-12-13 13:09:19",
       "status": "completed",
-      "total_scanned": 1337,
-      "total_saved": 141,
-      "total_new": 19,
-      "total_discarded": 1196,
-      "summary": "Escaneadas: 1337 | Aceptadas: 141 (Nuevas: 19) | Descartadas: 1196 | LinkedIn: 55, RIBA Jobs: 42, World-Architects: 27, Archinect: 0, Arbeitnow: 14, RemoteOK: 0, Remotive: 0, Jobicy: 3, Himalayas: 0"
+      "total_scanned": 1335,
+      "total_saved": 148,
+      "total_new": 10,
+      "total_discarded": 1187,
+      "summary": "Escaneadas: 1335 | Aceptadas: 148 (Nuevas: 10) | Descartadas: 1187 | LinkedIn: 65, RIBA Jobs: 39, World-Architects: 26, Archinect: 0, Arbeitnow: 13, RemoteOK: 0, Remotive: 0, Jobicy: 5, Himalayas: 0"
     }
   },
   "jobs": [
@@ -354,6 +354,23 @@
       "tools": "Revit, BIM, AutoCAD, Rhino, Enscape / Lumion",
       "affinity": 79,
       "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, Rhino, Enscape / Lumion • Remoto (Europa)"
+    },
+    {
+      "id": "bc1ebaf8ddc25908c424a5434cd828ae",
+      "title": "Arquitecto/a BIM para arquitectura (Madrid, Las Tablas)",
+      "company": "METRICA",
+      "location": "Madrid, Community of Madrid, Spain (Remote)",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-bim-para-arquitectura-madrid-las-tablas-at-metrica-4500145551",
+      "published_date": "2026-12-11",
+      "salary": "",
+      "description": "MAD es un estudio de arquitectura con sede en Madrid, formado por un equipo de arquitectos expertos que colaboran estrechamente con cada cliente para materializar su visión. Desde remodelaciones hasta grandes construcciones, creamos espacios inspiradores donde estética y funcionalidad se fusionan, optimizando recursos para alcanzar resultados excepcionales. Buscamos a una persona con experiencia sénior en arquitectura y dominio de Revit para desarrollar proyectos de edificación con metodología BIM. Formarás parte del equipo de producción y trabajarás principalmente en residencias de mayores y equipamientos sociosanitarios. También participarás en proyectos educativos, residenciales y terciarios de gran envergadura, con obras en distintas provincias. Te encargarás del modelo de arquitectura desde el anteproyecto hasta la documentación de obra y reportarás a la persona responsable del área técnica y BIM. Responsabilidades Desarrollar en Revit los proyectos básicos y de ejecución, dando continuidad al modelo desde las primeras decisiones de diseño hasta la preparación de la documentación de obra. Gestionar el modelo de arquitectura y mantenerlo alineado con los estándares BIM del equi",
+      "tools": "Revit, BIM, Navisworks, 3D Modeling",
+      "affinity": 78,
+      "affinity_notes": "Herramientas: Revit, BIM, Navisworks, 3D Modeling • Afín: ISO 19650, Documentación técnica, Coordinación multidisciplinar • Remoto (Europa)"
     },
     {
       "id": "bf4a9783b3ff47371554bb5d3454872f",
@@ -1206,18 +1223,18 @@
       "affinity_notes": "Herramientas: Revit • Remoto (Worldwide)"
     },
     {
-      "id": "bc1ebaf8ddc25908c424a5434cd828ae",
-      "title": "Arquitecto/a BIM para arquitectura (Madrid, Las Tablas)",
-      "company": "METRICA",
-      "location": "Madrid, Community of Madrid, Spain (Remote)",
+      "id": "2726d2e1e7e4842cc8599e8e5617e3ca",
+      "title": "Arquitecto Experto en BIM (Revit)",
+      "company": "3D leap",
+      "location": "Barcelona, Catalonia, Spain (Remote)",
       "region": "Europa",
       "modality": "Remoto",
       "language": "Inglés",
       "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-bim-para-arquitectura-madrid-las-tablas-at-metrica-4500145551",
-      "published_date": "2026-12-11",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-experto-en-bim-revit-at-3d-leap-4501764589",
+      "published_date": "2026-12-13",
       "salary": "",
-      "description": "Arquitecto/a BIM para arquitectura (Madrid, Las Tablas) - METRICA (Madrid, Community of Madrid, Spain (Remote)). Búsqueda: Revit Architect.",
+      "description": "Arquitecto Experto en BIM (Revit) - 3D leap (Barcelona, Catalonia, Spain (Remote)). Búsqueda: Revit Architect.",
       "tools": "Revit, BIM",
       "affinity": 55,
       "affinity_notes": "Herramientas: Revit, BIM • Remoto (Europa)"
@@ -1308,6 +1325,23 @@
       "affinity_notes": "Herramientas: Revit, BIM • En Colombia"
     },
     {
+      "id": "1997c7e782a39f32f39eec75a5279efd",
+      "title": "Drafting Career Coach",
+      "company": "CourseCareers",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/155105-drafting-career-coach",
+      "published_date": "2026-12-13",
+      "salary": "",
+      "description": "Part-Time Architectural Drafting Career Coach (Flexible, Paid Workshops + Upside) About CourseCareers CourseCareers is an online education platform that helps people launch new careers without a college degree or prior experience . We partner with industry professionals to create job-focused courses that teach practical, employer-aligned skills across technology, business, and the skilled trades. Our students are career changers looking for realistic, entry-level roles — and coaching helps bridge the gap between coursework and landing the job. About the Role We’re looking for a part-time Architectural Drafting Career Coach to support students through live workshops and optional 1:1 coaching. This is not a traditional employment role and not a guaranteed-income position . It’s a flexible, paid opportunity best suited for drafting professionals who enjoy mentoring, teaching, and helping others break into the field — with upside if students choose to work with you. How This Role Actually Works You host a live, one-hour workshop (seminar-style) for students You are paid $50 per workshop , plus any private coaching business you acquire You may receive exclusive coaching opportunities ba",
+      "tools": "Revit, AutoCAD",
+      "affinity": 54,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, AutoCAD • Remoto (Worldwide)"
+    },
+    {
       "id": "8e56fe15185ec802c6bf7babf6ee14dc",
       "title": "Project Architect & Experienced Part II",
       "company": "Gibberd Architects Limited",
@@ -1374,6 +1408,23 @@
       "tools": "AutoCAD, Adobe Suite, SketchUp",
       "affinity": 53,
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD, Adobe Suite, SketchUp • Afín: Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "1b5f07d555e6449dfa18ab09ee001867",
+      "title": "Arquitecto/a o Interiorista Junior.  Espacios Efímeros",
+      "company": "EXPOFACTORY",
+      "location": "Montcada, Catalonia, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-o-interiorista-junior-espacios-ef%C3%ADmeros-at-expofactory-4487165391",
+      "published_date": "2026-11-09",
+      "salary": "",
+      "description": "En Expofactory seguimos creciendo y queremos incorporar a una persona junior al equipo de Oficina Técnica. Si te interesa el diseño, la producción y quieres aprender cómo se desarrollan técnicamente stands, eventos y espacios efímeros, esta puede ser una gran oportunidad para crecer profesionalmente en un entorno dinámico y multidisciplinar. Expofactory es una empresa especializada en la producción de stands, espacios efímeros y soluciones para ferias, eventos y retail. Trabajamos junto a equipos de diseño, producción y montaje para convertir ideas creativas en proyectos reales, viables y bien ejecutados. Tareas Dar soporte al equipo de Oficina Técnica en la elaboración de planos constructivos adaptados a los sistemas modulares y estructuras propias de la empresa, para fabricación y montaje. Adaptar diseños a soluciones viables desde el punto de vista técnico y constructivo. Elaborar detalles, despieces y documentación de apoyo para producción. Coordinarte con los equipos de producción, carpintería, impresión, logística y montaje. Revisar la información de los proyectos para detectar posibles incidencias antes de fabricación. Aprender y aplicar los criterios técnicos internos de Ex",
+      "tools": "AutoCAD, SketchUp",
+      "affinity": 53,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD, SketchUp • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
     },
     {
       "id": "172242980b72f6df22f30ae504cc0fe9",
@@ -1648,6 +1699,23 @@
       "affinity_notes": "Herramientas: BIM • En Colombia"
     },
     {
+      "id": "64b33bb4202c747eaf771cf13f0a9a02",
+      "title": "Architect Associate",
+      "company": "Monday Working Spaces",
+      "location": "Barcelona, Catalonia, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/architect-associate-at-monday-working-spaces-4497506441",
+      "published_date": "2026-12-04",
+      "salary": "",
+      "description": "En Monday creamos espacios diseñados para ayudar a las personas y empresas a trabajar mejor y llegar más lejos. Ready to own your Mondays? Buscamos un/a Architect Associate para unirse a nuestro equipo en Barcelona. Formarás parte de una compañía en crecimiento, con un equipo de 70 personas y una red de 14 centros distribuidos entre Barcelona, Madrid, Málaga, Andorra y Lisboa. Own your role Como Architect Associate tu misión será colaborar en el desarrollo y adecuación de los espacios de Monday, participando en proyectos de interiorismo desde sus fases iniciales hasta su ejecución. Contribuirás a dar forma a nuevos espacios, cuidando tanto su funcionalidad como su diseño, asegurando que estén alineados con la identidad de Monday. Trabajarás en coordinación con el equipo para dar apoyo en las diferentes fases de cada proyecto, contribuyendo a su desarrollo y seguimiento. Tu objetivo será ayudar a transformar las ideas en espacios atractivos y bien ejecutados, prestando atención a los detalles y a la calidad de cada propuesta. Own your potential Buscamos a alguien proactivo, organizado y con iniciativa, con capacidad de planificación, autonomía y atención al detalle. Una persona reso",
+      "tools": "AutoCAD",
+      "affinity": 47,
+      "affinity_notes": "Herramientas: AutoCAD • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
+    },
+    {
       "id": "f96ac203581f95e25d730a2e4493f82b",
       "title": "Architect",
       "company": "Penguin Recruitment",
@@ -1852,6 +1920,23 @@
       "affinity_notes": "Herramientas: AutoCAD, SketchUp • En Colombia"
     },
     {
+      "id": "8f08d414d9543324c59bfcfd18f55eb8",
+      "title": "COORDINADOR/A BIM - HUESCA | CENTRO DE DATOS",
+      "company": "Carbonell Figueras",
+      "location": "Huesca, Aragon, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Español",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-a-bim-huesca-centro-de-datos-at-carbonell-figueras-4465797592",
+      "published_date": "2026-12-09",
+      "salary": "",
+      "description": "Descripción ¿Quieres formar parte de la construcción del futuro? ¡Esta es tu oportunidad! En Carbonell Figueras seguimos impulsando proyectos de alto impacto tecnológico, ingeniería avanzada e infraestructuras estratégicas. Buscamos incorporar a un/a COORDINADOR/A BIM para sumarse a nuestro equipo técnico en Huesca. Si te apasiona la metodología BIM, el trabajo colaborativo interdisciplinar y la resolución de retos técnicos en entorno digital... ¡queremos contar contigo! Principales Funciones Coordinación y gestión de modelos: Liderar la integración de los modelos de arquitectura, estructuras e instalaciones, detectando y resolviendo interferencias de forma proactiva antes de la fase de ejecución en obra. Aseguramiento de estándares y calidad: Garantizar el cumplimiento del Plan de Ejecución BIM, auditando la calidad de la información, nomenclaturas, niveles de desarrollo y la correcta exportación de formatos interoperables. Gestión del Entorno Común de Datos: Administrar y estructurar la información en la plataforma colaborativa en la nube, regulando flujos de trabajo, permisos, revisiones y versiones del proyecto. Interlocución y trabajo en equipo: Convocar y liderar las reunione",
+      "tools": "BIM",
+      "affinity": 39,
+      "affinity_notes": "Herramientas: BIM • Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
       "id": "34581d957a1052457d5061369fad1786",
       "title": "Architectural Designer",
       "company": "The Architectural Team",
@@ -1915,6 +2000,23 @@
       "published_date": "2026-12-02",
       "salary": "",
       "description": "BIM MEP Coordinator / Especialista BIM MEP (Instalaciones) - Construcciones Ruesma S.A. (Madrid, Community of Madrid, Spain). Búsqueda: BIM Coordinator.",
+      "tools": "BIM",
+      "affinity": 39,
+      "affinity_notes": "Herramientas: BIM • Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
+      "id": "1ffcd7e93535fdfe3af552eaba3b67d1",
+      "title": "COORDINADOR/A BIM - ZARAGOZA | CENTRO DE DATOS",
+      "company": "Carbonell Figueras",
+      "location": "Zaragoza, Aragon, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-a-bim-zaragoza-centro-de-datos-at-carbonell-figueras-4466104506",
+      "published_date": "2026-11-18",
+      "salary": "",
+      "description": "Descripción ¿Quieres formar parte de la construcción del futuro? ¡Esta es tu oportunidad! En Carbonell Figueras seguimos impulsando proyectos de alto impacto tecnológico, ingeniería avanzada e infraestructuras estratégicas. Buscamos incorporar a un/a COORDINADOR/A BIM para sumarse a nuestro equipo técnico en Zaragoza. Si te apasiona la metodología BIM, el trabajo colaborativo interdisciplinar y la resolución de retos técnicos en entorno digital... ¡queremos contar contigo! Principales Funciones Coordinación y gestión de modelos: Liderar la integración de los modelos de arquitectura, estructuras e instalaciones, detectando y resolviendo interferencias de forma proactiva antes de la fase de ejecución en obra. Aseguramiento de estándares y calidad: Garantizar el cumplimiento del Plan de Ejecución BIM, auditando la calidad de la información, nomenclaturas, niveles de desarrollo y la correcta exportación de formatos interoperables. Gestión del Entorno Común de Datos: Administrar y estructurar la información en la plataforma colaborativa en la nube, regulando flujos de trabajo, permisos, revisiones y versiones del proyecto. Interlocución y trabajo en equipo: Convocar y liderar las reunio",
       "tools": "BIM",
       "affinity": 39,
       "affinity_notes": "Herramientas: BIM • Afín: Coordinación multidisciplinar • En Europa"
@@ -2056,23 +2158,6 @@
       "affinity_notes": "Herramientas: BIM • En Europa"
     },
     {
-      "id": "1ffcd7e93535fdfe3af552eaba3b67d1",
-      "title": "COORDINADOR/A BIM - ZARAGOZA | CENTRO DE DATOS",
-      "company": "Carbonell Figueras",
-      "location": "Zaragoza, Aragon, Spain",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/coordinador-a-bim-zaragoza-centro-de-datos-at-carbonell-figueras-4466104506",
-      "published_date": "2026-11-18",
-      "salary": "",
-      "description": "COORDINADOR/A BIM - ZARAGOZA | CENTRO DE DATOS - Carbonell Figueras (Zaragoza, Aragon, Spain). Búsqueda: BIM Coordinator.",
-      "tools": "BIM",
-      "affinity": 35,
-      "affinity_notes": "Herramientas: BIM • En Europa"
-    },
-    {
       "id": "42ab532277c756e1d184d65588d3e2c2",
       "title": "Arquitecto(a) Junior de Datos",
       "company": "Banco de Bogotá",
@@ -2209,6 +2294,23 @@
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
+      "id": "9f2d84296f4d881579a7b869f89d913a",
+      "title": "Infrastructure Manager",
+      "company": "Olix",
+      "location": "London, UK",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/olix/infrastructure-manager-london-216883",
+      "published_date": "2026-12-12",
+      "salary": "",
+      "description": "About OLIX AI is growing faster than any technology in history and the explosion in demand has created a massive infrastructure gap; we can no longer build chips or power stations fast enough to keep up. The industry is still leaning on a ten-year-old hardware blueprint that has reached its limit. A new paradigm that is faster and more efficient will be the biggest economic opportunity of the next century and create the most important company of the next decade. The OLIX Decode Accelerator 1 (DX-1) is the first accelerator architected specifically for decode. Rack-scale co-design of logic, data movement, packaging, optics and interconnect enables a step change in system level performance. The Role We are looking for an Infrastructure Manager to lead and grow the team responsible for the internal platform our entire organization depends on. You will own the cloud and on-prem compute, storage, networking, and CI/CD systems that our hardware, software, photonics, and compiler engineers use to build, test, and collaborate daily. You will join as the team takes shape, with engineers already in place in London and hiring under way in Austin. This is a high-ownership role with the freedom",
+      "tools": "",
+      "affinity": 32,
+      "affinity_notes": "Afín: Documentación técnica, Infraestructura / Obra pública • En Europa"
+    },
+    {
       "id": "8894b4f3a20c2f21e1e9a16813ea4069",
       "title": "System modelling Engineer",
       "company": "Vertical Compute",
@@ -2294,23 +2396,6 @@
       "affinity_notes": "Nivel Junior/0-3 años • Afín: Fit-out / Comercial • En Europa"
     },
     {
-      "id": "64b33bb4202c747eaf771cf13f0a9a02",
-      "title": "Architect Associate",
-      "company": "Monday Working Spaces",
-      "location": "Barcelona, Catalonia, Spain",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/architect-associate-at-monday-working-spaces-4497506441",
-      "published_date": "2026-12-04",
-      "salary": "",
-      "description": "Architect Associate - Monday Working Spaces (Barcelona, Catalonia, Spain). Búsqueda: Junior Architect.",
-      "tools": "",
-      "affinity": 32,
-      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
-    },
-    {
       "id": "201985cdd433d25dd9655841c770347f",
       "title": "Arquitecto/a Junior",
       "company": "IDOM Consulting, Engineering, Architecture",
@@ -2340,23 +2425,6 @@
       "published_date": "2026-11-30",
       "salary": "",
       "description": "Arquitecto/a - El Corte Inglés (Madrid, Community of Madrid, Spain). Búsqueda: Junior Architect.",
-      "tools": "",
-      "affinity": 32,
-      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
-    },
-    {
-      "id": "1b5f07d555e6449dfa18ab09ee001867",
-      "title": "Arquitecto/a o Interiorista Junior.  Espacios Efímeros",
-      "company": "EXPOFACTORY",
-      "location": "Montcada, Catalonia, Spain",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-o-interiorista-junior-espacios-ef%C3%ADmeros-at-expofactory-4487165391",
-      "published_date": "2026-11-09",
-      "salary": "",
-      "description": "Arquitecto/a o Interiorista Junior.  Espacios Efímeros - EXPOFACTORY (Montcada, Catalonia, Spain). Búsqueda: Junior Architect.",
       "tools": "",
       "affinity": 32,
       "affinity_notes": "Nivel Junior/0-3 años • En Europa"
@@ -2515,6 +2583,23 @@
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
     },
     {
+      "id": "368850b97c688baaf85bc0c2ce2d10f8",
+      "title": "Ejecutivo de fichas técnicas y obras",
+      "company": "Mallplaza",
+      "location": "Bogota, D.C., Capital District, Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/ejecutivo-de-fichas-t%C3%A9cnicas-y-obras-at-mallplaza-4498249379",
+      "published_date": "2026-12-03",
+      "salary": "",
+      "description": "Ejecutivo de fichas técnicas y obras - Mallplaza (Bogota, D.C., Capital District, Colombia). Búsqueda: Arquitecto Junior.",
+      "tools": "",
+      "affinity": 31,
+      "affinity_notes": "Nivel Junior/0-3 años • En Colombia"
+    },
+    {
       "id": "5851d86bdbbbea54091caedee50818f0",
       "title": "Arquitectos",
       "company": "WorldTeams",
@@ -2547,6 +2632,40 @@
       "tools": "",
       "affinity": 31,
       "affinity_notes": "Nivel Junior/0-3 años • Remoto (Worldwide)"
+    },
+    {
+      "id": "c7f139440e69c3dd0bd4757496912786",
+      "title": "Engineering Manager - App Stores",
+      "company": "Canonical",
+      "location": "EMEA,  LATAM,  Canada,  USA (Remote)",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161665-engineering-manager-app-stores",
+      "published_date": "2026-12-13",
+      "salary": "",
+      "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder-led, profitable, and growing. This is a technical management role to lead a team that develops Python and Golang micro-services that power our global software distribution engine. The world sees it as the Snap Store and Charmhub.io marketplaces, behind the scenes it is a unified system that understands key concepts in software distribution - architectures, releases, betas, release candidates, stable releases, branches and more. We are on a journey to transform the experience that people all over the world have with",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Fit-out / Comercial • Remoto (Europa)"
+    },
+    {
+      "id": "a8c8baacbb7dd593ece1504b6bc56cb8",
+      "title": "Web Developer | Full Time (m/w/d)",
+      "company": "CONROO GmbH",
+      "location": "Berlin (Remote)",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/web-developer-full-time-berlin-377627",
+      "published_date": "2026-12-12",
+      "salary": "",
+      "description": "🚧 Picture logistics that run like clockwork – fast, smart, and seamless. Autonomous logistics does not start with self-driving trucks. It starts with CONROO. At CONROO, we are building an intelligent infrastructure that drives terminals and depots towards autonomy by connecting truck drivers, terminals, and depots through continuous data flows. We replace manual and paper-based processes with real-time, data-driven workflows, turning chaos into connected systems and making truck handling fully digital. Every step we automate today lays the foundation for terminals and depots to operate autonomously tomorrow. We are CONROO and we are driving logistics to autonomy. 💼 About This Role As the Web Developer, you’ll be driving the CONROO web app forward – our central platform used daily by terminal operators, truckers, trucking companies, and internal operations teams. Embedded in a focused cross-functional team, you'll own features end-to-end: from scoping with product through to production. The web app is becoming an increasingly foundational part of CONROO's product and is growing fast and you'll have real latitude to shape how it evolves. If you like building things that actually matt",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Europa)"
     },
     {
       "id": "142332c370638f5203b9316e7a2a0bfe",
@@ -2887,6 +3006,57 @@
       "tools": "",
       "affinity": 28,
       "affinity_notes": "En Europa"
+    },
+    {
+      "id": "6f135299c250afeedd7d8cf6992edc69",
+      "title": "Product Lead, Predictive Platform",
+      "company": "6sense",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161577-product-lead-predictive-platform",
+      "published_date": "2026-12-13",
+      "salary": "",
+      "description": "Our Mission: 6sense 's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Outcome, and Create Belonging. Every 6sensor plays a part in deﬁning the future of our industry-leading technology. 6sense is a place where difference-makers roll up their sleeves, take risks, act with integrity, and measure success by the value we create for our customers. We want 6sense to be the best chapter of your career. Product Lead, Predictive Platform Are you a strategic thinker with a deep background in predictive modeling and a passion for leading teams? At 6sense, our differentiation is built on our ability to accurately predict intent and buyer behavior. We are looking for a Product Lead to own our Predictive Platform—the foundational engine that powers our entire intelligence layer and defines how the world's leading B2B brands identify their next customers. This is a Player/Coach role. You will be the primary d",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "c2ce5ba5478baf8dae74d651fc31e170",
+      "title": "Engineering Manager - MLOps & Analytics",
+      "company": "Canonical",
+      "location": "Anywhere (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2",
+      "published_date": "2026-12-13",
+      "salary": "",
+      "description": "The role of an Engineering Manager at Canonical As an Engineering Manager at Canonical, you must be technically strong, but your main responsibility is to run an effective team and develop the colleagues you manage. You will develop and review code as a leader, while at the same time staying aware of that the best way to improve the product is to ensure that the whole team is focused, productive and unblocked. You are expected to help them grow as engineers, do meaningful work, do it outstandingly well, find professional and personal satisfaction, and work well with colleagues and the community. You will also be expected to be a positive influence on culture, facilitate technical delivery, and regularly reflect with your team on strategy and execution. You will collaborate closely with other Engineering Managers, product managers, and architects, producing an engineering roadmap with ambitious and achievable goals. We expect Engineering Managers to be fluent in the programming language, architecture, and components that their team uses, in this case popular open-source machine learning tools like Kubeflow, MLFlow, and Feast. Code reviews and architectural leadership are part of the",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "4337add169b466fd519792e925ea5d80",
+      "title": "Tech Lead - React & Python",
+      "company": "Nearform",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/161682-tech-lead-react-python",
+      "published_date": "2026-12-13",
+      "salary": "",
+      "description": "Tech Lead (Perm, USA, Remote + Travel) This is a full-time, permanent opportunity for candidates based in the United States and authorized to work without sponsorship. Please note that visa sponsorship is not available for this role. This position also requires traveling to client sites within the U.S. , with travel expenses covered by the company . About Nearform Nearform is an independent team of data & AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we partner with ambitious enterprises to deliver enduring impact. Our deep expertise in solving the world’s most complex digital problems, along with our collaborative, people-first approach, enables enterprises to build breakthrough products and modernise legacy systems by unleashing the power of AI. Today, our team of 500 experts in 20+ countries is trusted by leading enterprises including Lululemon, Puma, Sun Life, Starbucks, Travelex, Virgin Media 02, and Walmart. As part of our Engineering function, you will work closely with clients to translate ",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
     },
     {
       "id": "85de3be6fffbbd95c3bc145062d50af0",
