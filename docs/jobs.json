@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13 13:09 UTC",
+  "generated_at": "2026-12-14 13:48 UTC",
   "stats": {
-    "total": 249,
+    "total": 262,
     "tools": [
       "Revit",
       "BIM",
@@ -11,24 +11,24 @@
       "SketchUp",
       "3D Modeling",
       "Rhino",
-      "Dynamo",
       "Adobe Suite",
-      "Civil 3D",
+      "Dynamo",
       "Enscape / Lumion",
+      "Civil 3D",
       "ArchiCAD",
       "Twinmotion",
       "Grasshopper"
     ],
     "last_run": {
-      "id": 9,
-      "started_at": "2026-12-13 13:06:24",
-      "finished_at": "2026-12-13 13:09:19",
+      "id": 10,
+      "started_at": "2026-12-14 13:45:54",
+      "finished_at": "2026-12-14 13:48:38",
       "status": "completed",
-      "total_scanned": 1335,
-      "total_saved": 148,
-      "total_new": 10,
-      "total_discarded": 1187,
-      "summary": "Escaneadas: 1335 | Aceptadas: 148 (Nuevas: 10) | Descartadas: 1187 | LinkedIn: 65, RIBA Jobs: 39, World-Architects: 26, Archinect: 0, Arbeitnow: 13, RemoteOK: 0, Remotive: 0, Jobicy: 5, Himalayas: 0"
+      "total_scanned": 1340,
+      "total_saved": 147,
+      "total_new": 13,
+      "total_discarded": 1193,
+      "summary": "Escaneadas: 1340 | Aceptadas: 147 (Nuevas: 13) | Descartadas: 1193 | LinkedIn: 64, RIBA Jobs: 37, World-Architects: 28, Archinect: 0, Arbeitnow: 16, RemoteOK: 0, Remotive: 0, Jobicy: 2, Himalayas: 0"
     }
   },
   "jobs": [
@@ -373,6 +373,23 @@
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks, 3D Modeling • Afín: ISO 19650, Documentación técnica, Coordinación multidisciplinar • Remoto (Europa)"
     },
     {
+      "id": "201985cdd433d25dd9655841c770347f",
+      "title": "Arquitecto/a Junior",
+      "company": "IDOM Consulting, Engineering, Architecture",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-junior-at-idom-consulting-engineering-architecture-4438414146",
+      "published_date": "2026-12-02",
+      "salary": "",
+      "description": "¿Tienes ganas de desarrollarte en una compañía en la que puedes llegar a ser socio/a? Nuestros valores esenciales son el Cliente, la Persona y el Desarrollo Profesional. Si te sientes identificado/a, ¡sigue leyendo! SOBRE LA OPORTUNIDAD Queremos incorporar un/una Arquitecto/a Junior para nuestro Área de Arquitectura en nuestras oficinas de en nuestras oficinas de Bilbao. Desde IDOM te ofrecemos la oportunidad de desarrollar tu carrera profesional participando activamente en proyectos nacionales e internacionales que te harán superarte cada día, en un entorno de colaboración y trabajo en equipo. Te integrarás en un grupo multidisciplinar donde serás una pieza clave en el desarrollo de los proyectos. Tendrás una visión global de distintos negocios y tecnologías en un ambiente de trabajo flexible y de confianza. Si te unes a IDOM encontrarás: Flexibilidad horaria Teletrabajo 1 día o dos tardes a la semana Jornada intensiva de verano (julio y agosto) Retribución flexible (tarjeta restaurante, seguro médico, tarjeta transporte, guardería….) Seguro de vida y accidentes Conciliación vida familiar y profesional Apuesta por carrera profesional a largo plazo Acceso a la propiedad para todas ",
+      "tools": "Revit, BIM, AutoCAD, Rhino, Adobe Suite, Enscape / Lumion",
+      "affinity": 78,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM, AutoCAD, Rhino, Adobe Suite • Afín: Coordinación multidisciplinar • Remoto (Europa)"
+    },
+    {
       "id": "bf4a9783b3ff47371554bb5d3454872f",
       "title": "Ingeniero/a BIM (BILINGUE)",
       "company": "Total Civil Construction",
@@ -643,6 +660,23 @@
       "tools": "Revit, BIM, Navisworks, Dynamo, BIM 360 / ACC",
       "affinity": 67,
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks, Dynamo, BIM 360 / ACC • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
+    },
+    {
+      "id": "9c4ce1413944c2146750770b19fbe769",
+      "title": "BIM Modeler (Revit)",
+      "company": "Sojo Data",
+      "location": "Kathmandu, Bāgmatī, Nepal (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://np.linkedin.com/jobs/view/bim-modeler-revit-at-sojo-data-4500567065",
+      "published_date": "2026-12-12",
+      "salary": "",
+      "description": "BIM Modeler (Revit) - Sojo Data (Kathmandu, Bāgmatī, Nepal (Remote)). Búsqueda: BIM Modeler.",
+      "tools": "Revit, BIM",
+      "affinity": 66,
+      "affinity_notes": "Herramientas: Revit, BIM • Remoto (Worldwide)"
     },
     {
       "id": "4d1f77117d0288c404e509b42e7dac6f",
@@ -1597,6 +1631,23 @@
       "affinity_notes": "Herramientas: BIM • En Colombia"
     },
     {
+      "id": "2b5c524c3cb05cdaa796256344c26977",
+      "title": "Architectural Drafter",
+      "company": "Cresta",
+      "location": "Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/architectural-drafter-at-cresta-4499891854",
+      "published_date": "2026-12-08",
+      "salary": "",
+      "description": "Architectural Drafter - Cresta (Colombia). Búsqueda: Arquitecto Revit.",
+      "tools": "Revit",
+      "affinity": 50,
+      "affinity_notes": "Herramientas: Revit • En Colombia"
+    },
+    {
       "id": "6b1f79fdafe3f91618717e3985c36c7a",
       "title": "Modelador/a BIM en Civil 3D- Infraestructura",
       "company": "IDOM Consulting, Engineering, Architecture",
@@ -1612,6 +1663,23 @@
       "tools": "BIM, Civil 3D",
       "affinity": 50,
       "affinity_notes": "Herramientas: BIM, Civil 3D • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Colombia)"
+    },
+    {
+      "id": "1c5a487a07508c264e419839e377aa0f",
+      "title": "Electrical Engineer III",
+      "company": "CannonDesign",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168894-electrical-engineer-iii",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This role is remote within the U.S., with a preference for candidates located in or near: Arlington, VA; Baltimore, MD; Boston, MA; Buffalo, NY; Chicago, IL; Dallas, TX; Denver, CO; Los Angeles, CA; San Diego, CA; St. Louis, MO; or Pittsburgh, PA. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the direction of a senior engineer. Projects may include new construction and renovation in educational, healthcare, sports, corporate commercial and science and technology. HERE'S WHAT YOU'LL DO Participate in project teamwork planning sessions and may take a lead role. May assume project engineering responsibilities and adhere to financial and work goals. Initiate project designs and help to develop design goals and systems. Perform electrical engineering systems design for building construction. Design lighting, power distribution, signaling, communications and/or telecommunication systems for healthcare, education/higher education and commercial clients per applicable codes. Prepare construction documents including drawings and sp",
+      "tools": "Revit",
+      "affinity": 49,
+      "affinity_notes": "Herramientas: Revit • Afín: Coordinación multidisciplinar, Fit-out / Comercial • Remoto (Worldwide)"
     },
     {
       "id": "8b95cd64b31bda627411d457dd575dfa",
@@ -1646,6 +1714,23 @@
       "tools": "",
       "affinity": 49,
       "affinity_notes": "Nivel Junior/0-3 años • Afín: Coordinación multidisciplinar • En Colombia"
+    },
+    {
+      "id": "d9c0b1323611ed1ab826e35b643b1243",
+      "title": "Working Student - System Engineering BESS (m/w/d)",
+      "company": "Secondfoundationgermany",
+      "location": "Berlin",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/secondfoundationgermany/working-student-system-engineering-bess-berlin-332819",
+      "published_date": "2026-12-13",
+      "salary": "",
+      "description": "<p>Second Foundation ist ein globales Energiehandelsunternehmen mit rund 500 Mitarbeitenden an Standorten in Prag (HQ), Zug (CH), Berlin (DE), Charlotte (USA) und Tokio (JP). Wir sind spezialisiert auf den Handel an Strommärkten sowie die Integration und Optimierung erneuerbarer Energien und Batteriespeichersysteme. Wir bauen unsere eigene Asset-Basis aktiv aus, mit dem Schwerpunkt auf Batteriespeicherprojekten, die wir über den gesamten Lebenszyklus hinweg begleiten: von der Projektentwicklung über Finanzierung, Bau und Inbetriebnahme bis hin zu Betrieb und Vermarktung. </p> <p>Du arbeitest gemeinsam mit unseren System Engineers an den technischen Grundlagen für unsere BESS Projekte und unterstützt die elektrotechnische Vorplanung. Dabei übernimmst du eigene, klar abgegrenzte Arbeitspakete, z. B.: </p> <p> <strong>Woran Du arbeiten wirst</strong> </p> <ul> <li>Unterstützung bei der Erstellung technischer Spezifikationen für Komponenten und Gewerke </li> <li>Definition technischer Standards, Vorlagen und Checklisten </li> <li>Entwickeln und Pflegen von Excel-Konfiguratoren zur standardisierten Auslegung und Berechnung (z. B. für Mittel- und Niederspannungsanlagen) </li> <li>Erstell",
+      "tools": "Revit, AutoCAD",
+      "affinity": 48,
+      "affinity_notes": "Herramientas: Revit, AutoCAD • En Europa"
     },
     {
       "id": "a1140a53accc5e2c9c05b49908e77083",
@@ -1816,6 +1901,23 @@
       "tools": "Revit",
       "affinity": 45,
       "affinity_notes": "Herramientas: Revit • En Colombia"
+    },
+    {
+      "id": "a37e4a4d20e4e5ab73aef0d5a056bc5c",
+      "title": "Arquitecto/a junior de fachadas",
+      "company": "Hays",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Híbrido",
+      "language": "Español",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-junior-de-fachadas-at-hays-4499955594",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Arquitecto/a junior de fachadas Desde Hays buscamos incorporar un/a arquitecto/a junior de fachadas para una compañía internacional del sector de los materiales de construcción. Se trata de una posición estable, con contrato indefinido, ubicada en Madrid y con modalidad híbrida. Buscamos un perfil junior con formación técnica, autonomía y buenas habilidades de comunicación, que tenga interés en especializarse en soluciones de fachada y desarrollarse profesionalmente en un entorno dinámico y colaborativo. ¿Qué harás? Darás apoyo técnico en proyectos de construcción, ayudando a seleccionar las soluciones de fachada más adecuadas para cada necesidad. Analizarás la viabilidad de diferentes sistemas constructivos mediante cálculos, revisiones y preparación de documentación técnica. Trabajarás junto a los equipos comerciales y otros departamentos para resolver dudas y facilitar el desarrollo de proyectos. Participarás en la mejora de soluciones existentes y en actividades de divulgación técnica, incluyendo presentaciones y visitas puntuales. ¿Qué buscamos? Formación universitaria en Arquitectura, Arquitectura Técnica, Ingeniería de Edificación o similar. Conocimientos técnicos relacionad",
+      "tools": "AutoCAD",
+      "affinity": 44,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD • Afín: Documentación técnica • En Europa"
     },
     {
       "id": "792b99415993f1f43590fd9cf4f39d91",
@@ -2056,6 +2158,40 @@
       "affinity_notes": "Remoto (Worldwide)"
     },
     {
+      "id": "98263e9603cb8d8dc1b58952903dcc8f",
+      "title": "Part II Architectural Assistant",
+      "company": "Locri Recruitment",
+      "location": "London (South), London (Greater), UK",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32798/part-ii-architectural-assistant/",
+      "published_date": "2026-12-14",
+      "salary": "£33,000 - £40,000",
+      "description": "An opportunity to contribute to the restoration and development of a significant Grade II* listed private residence in South West London.",
+      "tools": "",
+      "affinity": 35,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "1a1f963ddcf9a422b1d7fed27fbd32c8",
+      "title": "Coordinador/a BIM – Infraestructuras Eléctricas (Power & Energy)",
+      "company": "WSP in Canada",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-a-bim-%E2%80%93-infraestructuras-el%C3%A9ctricas-power-energy-at-wsp-in-canada-4500978699",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Coordinador/a BIM – Infraestructuras Eléctricas (Power & Energy) - WSP in Canada (Madrid, Community of Madrid, Spain). Búsqueda: BIM Coordinator.",
+      "tools": "BIM",
+      "affinity": 35,
+      "affinity_notes": "Herramientas: BIM • En Europa"
+    },
+    {
       "id": "b30fc709126bb3ff8ea92ee4e72defa4",
       "title": "Afstudeerstage bouwkunde: AI, techniek & data",
       "company": "Dura Vermeer",
@@ -2294,6 +2430,23 @@
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
+      "id": "57b8c1379361c29a0ed860976cb3260f",
+      "title": "Arquitecto",
+      "company": "CORE INTERIORISMO",
+      "location": "Alicante, Valencian Community, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-at-core-interiorismo-4501958367",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Arquitecto - CORE INTERIORISMO (Alicante, Valencian Community, Spain). Búsqueda: Junior Architect.",
+      "tools": "",
+      "affinity": 32,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+    },
+    {
       "id": "9f2d84296f4d881579a7b869f89d913a",
       "title": "Infrastructure Manager",
       "company": "Olix",
@@ -2394,23 +2547,6 @@
       "tools": "",
       "affinity": 32,
       "affinity_notes": "Nivel Junior/0-3 años • Afín: Fit-out / Comercial • En Europa"
-    },
-    {
-      "id": "201985cdd433d25dd9655841c770347f",
-      "title": "Arquitecto/a Junior",
-      "company": "IDOM Consulting, Engineering, Architecture",
-      "location": "Madrid, Community of Madrid, Spain",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-junior-at-idom-consulting-engineering-architecture-4438414146",
-      "published_date": "2026-12-02",
-      "salary": "",
-      "description": "Arquitecto/a Junior - IDOM Consulting, Engineering, Architecture (Madrid, Community of Madrid, Spain). Búsqueda: Junior Architect.",
-      "tools": "",
-      "affinity": 32,
-      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
     },
     {
       "id": "d087cf5c7b790860b74f7e882f1c0e94",
@@ -2957,6 +3093,23 @@
       "affinity_notes": "Afín: Coordinación multidisciplinar • En Europa"
     },
     {
+      "id": "bcd23af2bed2190e2b9300a390ad0522",
+      "title": "Security Engineer (all genders)",
+      "company": "Lio",
+      "location": "Munich Office",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/lio/security-engineer-all-genders-munich-102533",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "About Lio Procurement teams spend too much time chasing approvals, updating spreadsheets and sending follow-up emails. We build AI agents that take that work off their hands. Our agents are already live at companies like Lufthansa, Covestro and Munich Re. We're backed by a16z and Y Combinator, with teams in Munich and New York. The Role At Lio, we're building AI agents that operate within some of the world's largest enterprises, interact with business-critical systems, and handle highly sensitive data. Security is fundamental to everything we build. As a Security Engineer, you'll take an offensive, engineering-driven approach to security. Your job is not just to identify theoretical risks but to actively challenge our systems, discover real vulnerabilities, and work with our engineers to eliminate them. You'll leverage the latest advancements in AI and security tooling to rethink how security engineering is done. What You'll Do Red Teaming: Actively try to break our product and infrastructure, identify real attack vectors, and propose concrete improvements. Security Reviews: Review critical code changes, architectural decisions, AI-specific attack vectors, and cloud infrastructure.",
+      "tools": "",
+      "affinity": 28,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • En Europa"
+    },
+    {
       "id": "6e17908c95c09914f66a69197ca43dbb",
       "title": "Staff Analytics Engineer",
       "company": "Pleo",
@@ -3125,6 +3278,23 @@
       "tools": "",
       "affinity": 27,
       "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "4c932acb80b27799045e8d6c719863dc",
+      "title": "MuleSoft Integration Developer",
+      "company": "Coopers Group AG",
+      "location": "Zürich",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/mulesoft-integration-developer-zurich-13581",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "................ For our client from the banking sector in Zurich, we are looking for an experienced and motivated MuleSoft Integration Developer. Your Tasks: Design, develop and enhance data and process integrations using MuleSoft Implement and maintain interfaces connecting Salesforce, Avaloq and other Private Clients applications Translate business requirements into technical specifications and contribute to integration design and architectural decisions Manage the full development lifecycle, including development, testing, production releases and operational support Prepare synthetic test data and perform integration testing Create and maintain technical documentation Develop and support Salesforce integrations, CLI/PQT interfaces and document management integrations as part of the BVED migration Your Profile: Several years of software development experience with a focus on data and process integration Strong hands-on experience developing and implementing integrations using MuleSoft Solid understanding of software architecture, integration patterns and technical design decisions Experience across the full software development lifecycle, from development and testing through to ",
+      "tools": "",
+      "affinity": 25,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "456f1a5047ca1c13fcb07e7d94446fd7",
@@ -3448,6 +3618,57 @@
       "tools": "",
       "affinity": 16,
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "d79c98c4429ff0c0276a853de8dd8762",
+      "title": "IT Architekt / Lead Developer (m/w/d)",
+      "company": "Headsquare",
+      "location": "Munich",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/headsquare/it-architekt-lead-developer-munich-70751",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Deine Aufgaben Agenten und KI werden fester Bestandteil unseres Gestaltungsprozesses im Lösungsdesign für unsere Kunden. Agentische Entwicklung ist für uns ein strategisches Ziel – und du gestaltest diesen Weg von Anfang an aktiv mit. KI hebt unser Vorgehen, unsere Entwicklung und Lösungen effizient auf ein qualitativ neues Niveau. Gerade deshalb bleiben solide IT- und Architekturfähigkeiten die entscheidende Voraussetzung – denn erst sie versetzen dich in die Lage, gemeinsam mit der KI die richtigen Entscheidungen über Vorgehen und Lösung für unsere Kunden zu treffen und deren Qualität zu verantworten. Du gestaltest als IT Architekt oder Lead Developer gemeinsam mit Fachexperten IT-Systeme für komplexe Problemstellungen beim Kunden. Du erarbeitest moderne service-orientierte Integrationsarchitekturen zwischen Versicherern und Vertriebspartnern. Du entwirfst und verantwortest agentenbasierte und LLM-gestützte Architekturen. Du analysierst und strukturierst die Aufgabenstellungen in einem komplexen IT-Umfeld, und bewertest kritische Architekturentscheidungen und Handlungsoptionen, auch mit KI. Du etablierst KI-gestützte Entwicklungsprozesse in deinen Teams inkl. Evaluations- und Mon",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "0578396be86c1b65ab2e33b5df4cc134",
+      "title": "Zeichner/in EFZ Fachrichtung Architektur",
+      "company": "arb Architekten AG",
+      "location": "Bern, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/zeichnerin-efz-fachrichtung-architektur-66",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Zeichner/in EFZ Fachrichtung Architektur at arb Architekten AG in Bern, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "c6f696189da061c2c2362a9ec551168b",
+      "title": "Architekt/in mit Schwerpunkt Innenarchitektur 100%",
+      "company": "Penzel Architekten AG",
+      "location": "Zürich, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/architektin-mit-schwerpunkt-innenarchitektur-100",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Architekt/in mit Schwerpunkt Innenarchitektur 100% at Penzel Architekten AG in Zürich, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "c392c0fdc7a93a3514a0a4025da4b1db",
