@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14 13:48 UTC",
+  "generated_at": "2026-12-15 13:30 UTC",
   "stats": {
-    "total": 262,
+    "total": 271,
     "tools": [
       "Revit",
       "BIM",
@@ -10,25 +10,25 @@
       "BIM 360 / ACC",
       "SketchUp",
       "3D Modeling",
+      "Dynamo",
       "Rhino",
       "Adobe Suite",
-      "Dynamo",
-      "Enscape / Lumion",
       "Civil 3D",
+      "Enscape / Lumion",
       "ArchiCAD",
       "Twinmotion",
       "Grasshopper"
     ],
     "last_run": {
-      "id": 10,
-      "started_at": "2026-12-14 13:45:54",
-      "finished_at": "2026-12-14 13:48:38",
+      "id": 11,
+      "started_at": "2026-12-15 13:28:00",
+      "finished_at": "2026-12-15 13:30:41",
       "status": "completed",
       "total_scanned": 1340,
-      "total_saved": 147,
-      "total_new": 13,
-      "total_discarded": 1193,
-      "summary": "Escaneadas: 1340 | Aceptadas: 147 (Nuevas: 13) | Descartadas: 1193 | LinkedIn: 64, RIBA Jobs: 37, World-Architects: 28, Archinect: 0, Arbeitnow: 16, RemoteOK: 0, Remotive: 0, Jobicy: 2, Himalayas: 0"
+      "total_saved": 135,
+      "total_new": 9,
+      "total_discarded": 1205,
+      "summary": "Escaneadas: 1340 | Aceptadas: 135 (Nuevas: 9) | Descartadas: 1205 | LinkedIn: 62, RIBA Jobs: 38, World-Architects: 28, Archinect: 0, Arbeitnow: 4, RemoteOK: 0, Remotive: 0, Jobicy: 3, Himalayas: 0"
     }
   },
   "jobs": [
@@ -220,6 +220,23 @@
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks, BIM 360 / ACC • Afín: ISO 19650, Coordinación multidisciplinar, Infraestructura / Obra pública • En Colombia"
     },
     {
+      "id": "c6190c1a3e9d17ab53930985f1ea0450",
+      "title": "Communications Systems BIM Modeller",
+      "company": "WSP en Colombia",
+      "location": "Bogota, D.C., Capital District, Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/communications-systems-bim-modeller-at-wsp-en-colombia-4491615540",
+      "published_date": "2026-11-19",
+      "salary": "",
+      "description": "The Opportunity – Build the Future with Us Build the future with us – As a Communications Systems BIM Modeller , this is your chance to bring your BIM and Communications Systems design expertise to projects that shape the GTA and Southwestern Ontario's transportation infrastructure. In this role, you will contribute to future‑focused solutions and support a major digital transformation initiative within our Rail & Transit group. Your Impact Design and 3D model Communications Systems elements (e.g., PA, CCTV, Telephony, data network, DAS, fibre and copper links etc.), cable routing, conduit and duct bank routing, riser diagrams, and others. Prepare system and equipment installation details for project submission packages. Support Communications Systems Designers/Engineers with CAD/BIM tasks related to the Communications Systems designs, cabling routing, system calculations, equipment selection, etc. Apply and uphold WSP’s BIM standards, policies, and procedures. Coordinate with WSP’s host BIM/design team to optimize multi‑regional workflow efficiency. Work independently or collaboratively under the direction of senior technical leads, engineers, or BIM Lead. Contribute to continuous",
+      "tools": "Revit, BIM, AutoCAD, Navisworks, Dynamo, BIM 360 / ACC, Civil 3D, 3D Modeling",
+      "affinity": 84,
+      "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, Navisworks, Dynamo • Afín: Infraestructura / Obra pública • En Colombia"
+    },
+    {
       "id": "f67aacdc3bad7cb48ea07e62b3559ce9",
       "title": "ARQUITECTO JUNIOR",
       "company": "CAD & BIM SERVICES",
@@ -337,6 +354,23 @@
       "tools": "Revit, BIM, BIM 360 / ACC, Civil 3D, 3D Modeling",
       "affinity": 80,
       "affinity_notes": "Herramientas: Revit, BIM, BIM 360 / ACC, Civil 3D, 3D Modeling • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
+    },
+    {
+      "id": "1a1f963ddcf9a422b1d7fed27fbd32c8",
+      "title": "Coordinador/a BIM – Infraestructuras Eléctricas (Power & Energy)",
+      "company": "WSP in Canada",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-a-bim-%E2%80%93-infraestructuras-el%C3%A9ctricas-power-energy-at-wsp-in-canada-4500978699",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "📍 Madrid, Santander, Valladolid | 🏡 Presencial| ⏱️ Jornada Completa Construyendo juntos un futuro sostenible En WSP diseñamos el futuro de nuestras comunidades. Como una de las principales firmas globales de ingeniería y servicios profesionales, reunimos expertos en transporte e infraestructuras, edificación, energía, medio ambiente, agua y consultoría. En Europa Central, combinamos el conocimiento local con nuestra presencia internacional para desarrollar proyectos que generan un impacto positivo y duradero para nuestros clientes, las comunidades y el entorno. Actualmente estamos ampliando nuestro equipo de Energía y buscamos incorporar un/a coordinados BIM con experiencia en proyectos de transmisión eléctrica para ayudarnos a afrontar los retos del futuro. ¿Cuál será tu papel? En este puesto participarás en proyectos que requieren excelencia técnica, colaboración y una visión orientada al futuro, con la oportunidad de aprender, aportar valor, coordinar iniciativas, liderar equipos o influir en decisiones que marcan una diferencia real. Formarás parte de equipos que trabajan íntegramente bajo metodología BIM, colaborando en proyectos complejos de alcance nacional e internacional e",
+      "tools": "Revit, BIM, Grasshopper, Navisworks, Dynamo, BIM 360 / ACC, Civil 3D",
+      "affinity": 79,
+      "affinity_notes": "Herramientas: Revit, BIM, Grasshopper, Navisworks, Dynamo • Afín: ISO 19650, Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
     },
     {
       "id": "b0580fc23e06e9dced1ff6c2c6c380e0",
@@ -558,6 +592,23 @@
       "tools": "Revit, BIM, AutoCAD, Navisworks, BIM 360 / ACC, Civil 3D",
       "affinity": 72,
       "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, Navisworks, BIM 360 / ACC • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
+    },
+    {
+      "id": "daded37a4ef3bc672a7368615615cfa9",
+      "title": "BIM Modeler",
+      "company": "WorldTeams",
+      "location": "Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/bim-modeler-at-worldteams-4501981272",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Are you fascinated by the intersection of technology and design? If you have a passion for creating immersive digital representations of architectural projects, we have the perfect opportunity for you. As a BIM Modeler, you’ll be at the forefront of transforming architectural concepts into detailed and dynamic virtual models. Join us on this exciting journey! WorldTeams is an ecosystem where we go beyond traditional matchmaking. When you become a part of our network, you enter a world where your career journey is supported by a community of top-tier professionals and cutting-edge resources. You will get the chance to: Create and manage 3D models. Incorporate technical and design information into the models, including material specifications, construction details, plans, and more. Develop precise models tailored to the requirements of each project phase, encompassing visualization, development, quantity data collection, and construction document preparation. What you must bring to the table: A bachelor’s degree in Architecture, Civil Engineering, or a related field. Proficiency in Revit. +3 years of proven experience with BIM. Advanced English proficiency. A Great Plus: US working e",
+      "tools": "Revit, BIM",
+      "affinity": 69,
+      "affinity_notes": "Herramientas: Revit, BIM • Afín: Infraestructura / Obra pública • En Colombia"
     },
     {
       "id": "9359e3b0968dc0e949ebacd2eaf6845a",
@@ -1291,6 +1342,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit • Afín: Fit-out / Comercial • En Europa"
     },
     {
+      "id": "85682515d1783ed8d6d7eb8e70681c24",
+      "title": "Arquitecto/a Junior Hospitality",
+      "company": "G4 Group Architecture, Engineering and Design",
+      "location": "Barcelona, Catalonia, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-junior-hospitality-at-g4-group-architecture-engineering-and-design-4498780296",
+      "published_date": "2026-12-10",
+      "salary": "",
+      "description": "¿Qué es G4 Group? En G4 Group somos una firma internacional de arquitectura , ingeniería , diseño y construcción con sedes en Barcelona , Madrid , Turín , París y Dubái . Nuestro enfoque multidisciplinar nos permite desarrollar proyectos complejos en distintos mercados, con especial foco en sectores como retail, hospitality y arquitectura de alto estándar. Con más de 25 años de experiencia , integramos diseño, innovación y precisión técnica en todas las fases del proyecto, desde la arquitectura y el diseño conceptual hasta el interiorismo y el desarrollo de soluciones a medida. Nuestro equipo, formado por más de 250 profesionales , trabaja en un entorno dinámico y altamente colaborativo, donde la creatividad, la evolución y la calidad en la ejecución impulsan cada proyecto. Actualmente buscamos incorporar un/a Arquitecto/a Junior Hospitality para nuestras oficinas de Barcelona , que se una a nuestro equipo y participe en el desarrollo de proyectos de alcance nacional e internacional. ¿Cuál será tu misión en el puesto? Como Arquitecto/a Junior Hospitality , participarás en el desarrollo y la gestión de proyectos arquitectónicos, colaborando en la fase de ejecución. ¿Qué responsabili",
+      "tools": "AutoCAD, Adobe Suite",
+      "affinity": 55,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD, Adobe Suite • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
+    },
+    {
       "id": "0fcb9a0868025aff9946882fd4d516d3",
       "title": "Architectural Technician",
       "company": "Smith Architects Ltd",
@@ -1408,6 +1476,23 @@
       "tools": "Revit",
       "affinity": 54,
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit • Afín: Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "2edc78757e65fcf811e81f8ec481eeb0",
+      "title": "Architectural Technician",
+      "company": "Penguin Recruitment",
+      "location": "Hampshire, Southampton, UK",
+      "region": "Europa",
+      "modality": "Híbrido",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32774/architectural-technician/",
+      "published_date": "2026-12-06",
+      "salary": "£34000 - £40000 per annum + Company Benefits",
+      "description": "Architectural Technician Location: Southampton Salary: £34-40,000 A forward-thinking, design-led architectural practice is seeking a talented Architectural Technician to join its growing studio in Southampton. With a strong track record in high-quality residential work, the practice partners directly with leading UK housebuilders to deliver innovative, design-driven housing solutions at scale. This role is ideal for a technician with proven housebuilder experience who understands the pace, standards and commercial demands of volume housing, and who wants to contribute to large-scale residential schemes within a supportive, ambitious team that values both technical excellence and creative design. Benefits Hybrid working after probation. Generous holiday allowance, increasing with length of service. A supportive culture that promotes wellbeing and a healthy work-life balance. Clear career development pathways and ongoing professional training. Architectural Technician Responsibilities Prepare accurate, detailed technical drawings for large-scale housebuilder residential projects. Work directly with housebuilder clients, adapting house type designs and layouts to site-specific require",
+      "tools": "BIM",
+      "affinity": 54,
+      "affinity_notes": "Herramientas: BIM • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
     },
     {
       "id": "344c1127b311027f382cc6f043db6502",
@@ -1563,23 +1648,6 @@
       "affinity_notes": "Herramientas: AutoCAD, Adobe Suite, ArchiCAD, SketchUp • Afín: Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
     },
     {
-      "id": "2edc78757e65fcf811e81f8ec481eeb0",
-      "title": "Architectural Technician",
-      "company": "Penguin Recruitment",
-      "location": "Hampshire, Southampton, UK",
-      "region": "Europa",
-      "modality": "Híbrido",
-      "language": "Inglés",
-      "source": "RIBA Jobs",
-      "url": "https://jobs.architecture.com/job/32774/architectural-technician/",
-      "published_date": "2026-12-06",
-      "salary": "£34000 - £40000 per annum + Company Benefits",
-      "description": "Architectural Technician Location: Southampton Salary: £34,000 - £40,000 A forward-thinking, design-led architectural practice is seeking a talented Senior Architectural Technician to join its growing Southampton studio. With a strong reputation for delivering high-quality residential projects, the practice works closely with leading UK house builders to create innovative, design-driven housing solutions. This is a fantastic opportunity to take on a key role in the delivery of large-scale residential schemes, working within a supportive, ambitious team that values both technical excellence and creative design. Benefits: Hybrid working after probation Generous holiday allowance, increasing with service A supportive culture that promotes wellbeing and a healthy work-life balance Clear career development pathways and ongoing professional training Key Responsibilities: Prepare accurate, detailed technical drawings for large-scale residential projects Collaborate with architects, consultants, engineers and clients to achieve design and regulatory objectives Ensure all technical outputs comply with Building Regulations and NHBC requirements Provide guidance and mentorship to junior techn",
-      "tools": "BIM",
-      "affinity": 51,
-      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: BIM • Afín: Documentación técnica • En Europa"
-    },
-    {
       "id": "f8fcc8c2cf66c09e77d93c2c2a7e3191",
       "title": "Bim Modeler",
       "company": "WSP en México",
@@ -1614,21 +1682,21 @@
       "affinity_notes": "Herramientas: BIM • En Colombia"
     },
     {
-      "id": "c6190c1a3e9d17ab53930985f1ea0450",
-      "title": "Communications Systems BIM Modeller",
-      "company": "WSP en Colombia",
-      "location": "Bogota, D.C., Capital District, Colombia",
-      "region": "Colombia",
+      "id": "6be814dba5ac376de59fdcd6196d9cf1",
+      "title": "Projektarchitekt:in Revit/BIM",
+      "company": "Christ & Gantenbein",
+      "location": "Basel, Switzerland",
+      "region": "Europa",
       "modality": "Presencial",
       "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://co.linkedin.com/jobs/view/communications-systems-bim-modeller-at-wsp-en-colombia-4491615540",
-      "published_date": "2026-11-19",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/projektarchitektin-revitbim",
+      "published_date": "2026-12-15",
       "salary": "",
-      "description": "Communications Systems BIM Modeller - WSP en Colombia (Bogota, D.C., Capital District, Colombia). Búsqueda: Modelador BIM.",
-      "tools": "BIM",
-      "affinity": 51,
-      "affinity_notes": "Herramientas: BIM • En Colombia"
+      "description": "Projektarchitekt:in Revit/BIM at Christ & Gantenbein in Basel, Switzerland.",
+      "tools": "Revit, BIM",
+      "affinity": 50,
+      "affinity_notes": "Herramientas: Revit, BIM • En Europa"
     },
     {
       "id": "2b5c524c3cb05cdaa796256344c26977",
@@ -1920,6 +1988,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD • Afín: Documentación técnica • En Europa"
     },
     {
+      "id": "1e41958325d29f54543ba51e68c3ff6e",
+      "title": "Junior Architect",
+      "company": "Somos |M|",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/junior-architect-at-somos-m-4501974316",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Junior Architect - Somos |M| (Madrid, Community of Madrid, Spain). Búsqueda: Junior Architect.",
+      "tools": "",
+      "affinity": 43,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+    },
+    {
       "id": "792b99415993f1f43590fd9cf4f39d91",
       "title": "Junior Technical Design Coordinator",
       "company": "Locri Recruitment",
@@ -2107,6 +2192,23 @@
       "affinity_notes": "Herramientas: BIM • Afín: Coordinación multidisciplinar • En Europa"
     },
     {
+      "id": "15a92f282126a72ee1a1d5b5c61aeba2",
+      "title": "Architectural Designer II",
+      "company": "CRB",
+      "location": "Rockville, MD (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/architectural-designer-ii-at-crb-4470476633",
+      "published_date": "2026-11-26",
+      "salary": "",
+      "description": "Architectural Designer II - CRB (Rockville, MD (Remote)). Búsqueda: Architectural Designer.",
+      "tools": "",
+      "affinity": 39,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
       "id": "1ffcd7e93535fdfe3af552eaba3b67d1",
       "title": "COORDINADOR/A BIM - ZARAGOZA | CENTRO DE DATOS",
       "company": "Carbonell Figueras",
@@ -2173,23 +2275,6 @@
       "tools": "",
       "affinity": 35,
       "affinity_notes": "En Europa"
-    },
-    {
-      "id": "1a1f963ddcf9a422b1d7fed27fbd32c8",
-      "title": "Coordinador/a BIM – Infraestructuras Eléctricas (Power & Energy)",
-      "company": "WSP in Canada",
-      "location": "Madrid, Community of Madrid, Spain",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/coordinador-a-bim-%E2%80%93-infraestructuras-el%C3%A9ctricas-power-energy-at-wsp-in-canada-4500978699",
-      "published_date": "2026-12-14",
-      "salary": "",
-      "description": "Coordinador/a BIM – Infraestructuras Eléctricas (Power & Energy) - WSP in Canada (Madrid, Community of Madrid, Spain). Búsqueda: BIM Coordinator.",
-      "tools": "BIM",
-      "affinity": 35,
-      "affinity_notes": "Herramientas: BIM • En Europa"
     },
     {
       "id": "b30fc709126bb3ff8ea92ee4e72defa4",
@@ -2373,7 +2458,7 @@
       "url": "https://co.linkedin.com/jobs/view/arquitecto-a-junior-de-ia-at-porvenir-pensiones-y-cesant%C3%ADas-4480703173",
       "published_date": "2026-11-17",
       "salary": "",
-      "description": "Arquitecto/a Junior de IA - Porvenir Pensiones y Cesantías (Bogota, D.C., Capital District, Colombia). Búsqueda: Arquitecto Junior.",
+      "description": "🚀 ¡Únete a nuestro equipo como Arquitecto/a Junior de IA! En Porvenir estamos fortaleciendo nuestras capacidades de Inteligencia Artificial y buscamos una persona apasionada por transformar ideas en soluciones innovadoras que generen valor real para el negocio. Si te motiva diseñar arquitecturas de IA, construir agentes inteligentes y conectar la tecnología con las necesidades de las personas, esta oportunidad es para ti. 🌈 Nuestro compromiso En Porvenir creemos en la diversidad e inclusión. Nuestros procesos de selección se basan en el talento y las habilidades, sin distinción de género, edad, orientación sexual, discapacidad, raza o religión. ¿Cuál será tu propósito? Diseñar y desarrollar soluciones de Inteligencia Artificial alineadas con las necesidades del negocio, asegurando su integración con procesos, sistemas y usuarios para generar valor tangible y sostenible. ¿Qué harás? ✅ Diseñar soluciones de IA de extremo a extremo orientadas a la generación de valor. ✅ Traducir necesidades de negocio en arquitecturas y funcionalidades viables de Inteligencia Artificial. ✅ Diseñar agentes inteligentes, soluciones basadas en LLMs y arquitecturas RAG. ✅ Integrar soluciones de IA con sis",
       "tools": "",
       "affinity": 34,
       "affinity_notes": "Nivel Junior/0-3 años • En Colombia"
@@ -2496,23 +2581,6 @@
       "tools": "",
       "affinity": 32,
       "affinity_notes": "Afín: Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
-    },
-    {
-      "id": "85682515d1783ed8d6d7eb8e70681c24",
-      "title": "Arquitecto/a Junior Hospitality",
-      "company": "G4 Group Architecture, Engineering and Design",
-      "location": "Barcelona, Catalonia, Spain",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-junior-hospitality-at-g4-group-architecture-engineering-and-design-4498780296",
-      "published_date": "2026-12-10",
-      "salary": "",
-      "description": "Arquitecto/a Junior Hospitality - G4 Group Architecture, Engineering and Design (Barcelona, Catalonia, Spain). Búsqueda: Junior Architect.",
-      "tools": "",
-      "affinity": 32,
-      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
     },
     {
       "id": "1d0a0058ec300b36ed3991b2851d7707",
@@ -3161,6 +3229,23 @@
       "affinity_notes": "En Europa"
     },
     {
+      "id": "c99521ad844731935a7a8ba7bd9fb5eb",
+      "title": "Technical Lead - Golang",
+      "company": "Nearform",
+      "location": "UK (Remote)",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/162099-technical-lead-golang",
+      "published_date": "2026-12-15",
+      "salary": "",
+      "description": "This is a permanent, full-time remote opportunity open to candidates based in the UK. While the role is primarily remote, occasional travel to client sites across the UK may be required to attend meetings, workshops and other project-related activities. About Nearform Nearform is an independent team of data & AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we partner with ambitious enterprises to deliver enduring impact. Our deep expertise in solving the world’s most complex digital problems, along with our collaborative, people-first approach, enables enterprises to build breakthrough products and modernise legacy systems by unleashing the power of AI. Today, our team of 500 experts in 20+ countries is trusted by leading enterprises including Lululemon, Puma, Sun Life, Starbucks, Travelex, Virgin Media 02, and Walmart. As part of our Engineering function, you will work closely with clients to translate complex business requirements into innovative digital products. Whether you are a Senior Engineer,",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Europa)"
+    },
+    {
       "id": "6f135299c250afeedd7d8cf6992edc69",
       "title": "Product Lead, Predictive Platform",
       "company": "6sense",
@@ -3618,6 +3703,74 @@
       "tools": "",
       "affinity": 16,
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "a0f35c21dab35be600e1ab4f62a72d3f",
+      "title": "Praktikant/Werkstudent Audiovisuelle Systemplanung (m/w/d)",
+      "company": "Müller-BBM Building Solutions GmbH",
+      "location": "Planegg, Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/praktikantwerkstudent-audiovisuelle-systemplanung-mwd",
+      "published_date": "2026-12-15",
+      "salary": "",
+      "description": "Praktikant/Werkstudent Audiovisuelle Systemplanung (m/w/d) at Müller-BBM Building Solutions GmbH in Planegg, Germany.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "f2e5f4ee46d70a6a9ecd7495dff1a2ab",
+      "title": "Praktikant/Werkstudent thermische Bauphysik (m/w/d)",
+      "company": "Müller-BBM Building Solutions GmbH",
+      "location": "Berlin oder Stuttgart, Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/praktikantwerkstudent-thermische-bauphysik-mwd",
+      "published_date": "2026-12-15",
+      "salary": "",
+      "description": "Praktikant/Werkstudent thermische Bauphysik (m/w/d) at Müller-BBM Building Solutions GmbH in Berlin oder Stuttgart, Germany.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "d9e77996ae8bbaf750f3a942ac0148fe",
+      "title": "Praktikant/Werkstudent Brandschutz (m/w/d)",
+      "company": "Müller-BBM Building Solutions GmbH",
+      "location": "Planegg, Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/praktikantwerkstudent-brandschutz-mwd",
+      "published_date": "2026-12-15",
+      "salary": "",
+      "description": "Praktikant/Werkstudent Brandschutz (m/w/d) at Müller-BBM Building Solutions GmbH in Planegg, Germany.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "76d4728d1c95f5c419bd225b2c0f4d6f",
+      "title": "Beratungsingenieur Brandschutz (m/w/d)",
+      "company": "Müller-BBM Building Solutions GmbH",
+      "location": "Berlin, Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/beratungsingenieur-brandschutz-mwd",
+      "published_date": "2026-12-15",
+      "salary": "",
+      "description": "Beratungsingenieur Brandschutz (m/w/d) at Müller-BBM Building Solutions GmbH in Berlin, Germany.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "d79c98c4429ff0c0276a853de8dd8762",
