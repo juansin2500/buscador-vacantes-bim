@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16 12:46 UTC",
+  "generated_at": "2026-12-17 12:44 UTC",
   "stats": {
-    "total": 287,
+    "total": 297,
     "tools": [
       "Revit",
       "BIM",
       "AutoCAD",
       "Navisworks",
       "BIM 360 / ACC",
-      "3D Modeling",
       "SketchUp",
+      "3D Modeling",
       "Dynamo",
       "Rhino",
       "Adobe Suite",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 12,
-      "started_at": "2026-12-16 12:44:18",
-      "finished_at": "2026-12-16 12:46:57",
+      "id": 13,
+      "started_at": "2026-12-17 12:41:18",
+      "finished_at": "2026-12-17 12:44:00",
       "status": "completed",
-      "total_scanned": 1341,
-      "total_saved": 144,
-      "total_new": 16,
-      "total_discarded": 1197,
-      "summary": "Escaneadas: 1341 | Aceptadas: 144 (Nuevas: 16) | Descartadas: 1197 | LinkedIn: 62, RIBA Jobs: 38, World-Architects: 29, Archinect: 0, Arbeitnow: 11, RemoteOK: 1, Remotive: 0, Jobicy: 3, Himalayas: 0"
+      "total_scanned": 1339,
+      "total_saved": 136,
+      "total_new": 10,
+      "total_discarded": 1203,
+      "summary": "Escaneadas: 1339 | Aceptadas: 136 (Nuevas: 10) | Descartadas: 1203 | LinkedIn: 58, RIBA Jobs: 39, World-Architects: 31, Archinect: 0, Arbeitnow: 5, RemoteOK: 1, Remotive: 0, Jobicy: 2, Himalayas: 0"
     }
   },
   "jobs": [
@@ -152,6 +152,23 @@
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks, Dynamo, BIM 360 / ACC • Afín: ISO 19650, Coordinación multidisciplinar, Permisos / Normativa • En Europa"
     },
     {
+      "id": "005c0d87f9b0b7b084e3ae1109469ec5",
+      "title": "BIM Modeler",
+      "company": "Bastion Systems Sdn  Bhd",
+      "location": "Cheras, Selangor, Malaysia (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://my.linkedin.com/jobs/view/bim-modeler-at-bastion-systems-sdn-bhd-4502313606",
+      "published_date": "2026-12-17",
+      "salary": "",
+      "description": "About the Role Support our project team by producing accurate BIM models and drawings for M&E/ELV projects. Ideal for someone detail‑oriented, organised and passionate about digital construction. Key Responsibilities Develop and update 2D/3D BIM models using Revit, AutoCAD, Navisworks. Prepare shop drawings, coordination drawings and as‑built drawings. Interpret architectural, structural and MEP designs for accurate modelling. Coordinate with engineers, architects, subcontractors and suppliers. Perform clash detection and resolve design issues. Ensure all drawings/models comply with BEP and project standards. Support quantity take‑offs, construction sequencing and visualisation tasks. Requirements Diploma/Degree in Engineering Technology, Architecture, BIM Technology or other related technical fields. Skilled in AutoCAD, Revit, BIM tools and MS Office. Good command of BM, English and Mandarin. Min 2 years BIM/drafting experience (M&E/ELV preferred). Experience with AEC software (AutoCAD, Revit, Navisworks, BIM 360/ACC, Autodesk Forma) is an advantage. Familiar with LOD 100–500 BIM modelling standards is an advantage. Fresh graduates with strong technical skills are encouraged to ap",
+      "tools": "Revit, BIM, AutoCAD, Navisworks, BIM 360 / ACC",
+      "affinity": 88,
+      "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, Navisworks, BIM 360 / ACC • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
       "id": "4115e66746c1bfcf29d3647e6d2ec46c",
       "title": "Architectural Designer - Junior",
       "company": "Gensler",
@@ -269,6 +286,23 @@
       "tools": "Revit, BIM, AutoCAD",
       "affinity": 84,
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM, AutoCAD • Afín: Documentación técnica, Coordinación multidisciplinar • En Europa"
+    },
+    {
+      "id": "8061c92b83d159474dcb3078f1d4bf89",
+      "title": "ARQUITECTO JUNIOR DE PROYECTOS REVIT",
+      "company": "MG HUMAN SOLUTIONS",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Español",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-junior-de-proyectos-revit-at-mg-human-solutions-4501683543",
+      "published_date": "2026-12-17",
+      "salary": "",
+      "description": "Para Importante Empresa Promotora-Constructora en Madrid, buscamos ARQUITECTO JUNIOR DE PROYECTOS REVIT para incorporarse al Departamento de Arquitectura y Proyectos. PRINCIPALES RESPONSABILIDADES: • Planificación, coordinación y organización de las tareas productivas y técnicas de acuerdo con los objetivos y procedimientos marcados por el Departamento de Arquitectura y Proyectos. • Elaboración de documentación de proyectos básicos para la obtención de licencias. • Elaboración de proyectos de ejecución. • Modelado de Arquitectura, Estructura o Instalaciones en cada caso, con REVIT Architecture, Structure o MEP, AutoCAD y SketchUp. • Seguimiento de las obras de edificación de su responsabilidad. Interacción con el personal interno y externo de obra. • Dirección Facultativa de los proyectos de su responsabilidad. • Elaboración de soluciones técnicas y constructivas, en colaboración con el resto del equipo técnico. REQUISITOS FUNDAMENTALES DEL CANDIDATO: • Licenciado en Arquitectura. • Experiencia laboral previa y demostrable en posiciones similares (proyectos de edificación residencial) entre 1 y 3 años. • Experiencia en la elaboración de proyectos básicos para la obtención de licenc",
+      "tools": "Revit, BIM, AutoCAD, SketchUp",
+      "affinity": 82,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM, AutoCAD, SketchUp • Afín: Coordinación multidisciplinar • En Europa"
     },
     {
       "id": "4952222abead5e1ef29403dd06446caf",
@@ -643,6 +677,23 @@
       "tools": "Revit, AutoCAD",
       "affinity": 69,
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, AutoCAD • Afín: Documentación técnica, Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "1e41958325d29f54543ba51e68c3ff6e",
+      "title": "Junior Architect",
+      "company": "Somos |M|",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/junior-architect-at-somos-m-4501974316",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Company Description Somos |M| is a small studio focused on INTERIOR DESIGN and REAL ESTATE SERVICES, offering turnkey investment projects for clients who seek end-to-end solutions. The team combines architecture and interior design to create functional, aesthetically driven spaces tailored to each project. In addition, Somos |M| provides personalized real estate services (SALES, PURCHASES, and RENTALS in Madrid), guiding clients through property selection, renovation, and optimization. The studio values creativity, practicality, and close collaboration with clients to deliver high-quality results. Role Description The Junior Architect role at Somos |M| is an on-site position full-time based in Chamartin area (Madrid). Day-to-day tasks include preparing layouts and 3D models, coordinating project details, and contributing to turnkey investment project proposals. The Junior Architect also assists in aligning architectural solutions with real estate requirements, helping ensure that designs are feasible, functional, and aligned with client expectations. This role involves regular communication with clients and include occasional visits to project sites. Qualifications Bachelor’s degre",
+      "tools": "Revit, AutoCAD, SketchUp",
+      "affinity": 68,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, AutoCAD, SketchUp • En Europa"
     },
     {
       "id": "759d07d4db924ab95ad589753974d577",
@@ -1119,6 +1170,23 @@
       "tools": "Revit",
       "affinity": 60,
       "affinity_notes": "Herramientas: Revit • Afín: Documentación técnica • En Colombia"
+    },
+    {
+      "id": "ee65e062eee050231c6ca7d151e201c3",
+      "title": "Aprendiz Arquitectura",
+      "company": "Skechers",
+      "location": "Bogota, D.C., Capital District, Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Español",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/aprendiz-arquitectura-at-skechers-4503459829",
+      "published_date": "2026-12-17",
+      "salary": "",
+      "description": "¿Qué vas a aprender y hacer? Apoyar el seguimiento de proyectos de apertura y remodelación de tiendas. Apoyar la elaboración y actualización de planos, levantamientos y renders. Apoyar la programación y el seguimiento del mantenimiento preventivo y correctivo de tiendas, oficina y centro de distribución. Apoyar la gestión con proveedores y contratistas: cotizaciones, cronogramas y verificación de obras. Llevar el registro de solicitudes de mantenimiento, inventarios y reportes del área. ¿Qué buscamos? Estudiante técnico, tecnólogo o profesional en Arquitectura, Diseño de Interiores, Construcción, Obras Civiles, Mantenimiento o afines. Manejo de AutoCAD y SketchUp (deseable Revit) y Excel. Disponibilidad para iniciar la etapa productiva en Enero 2027 Organización, comunicación y ganas de aprender. No haber tenido contrato de aprendizaje anteriormente. Acerca de Skechers Skechers, una empresa global Fortune 500®, desarrolla y comercializa una amplia gama de calzado, ropa y accesorios de estilo de vida y deportivos. Con presencia en más de 180 países y territorios, Skechers conecta a los clientes con sus productos a través de grandes almacenes y tiendas especializadas, comercio electr",
+      "tools": "Revit, AutoCAD, SketchUp",
+      "affinity": 59,
+      "affinity_notes": "Herramientas: Revit, AutoCAD, SketchUp • Afín: Documentación técnica, Fit-out / Comercial • En Colombia"
     },
     {
       "id": "d7161aff819635a4dce7db5ca88d1b23",
@@ -2005,23 +2073,6 @@
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD • Afín: Documentación técnica • En Europa"
     },
     {
-      "id": "1e41958325d29f54543ba51e68c3ff6e",
-      "title": "Junior Architect",
-      "company": "Somos |M|",
-      "location": "Madrid, Community of Madrid, Spain",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/junior-architect-at-somos-m-4501974316",
-      "published_date": "2026-12-14",
-      "salary": "",
-      "description": "Junior Architect - Somos |M| (Madrid, Community of Madrid, Spain). Búsqueda: Junior Architect.",
-      "tools": "",
-      "affinity": 43,
-      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
-    },
-    {
       "id": "792b99415993f1f43590fd9cf4f39d91",
       "title": "Junior Technical Design Coordinator",
       "company": "Locri Recruitment",
@@ -2292,6 +2343,23 @@
       "tools": "",
       "affinity": 39,
       "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "ee1043a9d65596e54d6e2864429c2f86",
+      "title": "Architectural Technologist/Experienced Part 2",
+      "company": "Penguin Recruitment",
+      "location": "Cardiff, UK",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32804/architectural-technologist-experienced-part-2-/",
+      "published_date": "2026-12-17",
+      "salary": "£28000 - £34000 per annum + Company Benefits",
+      "description": "Architectural Technologist Location: Cardiff Salary: £28-34,000A well-respected architectural practice is looking to appoint an Architectural Technolo",
+      "tools": "",
+      "affinity": 37,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
     },
     {
       "id": "8b13c65edaf92b498ea68e2112fae816",
@@ -2923,6 +2991,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Remoto (Worldwide)"
     },
     {
+      "id": "b9131153f840e2f5acb3b55fca8252c4",
+      "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
+      "company": "nowon AG",
+      "location": "Lucerne (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+      "published_date": "2026-12-16",
+      "salary": "",
+      "description": "Data & ML Engineer About nowon We're nowon AG , an early-stage Swiss deep-tech startup backed by Innosuisse and leading music industry investors. Our mission is to reimagine how music usage is identified, reported, and attributed, enabling greater transparency, efficiency, and fairness across the music industry through our in-house AI technology and B2B products. We're a small, ambitious, interdisciplinary team of live music professionals, product builders, music AI researchers, and engineers, working remotely across Europe. Together, we combine deep R&D with real-world product expertise to solve meaningful challenges in the music industry. Your Role We're looking for a curious and ambitious Data & ML Engineer who's excited to work at the intersection of data engineering, machine learning, and music technology. You'll work with complex and fragmented music industry data, tackling challenges around data integration, quality, and consistency while building scalable solutions that power our products. As part of a small, interdisciplinary team, you'll have the freedom to explore new ideas, shape technical decisions, and take ownership of solutions from concept to production. Tasks Your",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
       "id": "c7f139440e69c3dd0bd4757496912786",
       "title": "Engineering Manager - App Stores",
       "company": "Canonical",
@@ -3518,6 +3603,40 @@
       "affinity_notes": "Remoto (Worldwide)"
     },
     {
+      "id": "0d941ef5aff13192707914dfbb876afe",
+      "title": "Audit Technology Enablement Manager",
+      "company": "Datasnipper",
+      "location": "Amsterdam",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/datasnipper/audit-technology-enablement-manager-amsterdam-272062",
+      "published_date": "2026-12-17",
+      "salary": "",
+      "description": "Audit Technology Enablement Manager We are looking for a skilled and passionate Audit Technology Enablement Manager to join our Revenue Enablement team in Amsterdam. Working in a high-growth scale-up, you’ll have the unique opportunity to empower our global revenue teams through impactful technical training, scalable enablement programs, and industry expertise, helping drive customer success while contributing to a company transforming the world of audit and finance. Why DataSnipper? We believe trust is essential to how society works. Every day, we rely on information that's been independently verified, from financial statements to the products we buy, to the sustainability claims companies make. Behind that trust are audit and finance professionals who examine evidence, verify information and hold organizations accountable. At DataSnipper, we build AI solutions that empower those professionals to make those judgements. With Alwin by DataSnipper, our new agentic platform, AI agents now take on end-to-end audit and finance procedures, while every conclusion stays traceable to its source. That frees professionals to focus on the judgment and expertise that make their work so importan",
+      "tools": "",
+      "affinity": 25,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "cf6ce69b132dae49f4f3807ffc624b6e",
+      "title": "Architecte 80-100%",
+      "company": "Atelier Modus Sàrl",
+      "location": "Fribourg, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/architecte-80-100-3",
+      "published_date": "2026-12-17",
+      "salary": "",
+      "description": "Architecte 80-100% at Atelier Modus Sàrl in Fribourg, Switzerland.",
+      "tools": "",
+      "affinity": 25,
+      "affinity_notes": "En Europa"
+    },
+    {
       "id": "83fcee0215c2477189a70ec642e2828f",
       "title": "Application Security Manager",
       "company": "Alma",
@@ -3807,6 +3926,23 @@
       "affinity_notes": "En Europa"
     },
     {
+      "id": "ea43a445385e18afe92e9dffa9b8ea46",
+      "title": "IT Enterprise Architekt (m/w/d)",
+      "company": "Pixida Group",
+      "location": "Munich",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Alemán / Otro",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/pixida-group/it-enterprise-architekt-munich-434305",
+      "published_date": "2026-12-16",
+      "salary": "",
+      "description": "Du möchtest komplexe IT-Landschaften gestalten, Zusammenhänge transparent machen und die technologische Zukunft aktiv mitprägen? Mit deinem Fokus auf Enterprise-Architektur, Integration und Governance arbeitest du gemeinsam mit weiteren Architektur-Expert:innen an der strategischen Weiterentwicklung eines zentralen IT-Fachbereichs. Dabei bringst du unterschiedliche Stakeholder zusammen, entwickelst tragfähige Architekturziele und sorgst dafür, dass fachliche und technische Anforderungen in nachhaltige Lösungen überführt werden. Klingt nach der richtigen Herausforderung für dich? Dann freuen wir uns auf deine Bewerbung! Was du bei uns machst • Verantwortungsvolle Architekturrolle mit hoher Sichtbarkeit und Gestaltungsspielraum. • Arbeit in einem anspruchsvollen Transformations- und Architekturumfeld. • Enge Zusammenarbeit mit unterschiedlichen Fach- und IT-Bereichen. • Regelmäßige persönlicher Zusammenarbeit vor Ort beim Kunden (Reisebereitschaft für Kundentermine). Was du mitbringst • Berufserfahrung (3-7 Jahre) als Enterprise Architect, Lead Architect oder in einer vergleichbaren Rolle. • Erfahrung in komplexen IT-Landschaften mit zahlreichen Abhängigkeiten und Integrationen. • Se",
+      "tools": "",
+      "affinity": 21,
+      "affinity_notes": "En Europa"
+    },
+    {
       "id": "35247a68bb0c4ae7f80ac1fef428b430",
       "title": "Project Engineer - Robotic Cells",
       "company": "Sereact GmbH",
@@ -3890,6 +4026,40 @@
       "tools": "",
       "affinity": 16,
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "1fe62d0bf2c7d5c57742babb2a09a683",
+      "title": "Architekt(in) / Zeichnerin(in)",
+      "company": "MADE IN",
+      "location": "Genf 6, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/architekt-in-zeichnerin-in",
+      "published_date": "2026-12-17",
+      "salary": "",
+      "description": "Architekt(in) / Zeichnerin(in) at MADE IN in Genf 6, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "60efe11dbc176d16eecac916bf6ed9ad",
+      "title": "Praktikum Architektur",
+      "company": "W2H Architekten AG",
+      "location": "Bern, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/praktikum-architektur-77",
+      "published_date": "2026-12-17",
+      "salary": "",
+      "description": "Praktikum Architektur at W2H Architekten AG in Bern, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "bef23349f35cc43d2bb479dd3b55af1b",
