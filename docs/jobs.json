@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19 12:38 UTC",
+  "generated_at": "2026-12-20 12:41 UTC",
   "stats": {
-    "total": 341,
+    "total": 346,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 15,
-      "started_at": "2026-12-19 12:36:29",
-      "finished_at": "2026-12-19 12:38:29",
+      "id": 16,
+      "started_at": "2026-12-20 12:39:19",
+      "finished_at": "2026-12-20 12:41:29",
       "status": "completed",
-      "total_scanned": 1351,
-      "total_saved": 150,
-      "total_new": 23,
-      "total_discarded": 1201,
-      "summary": "Escaneadas: 1351 | Aceptadas: 150 (Nuevas: 23) | Descartadas: 1201 | LinkedIn: 66, RIBA Jobs: 38, World-Architects: 31, Archinect: 1, Arbeitnow: 11, RemoteOK: 1, Remotive: 0, Jobicy: 2, Himalayas: 0"
+      "total_scanned": 1345,
+      "total_saved": 147,
+      "total_new": 5,
+      "total_discarded": 1198,
+      "summary": "Escaneadas: 1345 | Aceptadas: 147 (Nuevas: 5) | Descartadas: 1198 | LinkedIn: 68, RIBA Jobs: 41, World-Architects: 31, Archinect: 1, Arbeitnow: 4, RemoteOK: 1, Remotive: 0, Jobicy: 1, Himalayas: 0"
     }
   },
   "jobs": [
@@ -696,6 +696,23 @@
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Colombia"
     },
     {
+      "id": "ccb5e0362d15c07ba7c36a0b815f65c8",
+      "title": "BIM Modeler - MEP",
+      "company": "Focal",
+      "location": "Thrissur, Kerala, India (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/bim-modeler-mep-at-focal-4502072782",
+      "published_date": "2026-12-18",
+      "salary": "",
+      "description": "About Focal ME Focal Middle East is a boutique integrated consultancy delivering cost management, engineering, and sustainability services under one roof. We partner with leading clients across the Middle East to deliver a diverse portfolio of projects, including large-scale residential, commercial, mixed-use, hospitality, healthcare, and high-rise developments. About the Role We are looking for an experienced and detail-oriented MEP BIM Modelers to join our growing team in India. The successful candidate will support the delivery of BIM projects through accurate modelling, drawing production and project documentation. Working closely with Senior Modellers and the wider project team, you will be responsible for delivering high-quality outputs in line with project requirements, BIM standards and agreed timelines. Key Responsibilities Undertake BIM modelling and drawing production using Revit and other relevant software. Develop and maintain accurate BIM models in accordance with project specifications, standards and established workflows. Prepare and update drawings and project documentation to meet project requirements. Apply a good understanding of MEP engineering systems, modelli",
+      "tools": "Revit, BIM",
+      "affinity": 73,
+      "affinity_notes": "Herramientas: Revit, BIM • Afín: Coordinación multidisciplinar, Fit-out / Comercial • Remoto (Worldwide)"
+    },
+    {
       "id": "e473d4038aa52ac034e5fd367bf39ed2",
       "title": "Arquitecto",
       "company": "Aval Valor Compartido - AVC",
@@ -864,6 +881,23 @@
       "tools": "Revit, BIM",
       "affinity": 68,
       "affinity_notes": "Herramientas: Revit, BIM • Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
+      "id": "ee1043a9d65596e54d6e2864429c2f86",
+      "title": "Architectural Technologist/Experienced Part 2",
+      "company": "Penguin Recruitment",
+      "location": "Cardiff, UK",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32804/architectural-technologist-experienced-part-2-/",
+      "published_date": "2026-12-17",
+      "salary": "£28000 - £34000 per annum + Company Benefits",
+      "description": "Architectural Technologist Location: Cardiff Salary: £28-34,000 A well-respected architectural practice is looking to appoint an Architectural Technologist to join its busy, expanding studio in Cardiff. This is a great opportunity for a driven and ambitious Architectural Technologist who enjoys a fast-paced environment and wants genuine responsibility on live projects from day one. You will work on quick-turnaround projects from feasibility through to construction, across sectors including retail, veterinary and hospitality, gaining real variety and exposure to every stage of the project lifecycle. The practice is keen to interview immediately. Benefits Office-based position within a friendly, supportive and collaborative studio. Involvement across the whole project lifecycle, from feasibility to construction. Exposure to a broad mix of sectors, including retail, veterinary and hospitality. Continued professional development with clear routes for career progression. Growing responsibility and autonomy as your experience builds. Regular contact with clients, consultants and contractors. Support towards chartered membership of CIAT where required. Architectural Technologist Responsib",
+      "tools": "Revit, AutoCAD",
+      "affinity": 67,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, AutoCAD • Afín: Documentación técnica, Fit-out / Comercial • En Europa"
     },
     {
       "id": "d21e4873b4e39d8703a39cea3d9c2a3c",
@@ -1240,23 +1274,6 @@
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, AutoCAD, Adobe Suite, SketchUp • En Europa"
     },
     {
-      "id": "1e94c24147c9cb493a43bd0c2078ccda",
-      "title": "Associate Architect",
-      "company": "Penguin Recruitment",
-      "location": "Birmingham, West Midlands, UK",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "RIBA Jobs",
-      "url": "https://jobs.architecture.com/job/32759/associate-architect/",
-      "published_date": "2026-12-06",
-      "salary": "£50000 - £65000 per annum + plus benefits",
-      "description": "Job Title: Associate Architect Ref: BM410 Location: Birmingham Salary: £50,000 - £65,000 This is a fantastic opportunity to join a national RIBA chartered practice who provide award-winning design services to high-profile projects across the UK. They are on the lookout for a talented and proactive Associate Architect to lead on various projects for their new Birmingham studio. Benefits for the role of Associate Architect include: Highly competitive salary Flexible working Hybrid working Contributory pension scheme Professional development Generous holiday allowance Duties for the role of Associate Architect include: Lead and contribute to the design and delivery of projects from concept through to completion Manage and coordinate project teams, working collaboratively with internal and external stakeholders Develop strong and effective relationships with clients, consultants and contractors. Take responsibility for project programmes, budgets, resources and quality Produce and oversee high-quality architectural information and presentations Coordinate design information and ensure projects are delivered in accordance with relevant standards, regulations and client requirements Supp",
-      "tools": "Revit, BIM",
-      "affinity": 61,
-      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM • Afín: Coordinación multidisciplinar • En Europa"
-    },
-    {
       "id": "eff2773ec5153cada8aacd941720cc7a",
       "title": "MODELADOR/A BIM",
       "company": "AIN, Empresa de servicios para la construcción S.L.U.",
@@ -1478,6 +1495,23 @@
       "affinity_notes": "Herramientas: AutoCAD, Rhino, SketchUp, Enscape / Lumion, 3D Modeling • Afín: Documentación técnica • En Europa"
     },
     {
+      "id": "fe42c6154189a35b2b896318d596ffb8",
+      "title": "Healthcare Revit Architect",
+      "company": "TAHPI - A to Z of Health Planning",
+      "location": "Dubai, United Arab Emirates (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://ae.linkedin.com/jobs/view/healthcare-revit-architect-at-tahpi-a-to-z-of-health-planning-4496444011",
+      "published_date": "2026-12-07",
+      "salary": "",
+      "description": "Healthcare Revit Architect - TAHPI - A to Z of Health Planning (Dubai, United Arab Emirates (Remote)). Búsqueda: Revit Architect.",
+      "tools": "Revit",
+      "affinity": 56,
+      "affinity_notes": "Herramientas: Revit • Remoto (Worldwide)"
+    },
+    {
       "id": "4170da8e38accb4b7978394a572aeb9e",
       "title": "Architect/Revit Modeler",
       "company": "GHD",
@@ -1544,23 +1578,6 @@
       "tools": "Revit",
       "affinity": 56,
       "affinity_notes": "Herramientas: Revit • Remoto (Worldwide)"
-    },
-    {
-      "id": "ccb5e0362d15c07ba7c36a0b815f65c8",
-      "title": "BIM Modeler - MEP",
-      "company": "Focal",
-      "location": "Thrissur, Kerala, India (Remote)",
-      "region": "Worldwide",
-      "modality": "Remoto",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/bim-modeler-mep-at-focal-4502072782",
-      "published_date": "2026-12-18",
-      "salary": "",
-      "description": "BIM Modeler - MEP - Focal (Thrissur, Kerala, India (Remote)). Búsqueda: BIM Modeler.",
-      "tools": "BIM",
-      "affinity": 55,
-      "affinity_notes": "Herramientas: BIM • Afín: Coordinación multidisciplinar • Remoto (Worldwide)"
     },
     {
       "id": "2726d2e1e7e4842cc8599e8e5617e3ca",
@@ -1761,7 +1778,7 @@
       "url": "https://lu.linkedin.com/jobs/view/un-architecte-%E2%80%93-phase-conception-m-f-avec-une-exp%C3%A9rience-revit-at-m3-architectes-4497553171",
       "published_date": "2026-12-04",
       "salary": "",
-      "description": "Le bureau M3 Architectes à Luxembourg recherche pour une entrée immédiate ou à convenir : 1. Votre mission : - Concevoir et développer des projets architecturaux depuis l’étude de faisabilité jusqu’à la phase autorisation - Produire des plans, coupes, façades, maquette 3D, diagrammes graphiques, visualisation et documents de présentation - Participer à la préparation des concours - Coordonner les aspects architecturaux avec les bureaux d’études - Réaliser des maquettes BIM / REVIT - Langue Français et/ou Allemand 2. Vos compétences : - Titulaire d’un master en Architecture Au moins 5 ans d’expérience professionnelle - Expérience d’au moins 3 ans dans l’utilisation de Revit - Bonne maîtrise des logiciels de visualisation (Sketchup ou équivalent) - Sens développé de la conception, du détail et de la qualité graphique - Bonne connaissance des réglementations - Autonomie, rigueur - Esprit d’équipe et volonté de s’intégrer au sein d’une équipe 3. Nous offrons - Un contrat à durée indéterminée à temps plein - Des projets intéressants et ambitieux - Une perspective d’évolution - Une flexibilité d’horaires - Une rémunération compétitive et des avantages extra légaux - Des possibilités de d",
+      "description": "About Us Projects Careers News Contact Us About Us Projects Careers News Contact Us About Us Projects Careers News Contact Us About Us Projects Careers News Contact Us Back to Careers Un Architecte – phase conception (m/f) avec une expérience REVIT Full time permanent contract (CDI) Luxembourg Experienced (5+ years) Le bureau M3 Architectes à Luxembourg recherche pour une entrée immédiate ou à convenir : Votre mission : Concevoir et développer des projets architecturaux depuis l’étude de faisabilité jusqu’à la phase d’autorisation. Produire des plans, coupes, façades, maquette 3D, diagrammes graphiques, visualisation et documents de présentation. Participer à la préparation des concours. Coordonner les aspects architecturaux avec les bureaux d’études. Réaliser des maquettes BIM / REVIT. Langue Français et/ou Allemand. Vos compétences : Titulaire d’un master en Architecture. Au moins 5 ans d’expérience professionnelle. Expérience d’au moins 3 ans dans l’utilisation de Revit. Bonne maîtrise des logiciels de visualisation (Sketchup ou équivalent). Sens développé de la conception, du détail et de la qualité graphique. Bonne connaissance des réglementations. Autonomie, rigueur. Esprit d",
       "tools": "Revit, BIM, SketchUp",
       "affinity": 54,
       "affinity_notes": "Herramientas: Revit, BIM, SketchUp • Remoto (Europa)"
@@ -2005,6 +2022,23 @@
       "affinity_notes": "Herramientas: BIM • En Colombia"
     },
     {
+      "id": "4194b6b3109d2f051eb583dca506b179",
+      "title": "Revit modelleur | Wijchen",
+      "company": "Aalberts advanced mechatronics",
+      "location": "Wijchen, Gelderland, Netherlands",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://nl.linkedin.com/jobs/view/revit-modelleur-wijchen-at-aalberts-advanced-mechatronics-4502150163",
+      "published_date": "2026-12-18",
+      "salary": "",
+      "description": "Revit modelleur | Wijchen - Aalberts advanced mechatronics (Wijchen, Gelderland, Netherlands). Búsqueda: BIM Modeler.",
+      "tools": "Revit, BIM",
+      "affinity": 50,
+      "affinity_notes": "Herramientas: Revit, BIM • En Europa"
+    },
+    {
       "id": "6be814dba5ac376de59fdcd6196d9cf1",
       "title": "Projektarchitekt:in Revit/BIM",
       "company": "Christ & Gantenbein",
@@ -2224,6 +2258,23 @@
       "tools": "AutoCAD",
       "affinity": 47,
       "affinity_notes": "Herramientas: AutoCAD • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "e20db565fff842545bffc3148f0633d7",
+      "title": "Expression of Interest – Contractor Engagement – BIM Information Managers",
+      "company": "Bakerhicks",
+      "location": "Europa",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bakerhicks/expression-of-interest-contractor-engagement-bim-information-managers-203934",
+      "published_date": "2026-12-19",
+      "salary": "",
+      "description": "<p><strong>About BakerHicks</strong></p> <p>BakerHicks is a leading design, engineering, and project delivery consultancy, delivering complex, high-value projects across the UK and Europe. We operate in highly regulated sectors, including life sciences, nuclear, defence, infrastructure, and industrial, and provide multidisciplinary expertise from concept to delivery.<br>Our ability to integrate design, engineering, and digital capability enables us to deliver efficient, compliant, and innovative solutions for our clients.</p> <p> </p> <p><strong>Our BIM & Digital Engineering Team</strong></p> <p>Our BIM and Digital Engineering teams play a critical role in driving consistency, quality, and innovation across our project delivery. We are focused on embedding best-in-class BIM practices, ensuring alignment with ISO 19650 standards, and supporting fully coordinated, data-driven project environments.</p> <p>Working across multi-disciplinary teams, our BIM Information Managers are key in setting strategy, establishing standards, and ensuring effective model coordination across complex programmes of work.</p> <p>We also take our BIM capability to market, working directly with end-user cli",
+      "tools": "BIM",
+      "affinity": 46,
+      "affinity_notes": "Herramientas: BIM • Afín: ISO 19650, Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
     },
     {
       "id": "f96ac203581f95e25d730a2e4493f82b",
@@ -2702,21 +2753,21 @@
       "affinity_notes": "Herramientas: BIM • Remoto (Worldwide)"
     },
     {
-      "id": "ee1043a9d65596e54d6e2864429c2f86",
-      "title": "Architectural Technologist/Experienced Part 2",
+      "id": "1e94c24147c9cb493a43bd0c2078ccda",
+      "title": "Associate Architect",
       "company": "Penguin Recruitment",
-      "location": "Cardiff, UK",
+      "location": "Birmingham, West Midlands, UK",
       "region": "Europa",
       "modality": "Presencial",
       "language": "Inglés",
       "source": "RIBA Jobs",
-      "url": "https://jobs.architecture.com/job/32804/architectural-technologist-experienced-part-2-/",
-      "published_date": "2026-12-17",
-      "salary": "£28000 - £34000 per annum + Company Benefits",
-      "description": "Architectural Technologist Location: Cardiff Salary: £28-34,000A well-respected architectural practice is looking to appoint an Architectural Technolo",
+      "url": "https://jobs.architecture.com/job/32759/associate-architect/",
+      "published_date": "2026-12-06",
+      "salary": "£50000 - £65000 per annum + plus benefits",
+      "description": "Associate Architect Location: Birmingham Salary: £45-55,000 A well-established national architectural practice, with seven UK offices and a team of more than 70, is seeking a confident and organised Associate Architect to join its expanding Birmingham studio. The practice is recognised for its diverse portfolio and a sincere commitment to sustainability, health and wellbeing. This is an excellent opportunity for an experienced Architect to take on a pivotal role within a growing regional team, leading projects from inception through to completion while contributing to business development, mentoring and continuous improvement across the studio. Benefits Competitive salary dependent on experience. A pivotal role within a growing regional team, backed by the support of a national practice. A varied and exciting mix of projects across multiple sectors. Genuine progression opportunities, including potential routes to Partnership for the right candidate. Established remote working policy with agile working hours. Ongoing CPD, training and professional development. Investors in People Gold accredited workplace with a strong emphasis on health and wellbeing. A friendly, supportive and inc",
       "tools": "",
-      "affinity": 37,
-      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+      "affinity": 36,
+      "affinity_notes": "Nivel Junior/0-3 años • Afín: Coordinación multidisciplinar • En Europa"
     },
     {
       "id": "e11a732586f0954ab71474ce1b6b7712",
@@ -3958,6 +4009,40 @@
       "tools": "",
       "affinity": 28,
       "affinity_notes": "En Europa"
+    },
+    {
+      "id": "7fe84da06fbeedfbb31605932f5c3d05",
+      "title": "Designer",
+      "company": "Archinect",
+      "location": "New York, NY (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/designer-at-archinect-4504379381",
+      "published_date": "2026-12-19",
+      "salary": "",
+      "description": "Designer - Archinect (New York, NY (Remote)). Búsqueda: Architectural Designer.",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "e7d6f461ef6e9d6121f66469ded3a0dc",
+      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "company": "BrowserStack",
+      "location": "Asia (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+      "published_date": "2026-12-18",
+      "salary": "",
+      "description": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instant access to 35,000+ real devices and browsers. With over 1,200 employees and a remote-first approach, BrowserStack operates at the intersection of scale, reliability, and innovation. Its suite of products spans manual and automated testing, visual regression, accessibility, and test managementâall designed to simplify the testing process for modern development teams. Behind the scenes, BrowserStack continues to push the boundaries with AI capabilities like smart test case generation and design, flakiness detection, auto-healing and more âhelping teams reduce maintenance overhead, debug faster, and catch issues earlier in the development lifecycle. Recognized for its innovation and growth, BrowserStack has been named to the Forbes Cloud 100 list for four consecutive years. With backing f",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
     },
     {
       "id": "50f173d9d78a2d17d5fd50d762b5c83b",
