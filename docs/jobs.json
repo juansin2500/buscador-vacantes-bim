@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20 12:41 UTC",
+  "generated_at": "2026-12-21 12:52 UTC",
   "stats": {
-    "total": 346,
+    "total": 356,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 16,
-      "started_at": "2026-12-20 12:39:19",
-      "finished_at": "2026-12-20 12:41:29",
+      "id": 17,
+      "started_at": "2026-12-21 12:49:46",
+      "finished_at": "2026-12-21 12:52:19",
       "status": "completed",
-      "total_scanned": 1345,
-      "total_saved": 147,
-      "total_new": 5,
-      "total_discarded": 1198,
-      "summary": "Escaneadas: 1345 | Aceptadas: 147 (Nuevas: 5) | Descartadas: 1198 | LinkedIn: 68, RIBA Jobs: 41, World-Architects: 31, Archinect: 1, Arbeitnow: 4, RemoteOK: 1, Remotive: 0, Jobicy: 1, Himalayas: 0"
+      "total_scanned": 1346,
+      "total_saved": 145,
+      "total_new": 10,
+      "total_discarded": 1201,
+      "summary": "Escaneadas: 1346 | Aceptadas: 145 (Nuevas: 10) | Descartadas: 1201 | LinkedIn: 70, RIBA Jobs: 37, World-Architects: 31, Archinect: 1, Arbeitnow: 4, RemoteOK: 2, Remotive: 0, Jobicy: 0, Himalayas: 0"
     }
   },
   "jobs": [
@@ -390,6 +390,23 @@
       "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, Navisworks • Afín: Coordinación multidisciplinar • Remoto (Worldwide)"
     },
     {
+      "id": "f38b742b01d457aae842de95aa1fc31f",
+      "title": "MEP BIM Modeller",
+      "company": "Escher Labs",
+      "location": "Hyderabad, Telangana, India (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/mep-bim-modeller-at-escher-labs-4502862280",
+      "published_date": "2026-12-21",
+      "salary": "",
+      "description": "Company Description Escher Labs is a digital engineering company specialising in BIM, VDC, and technology-driven solutions for the built environment. With expertise in Scan-to-BIM, Revit content creation, digital twins, and end-to-end digital engineering, the company supports the design, construction, and operation of complex buildings and infrastructure projects. With an international presence across Australia, India, the Middle East, and the UK, Escher Labs partners with industry stakeholders to deliver coordinated, accurate, and efficient digital solutions. Job Description Develop accurate 3D structural models using Revit Structure. Prepare structural models, GA drawings, sections, and detailing as per project requirements. Coordinate with Architectural, MEP, and multidisciplinary teams to resolve clashes. Ensure models comply with BIM standards, client specifications, and quality standards. Update models based on engineer/client mark-ups and design revisions. Generate drawings, schedules, and documentation from BIM models. Participate in BIM coordination meetings and support project delivery. Deliver high-quality models within project timelines. Requirement: 3–9 years of experi",
+      "tools": "Revit, BIM, Navisworks",
+      "affinity": 81,
+      "affinity_notes": "Herramientas: Revit, BIM, Navisworks • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
       "id": "4a45a84e94e70f1555dbcbb8edc7bef3",
       "title": "Junior BIM Technician",
       "company": "Arup",
@@ -660,6 +677,23 @@
       "tools": "Revit, BIM, Navisworks, Dynamo, BIM 360 / ACC, 3D Modeling",
       "affinity": 74,
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks, Dynamo, BIM 360 / ACC • Afín: Documentación técnica, Coordinación multidisciplinar • Remoto (Europa)"
+    },
+    {
+      "id": "61e92313636c6d79b5b7a9ae55c654ac",
+      "title": "Piping BIM Specialist",
+      "company": "ENG",
+      "location": "Quindío, Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/piping-bim-specialist-at-eng-4504301132",
+      "published_date": "2026-12-19",
+      "salary": "",
+      "description": "Who We Are We are a leading BIM company that specializes in hands-on, field-focused Building Information Modeling (BIM) services. Established in 2007, we have grown to become the largest and most experienced BIM production service provider in the United States, with a portfolio of over 5,000 completed projects. Our dedicated team of more than 500 professionals offers a comprehensive range of services, including MEP Modeling, VDC/BIM Management, Laser Scanning, and Scan to BIM. We work closely with architects, engineers, and owners to deliver tailored BIM solutions that meet their unique needs. The Role As a Modeler or BIM Specialist, you will create accurate BIM models for the MEP trades (Mechanical and Plumbing). Your role involves reviewing specifications and design information to ensure models are constructible and high quality. You will work autonomously, identifying and resolving conflicts during the modeling process and ensuring the final product meets client expectations. Minimum Requirements: 🌐 Language Skills: Advanced level of English is required, both spoken and written. 📅 Experience: At least 3 years of experience modeling piping, plumbing, or HVAC in Revit This can inc",
+      "tools": "Revit, BIM, Navisworks",
+      "affinity": 73,
+      "affinity_notes": "Herramientas: Revit, BIM, Navisworks • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Colombia"
     },
     {
       "id": "3bcf336346f5866221b1ae6440aee50a",
@@ -934,6 +968,23 @@
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks, Dynamo, BIM 360 / ACC • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
     },
     {
+      "id": "7fe84da06fbeedfbb31605932f5c3d05",
+      "title": "Designer",
+      "company": "Archinect",
+      "location": "New York, NY (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/designer-at-archinect-4504379381",
+      "published_date": "2026-12-19",
+      "salary": "",
+      "description": "Siegel Employer New York, NY, USLocation: Sat, Dec 19 '26Posted On $70,000 - $90,000 annually Pay: DESIGNER (3-6 Years of Experience) Outstanding design thinking, visualization, and detailing expertise for an award-winning architecture firm This is a full-time position based in our New York City office. Working in our Katonah office is also a possibility. Remote and hybrid work arrangements are not available for this role. Compensation ranges from $70,000 to $90,000, commensurate with experience. Candidates must have U.S. work status and be living in the New York City area. Create Architecture That Matters. Are you passionate about architecture as both an art and a discipline? Do you enjoy transforming complex challenges into elegant solutions? Are you energized by rigorous thinking, exceptional design, and meticulous execution? If you are driven to produce architecture that is as intelligent as it is beautiful, we invite you to join our team. At Siegel, designers do far more than produce drawings. We ask difficult questions, challenge assumptions, and create buildings that improve how people learn, work, gather, and live. About Siegel Siegel, formerly Robert Siegel Architects, imp",
+      "tools": "Revit, Rhino, Adobe Suite",
+      "affinity": 66,
+      "affinity_notes": "Herramientas: Revit, Rhino, Adobe Suite • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • Remoto (Worldwide)"
+    },
+    {
       "id": "9c4ce1413944c2146750770b19fbe769",
       "title": "BIM Modeler (Revit)",
       "company": "Sojo Data",
@@ -1187,6 +1238,23 @@
       "tools": "Revit, BIM",
       "affinity": 63,
       "affinity_notes": "Herramientas: Revit, BIM • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • En Colombia"
+    },
+    {
+      "id": "57b8c1379361c29a0ed860976cb3260f",
+      "title": "Arquitecto",
+      "company": "CORE INTERIORISMO",
+      "location": "Alicante, Valencian Community, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-at-core-interiorismo-4501958367",
+      "published_date": "2026-12-14",
+      "salary": "",
+      "description": "Estudio de Arquitectura en Alicante precisa incorporar a su equipo ARQUITECTO o ARQUITECTO TÉCNICO . Se busca persona con conocimiento de la normativa española, realización de proyectos básicos y de ejecución y manejo de Revit. Abstenerse perfiles que no cumplan estos tres requisitos mínimos. Estamos especializados tanto en obra nueva como rehabilitación de construcciones con usos residenciales, comerciales e industriales. FUNCIONES: · Principalmente, redacción y desarrollo de proyectos de arquitectura en todas sus fases (memorias, planos, pliegos, mediciones y presupuestos y demás documentación técnica). · Diseño de interiores y exteriores (interiorismo y paisajismo). · Redacción de informes técnicos de inmuebles, estudios de viabilidad, proyectos de actividad, etc. · Dependiendo del flujo de trabajo, predisposición a intervenir y colaborar en otros trabajos del estudio relacionados con la construcción. · Modelado y renderizado 3D de viviendas y edificios. · Realización de visitas de obra. REQUISITOS NECESARIOS IMPRESCINDIBLES: · Formación: Arquitecto o Arquitecto técnico. · Conocimiento y experiencia en la aplicación del Código Técnico de la Edificación (CTE), normativa española.",
+      "tools": "Revit, AutoCAD, Adobe Suite",
+      "affinity": 62,
+      "affinity_notes": "Herramientas: Revit, AutoCAD, Adobe Suite • Afín: Documentación técnica, Permisos / Normativa • En Europa"
     },
     {
       "id": "22fb7824bf6bfa7842147c1b4c8ce6ef",
@@ -2192,23 +2260,6 @@
       "affinity_notes": "Herramientas: Revit • Afín: Fit-out / Comercial • En Colombia"
     },
     {
-      "id": "61e92313636c6d79b5b7a9ae55c654ac",
-      "title": "Piping BIM Specialist",
-      "company": "ENG",
-      "location": "Quindío, Colombia",
-      "region": "Colombia",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://co.linkedin.com/jobs/view/piping-bim-specialist-at-eng-4504301132",
-      "published_date": "2026-12-19",
-      "salary": "",
-      "description": "Piping BIM Specialist - ENG (Quindío, Colombia). Búsqueda: Coordinador BIM.",
-      "tools": "BIM",
-      "affinity": 47,
-      "affinity_notes": "Herramientas: BIM • En Colombia"
-    },
-    {
       "id": "ba10d9cf5f1a0848f81670095df87594",
       "title": "Design manager",
       "company": "Locri Recruitment",
@@ -2736,6 +2787,23 @@
       "affinity_notes": "Herramientas: BIM • Afín: Fit-out / Comercial • En Europa"
     },
     {
+      "id": "2413c72fb8e8df98ddde857d012d8b19",
+      "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
+      "company": "neoBIM GmbH",
+      "location": "Karlsruhe (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
+      "published_date": "2026-12-20",
+      "salary": "",
+      "description": "Über neoBIM neoBIM entwickelt KI-Software für die Bau- und Immobilienbranche. Unser Konfigurator macht aus einem Grundstück Gebäudevarianten mit Wirtschaftlichkeitsrechnung. Unser zweites Produkt liest Gemeinderatsprotokolle und findet Bauvorhaben, bevor sie ausgeschrieben werden. Unsere Kunden sind Systembauer, Generalunternehmer und Bauträger. PLIERA (pliera.com) ist unsere Produktmarke. LinkedIn ist unser wichtigster Kanal. Dort sollen Systembauer, Generalunternehmer und Bauträger uns kennenlernen, bevor unser Vertrieb anruft. Dafür suchen wir jemanden, der jede Woche Content macht: Posts, Karussells und kurze Videos, gerne mit dir vor der Kamera. Du arbeitest täglich eng mit Marko zusammen, unserem Principal Architect. Brand Book, Website und klare Regeln für öffentliche Aussagen gibt es schon. Die Rolle passt zu dir, wenn • du lieber selbst schreibst, drehst und schneidest, als andere zu briefen • du LinkedIn jeden Tag nutzt und erklären kannst, warum ein Post läuft und ein anderer nicht • du sehen willst, welche Posts am Ende zu Demo-Anfragen führen • dich eine Branche reizt, in der auf LinkedIn noch wenige guten Content machen Deine Aufgaben • LinkedIn – Posts für die Untern",
+      "tools": "BIM",
+      "affinity": 37,
+      "affinity_notes": "Herramientas: BIM • Remoto (Worldwide)"
+    },
+    {
       "id": "049dbe7bd4d2c4043d6ad46b76232ace",
       "title": "BIM/VDC Coordinator",
       "company": "Catalpa Architects",
@@ -3161,23 +3229,6 @@
       "affinity_notes": "Afín: Documentación técnica • En Europa"
     },
     {
-      "id": "57b8c1379361c29a0ed860976cb3260f",
-      "title": "Arquitecto",
-      "company": "CORE INTERIORISMO",
-      "location": "Alicante, Valencian Community, Spain",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/arquitecto-at-core-interiorismo-4501958367",
-      "published_date": "2026-12-14",
-      "salary": "",
-      "description": "Arquitecto - CORE INTERIORISMO (Alicante, Valencian Community, Spain). Búsqueda: Junior Architect.",
-      "tools": "",
-      "affinity": 32,
-      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
-    },
-    {
       "id": "9f2d84296f4d881579a7b869f89d913a",
       "title": "Infrastructure Manager",
       "company": "Olix",
@@ -3275,6 +3326,40 @@
       "published_date": "2026-11-30",
       "salary": "",
       "description": "Arquitecto/a - El Corte Inglés (Madrid, Community of Madrid, Spain). Búsqueda: Junior Architect.",
+      "tools": "",
+      "affinity": 32,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+    },
+    {
+      "id": "3588ae44ff3e605cd2d45082c623c2b5",
+      "title": "Arquitecto/a Técnico/a | Hospitality & F&B",
+      "company": "Talentchef | Food & Beverage",
+      "location": "Estepona, Andalusia, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-t%C3%A9cnico-a-hospitality-f-b-at-talentchef-food-beverage-4493819475",
+      "published_date": "2026-11-26",
+      "salary": "",
+      "description": "Arquitecto/a Técnico/a | Hospitality & F&B - Talentchef | Food & Beverage (Estepona, Andalusia, Spain). Búsqueda: Junior Architect.",
+      "tools": "",
+      "affinity": 32,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+    },
+    {
+      "id": "1a354e04e972db530b44095161872eaf",
+      "title": "Architect Staff - Minor Hotels Eu&Am - Madrid",
+      "company": "Minor Hotels Europe and Americas",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/architect-staff-minor-hotels-eu-am-madrid-at-minor-hotels-europe-and-americas-4493622275",
+      "published_date": "2026-11-23",
+      "salary": "",
+      "description": "Architect Staff - Minor Hotels Eu&Am - Madrid - Minor Hotels Europe and Americas (Madrid, Community of Madrid, Spain). Búsqueda: Junior Architect.",
       "tools": "",
       "affinity": 32,
       "affinity_notes": "Nivel Junior/0-3 años • En Europa"
@@ -3790,6 +3875,23 @@
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
+      "id": "c3bdbc36e2de27fbf22bb52c8bb9b92e",
+      "title": "Data Engineer (m/f/*)",
+      "company": "Ultratendency",
+      "location": "Magdeburg, Saxony-Anhalt",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ultratendency/data-engineer-m-f-magdeburg-saxony-anhalt-384250",
+      "published_date": "2026-12-20",
+      "salary": "",
+      "description": "<p><span data-contrast=\"auto\">Ultra Tendency is a global Data & AI consultancy with teams across Europe, Asia, and the Americas. As we continue to expand our presence across Europe, we are looking for a (</span><strong><span data-contrast=\"auto\">Senior) Data Engineer</span></strong><span data-contrast=\"auto\"> to join our growing team and contribute to the development of scalable data platforms for international clients.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335559738\":240,\"335559739\":240}\"> </span></p> <p><span data-contrast=\"auto\">In this role, you will work closely with data engineers, data scientists, architects, and business stakeholders to design and implement robust data solutions using modern cloud and data technologies.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335559738\":240,\"335559739\":240}\"> </span></p> <p><span data-contrast=\"auto\">We offer a competitive compensation package aligned with German market standards, based on experience, location, and qualifications.</span><span data-ccp-props=\"{\"134233117\":false,\"134233118\":false,\"335559738\":240,\"335559739\":240}\"> </span></p> <p><span data-ccp-props=\"{}\"> </span></p> <p><s",
+      "tools": "",
+      "affinity": 29,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+    },
+    {
       "id": "bfac876ceaaf5d6fe8ff35e7e1062501",
       "title": "Data Engineering Lead / Manager",
       "company": "Manygroup",
@@ -4011,23 +4113,6 @@
       "affinity_notes": "En Europa"
     },
     {
-      "id": "7fe84da06fbeedfbb31605932f5c3d05",
-      "title": "Designer",
-      "company": "Archinect",
-      "location": "New York, NY (Remote)",
-      "region": "Worldwide",
-      "modality": "Remoto",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://www.linkedin.com/jobs/view/designer-at-archinect-4504379381",
-      "published_date": "2026-12-19",
-      "salary": "",
-      "description": "Designer - Archinect (New York, NY (Remote)). Búsqueda: Architectural Designer.",
-      "tools": "",
-      "affinity": 27,
-      "affinity_notes": "Remoto (Worldwide)"
-    },
-    {
       "id": "e7d6f461ef6e9d6121f66469ded3a0dc",
       "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
       "company": "BrowserStack",
@@ -4196,6 +4281,23 @@
       "tools": "",
       "affinity": 27,
       "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "f6f0b855f89970ad5fd023cd22760a91",
+      "title": "Projektleitung/Bauleitung Baumanagement (m/w/d) / 80-100%",
+      "company": "Mint Architecture AG",
+      "location": "Zürich, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/projektleitungbauleitung-baumanagement-mwd-80-100",
+      "published_date": "2026-12-21",
+      "salary": "",
+      "description": "Projektleitung/Bauleitung Baumanagement (m/w/d) / 80-100% at Mint Architecture AG in Zürich, Switzerland.",
+      "tools": "",
+      "affinity": 25,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "b481919c9c99816e81964f3c038d3129",
@@ -4740,6 +4842,74 @@
       "tools": "",
       "affinity": 16,
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "509e411e67ae2efa81078ccaff8364fc",
+      "title": "Architekt:in mit Projektleitungserfahrung (80–100%)",
+      "company": "vizo Architekten AG",
+      "location": "3013, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/architektin-mit-projektleitungserfahrung-80100-1",
+      "published_date": "2026-12-21",
+      "salary": "",
+      "description": "Architekt:in mit Projektleitungserfahrung (80–100%) at vizo Architekten AG in 3013, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "257763286755ec6adf4c3c7ddbc29852",
+      "title": "Architekt:in für Entwurf",
+      "company": "Ernst Niklaus Fausch Partner AG",
+      "location": "Zürich, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/architektin-für-entwurf-5",
+      "published_date": "2026-12-21",
+      "salary": "",
+      "description": "Architekt:in für Entwurf at Ernst Niklaus Fausch Partner AG in Zürich, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "a45a11531dab0faa34af8647f8775f13",
+      "title": "Praktikant*in Architektur",
+      "company": "Burkard Meyer Architekten BSA",
+      "location": "Baden, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/praktikantin-architektur-43",
+      "published_date": "2026-12-21",
+      "salary": "",
+      "description": "Praktikant*in Architektur at Burkard Meyer Architekten BSA in Baden, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "8e754eb7fec6cc633e6fa7382a62f0cb",
+      "title": "Teilprojektleiter*in Architektur (ETH/FH) 80-100%",
+      "company": "Burkard Meyer Architekten BSA",
+      "location": "Baden, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "http://world-architects.com/en/jobs/teilprojektleiterin-architektur-ethfh-80-100",
+      "published_date": "2026-12-21",
+      "salary": "",
+      "description": "Teilprojektleiter*in Architektur (ETH/FH) 80-100% at Burkard Meyer Architekten BSA in Baden, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "8acc1b672892c1f644bde30d619356dc",
