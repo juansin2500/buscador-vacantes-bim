@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22 12:48 UTC",
+  "generated_at": "2026-12-23 12:49 UTC",
   "stats": {
-    "total": 379,
+    "total": 398,
     "tools": [
       "Revit",
       "BIM",
@@ -10,9 +10,9 @@
       "BIM 360 / ACC",
       "SketchUp",
       "3D Modeling",
-      "Dynamo",
-      "Rhino",
       "Adobe Suite",
+      "Rhino",
+      "Dynamo",
       "Civil 3D",
       "Enscape / Lumion",
       "ArchiCAD",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 18,
-      "started_at": "2026-12-22 12:46:28",
-      "finished_at": "2026-12-22 12:48:31",
+      "id": 19,
+      "started_at": "2026-12-23 12:47:16",
+      "finished_at": "2026-12-23 12:49:28",
       "status": "completed",
-      "total_scanned": 1346,
-      "total_saved": 154,
-      "total_new": 23,
-      "total_discarded": 1192,
-      "summary": "Escaneadas: 1346 | Aceptadas: 154 (Nuevas: 23) | Descartadas: 1192 | LinkedIn: 65, RIBA Jobs: 42, World-Architects: 35, Archinect: 1, Arbeitnow: 9, RemoteOK: 1, Remotive: 0, Jobicy: 0, Himalayas: 1"
+      "total_scanned": 1351,
+      "total_saved": 151,
+      "total_new": 19,
+      "total_discarded": 1200,
+      "summary": "Escaneadas: 1351 | Aceptadas: 151 (Nuevas: 19) | Descartadas: 1200 | LinkedIn: 61, RIBA Jobs: 37, World-Architects: 35, Archinect: 1, Arbeitnow: 16, RemoteOK: 1, Remotive: 0, Jobicy: 0, Himalayas: 0"
     }
   },
   "jobs": [
@@ -133,6 +133,23 @@
       "tools": "Revit, BIM, AutoCAD, Navisworks, BIM 360 / ACC",
       "affinity": 92,
       "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, Navisworks, BIM 360 / ACC • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Europa)"
+    },
+    {
+      "id": "e22f54af612cce8340cc64d6b1d2c1dc",
+      "title": "BIM Coordinator _ BCN/MAD",
+      "company": "Klinea Biotech & Pharma Engineering",
+      "location": "Sant Quirze del Vallès, Catalonia, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/bim-coordinator-bcn-mad-at-klinea-biotech-pharma-engineering-4504476975",
+      "published_date": "2026-12-22",
+      "salary": "",
+      "description": "¿Estás preparado/a para diseñar soluciones tecnológicas de alta calidad en la industria farmacéutica? 🔍 ¡Estamos buscando un/una BIM Coordinator apasionado/a y comprometido/a! Tu principal misión dentro de la compañía será la responsabilidad de asegurar la coherencia del Modelo de Información en el proyecto, como combinación de los modelos BIM de las diferentes disciplinas y/o empresas, y que la información transmitida por ingeniería se corresponde con la plasmada en el Modelo de Información. Responsabilidades 📌 Durante las fases de Proyecto conceptual y Proyecto Básico: Transformar la información transmitida desde ingeniería a documentación gráfica (P&IDs, planos, modelos BIM). Coordinar la información de los distintos departamentos para que el proyecto tenga sentido y sea construible. Cumplir los plazos de proyecto. Durante las fases de Proyecto de Detalle y Ejecución de la Obra: Asegurar la coherencia del Modelo de Información en el proyecto, que es una combinación de los modelos BIM de las diferentes disciplinas y/o empresas que participen. Coordinar la documentación gráfica de distintas empresas para asegurar la correcta entrega del proyecto. Organizar sesiones rutinarias de d",
+      "tools": "Revit, BIM, AutoCAD, Navisworks, BIM 360 / ACC",
+      "affinity": 90,
+      "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, Navisworks, BIM 360 / ACC • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
     },
     {
       "id": "3630d7b9e3c4b1a8f88dcb1f7c499762",
@@ -339,6 +356,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM, AutoCAD • Afín: Documentación técnica, Coordinación multidisciplinar • En Europa"
     },
     {
+      "id": "f7ce15d770f050b63f1c885e4e090b15",
+      "title": "Arquitecto/a Junior – Proyectos de Edificación",
+      "company": "Paul Marlex",
+      "location": "Greater Madrid Metropolitan Area",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Español",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-a-junior-%E2%80%93-proyectos-de-edificaci%C3%B3n-at-paul-marlex-4505444155",
+      "published_date": "2026-12-22",
+      "salary": "",
+      "description": "Arquitecto/a Junior – Proyectos de Edificación (Oficinas y Hoteles) Sobre el puesto Desde Paul Marlex , colaboramos con una destacada firma de arquitectura e ingeniería especializada en el desarrollo integral de proyectos singulares, en la búsqueda de un/a Arquitecto/a Junior con motivación y ganas de seguir creciendo dentro del sector de la edificación. Te integrarás en un equipo multidisciplinar participando activamente en el diseño y desarrollo técnico de proyectos de primer nivel, principalmente en los sectores corporativo (oficinas), hotelero y residencial/terciario . Responsabilidades principales Apoyo en la redacción y desarrollo de proyectos básicos y de ejecución. Elaboración de planos arquitectónicos, detalles constructivos y memorias técnicas. Colaboración en la coordinación con ingenierías (estructuras e instalaciones MEP/HVAC) para asegurar la coherencia técnica del proyecto. Participación en el seguimiento de obra y resolución de incidencias técnicas bajo supervisión del Jefe/a de Proyecto. Apoyo en la elaboración de mediciones, presupuestos y documentación para licencias. Requisitos imprescindibles Formación: Grado en Arquitectura (habilitante o con Máster en Arquite",
+      "tools": "Revit, BIM, AutoCAD, Rhino, Adobe Suite, SketchUp, Enscape / Lumion, 3D Modeling",
+      "affinity": 83,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM, AutoCAD, Rhino, Adobe Suite • Afín: Documentación técnica, Coordinación multidisciplinar, Permisos / Normativa • En Europa"
+    },
+    {
       "id": "cd2bad2004449d469d47fdee00cf6178",
       "title": "Structural / Architectural Designer",
       "company": "Hatch",
@@ -439,6 +473,23 @@
       "tools": "Revit, BIM, Navisworks, BIM 360 / ACC",
       "affinity": 81,
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks, BIM 360 / ACC • Afín: Documentación técnica, Coordinación multidisciplinar • Remoto (Europa)"
+    },
+    {
+      "id": "fe7a7153ca0a24a3a9c36c34152c3d4f",
+      "title": "Architectural Technician/Technologist",
+      "company": "Miller Bourne Architects",
+      "location": "Brighton & Hove, UK",
+      "region": "Europa",
+      "modality": "Híbrido",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32820/architectural-technician-technologist/",
+      "published_date": "2026-12-23",
+      "salary": "Dependent on experience",
+      "description": "We are seeking a full-time, detail-oriented and skilled Architectural Technician/Technologist to join our friendly team in our Brighton and Hove studio. The successful candidate will play a key role in translating design concepts into technical drawings, ensuring compliance with building regulations, and supporting the delivery of high-quality architectural projects from concept through to completion. In addition, the ideal candidate will be passionate about producing good, clear drawings for both large and small projects alike and will take pride in their work whilst being inquisitive, thorough, and meticulous in their detailing. Miller Bourne Architects is a practice of 16 people, based in open plan studios overlooking the sea on the coast in Hove. We work on projects ranging from £1M to £25M, predominantly in the education, residential, community and sporting sectors, and so experience in these sectors would be advantageous. New staff are expected to work in the office for an initial period, but following that, we offer hybrid working. Brighton and Hove is a fantastic place to live and work, being a vibrant and diverse city located close to the South Downs and is easily accessib",
+      "tools": "Revit, BIM, AutoCAD, Navisworks, SketchUp",
+      "affinity": 80,
+      "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, Navisworks, SketchUp • Afín: Documentación técnica, Coordinación multidisciplinar • En Europa"
     },
     {
       "id": "9ddff89ef289752c8598934ed1765da9",
@@ -679,6 +730,23 @@
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks, Dynamo, BIM 360 / ACC • Afín: Documentación técnica, Coordinación multidisciplinar • Remoto (Europa)"
     },
     {
+      "id": "b2be4046b54f6e098b84dba302f06ba0",
+      "title": "MEP BIM Specialist",
+      "company": "ENG",
+      "location": "Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/mep-bim-specialist-at-eng-4504196280",
+      "published_date": "2026-12-19",
+      "salary": "",
+      "description": "Who We Are We are a leading BIM company that specializes in hands-on, field-focused Building Information Modeling (BIM) services. Established in 2007, we have grown to become the largest and most experienced BIM production service provider in the United States, with a portfolio of over 5,000 completed projects. Our dedicated team of more than 500 professionals offers a comprehensive range of services, including MEP Modeling, VDC/BIM Management, Laser Scanning, and Scan to BIM. We work closely with architects, engineers, and owners to deliver tailored BIM solutions that meet their unique needs. The Role As a Modeler or BIM Specialist, you will create accurate BIM models for the MEP trades (Mechanical and Plumbing). Your role involves reviewing specifications and design information to ensure models are constructible and high quality. You will work autonomously, identifying and resolving conflicts during the modeling process and ensuring the final product meets client expectations. Minimum Requirements: 🌐 Language Skills: Advanced level of English is required, both spoken and written. 📅 Experience: At least 3 years of experience modeling piping, plumbing, or HVAC in Revit This can inc",
+      "tools": "Revit, BIM, Navisworks",
+      "affinity": 73,
+      "affinity_notes": "Herramientas: Revit, BIM, Navisworks • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Colombia"
+    },
+    {
       "id": "61e92313636c6d79b5b7a9ae55c654ac",
       "title": "Piping BIM Specialist",
       "company": "ENG",
@@ -779,6 +847,23 @@
       "tools": "Revit, BIM, SketchUp",
       "affinity": 73,
       "affinity_notes": "Herramientas: Revit, BIM, SketchUp • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
+      "id": "4b36992f7d709fb0c6547ba6459cfc2c",
+      "title": "3D Designer - Internship",
+      "company": "Outsight",
+      "location": "Paris",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/outsight/3d-designer-internship-paris-436287",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Outsight’s software solutions track the motion of people and vehicles using 3D LiDAR data. Operators of transportation hubs like airports and train stations but also sport venues, road infrastructures and industrial sites can now access accurate and anonymous Spatial Intelligence data, in order to improve operations and increase user safety and satisfaction. Our international team of scientists and engineers drive the development of our solutions from Paris, San Francisco, Sophia-Antipolis (Nice), Singapore & Hong Kong. To support our global outreach, we also operate a commercial office in Spain. You can find below an interesting link about who we are and what we do : Insights about Outsight Our Passenger Flow Traffic Monitoring solution is trusted by the world’s leading airports and train stations across four continents, including the most renowned hubs celebrated for their operational excellence and exceptional passenger experience. We also deploy our solutions in other markets such as Tourism, Retails and Sports. Additionally, our Car Traffic Remote Monitoring product is trusted by several Tier 1 customers, including BMW ---- The 3D Designer is a key technical and creative role ",
+      "tools": "Revit, BIM, AutoCAD, 3D Modeling",
+      "affinity": 72,
+      "affinity_notes": "Herramientas: Revit, BIM, AutoCAD, 3D Modeling • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública, Fit-out / Comercial • En Europa"
     },
     {
       "id": "ef6ebc1e886c649244dbdbf25816aa81",
@@ -1000,6 +1085,23 @@
       "tools": "Revit, Rhino, Adobe Suite",
       "affinity": 66,
       "affinity_notes": "Herramientas: Revit, Rhino, Adobe Suite • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • Remoto (Worldwide)"
+    },
+    {
+      "id": "2d13916038b959be58c464d532b49c1b",
+      "title": "Proyectista/Modelador BIM",
+      "company": "HMV Ingenieros",
+      "location": "Medellín, Antioquia, Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/proyectista-modelador-bim-at-hmv-ingenieros-4504137753",
+      "published_date": "2026-12-18",
+      "salary": "",
+      "description": "Proyectista/Modelador BIM - HMV Ingenieros (Medellín, Antioquia, Colombia). Búsqueda: Arquitecto Revit.",
+      "tools": "Revit, BIM",
+      "affinity": 66,
+      "affinity_notes": "Herramientas: Revit, BIM • En Colombia"
     },
     {
       "id": "9c4ce1413944c2146750770b19fbe769",
@@ -1255,6 +1357,23 @@
       "tools": "Revit, BIM",
       "affinity": 63,
       "affinity_notes": "Herramientas: Revit, BIM • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • En Colombia"
+    },
+    {
+      "id": "ef40c238ce3d6da3d8517f8b6e531040",
+      "title": "Architect with Strong Revit Skills for Commercial Retrofit at a Design-Led London Studio",
+      "company": "Architecture Social",
+      "location": "London Area, United Kingdom (Remote)",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://uk.linkedin.com/jobs/view/architect-with-strong-revit-skills-for-commercial-retrofit-at-a-design-led-london-studio-at-architecture-social-4505429791",
+      "published_date": "2026-12-22",
+      "salary": "",
+      "description": "If you're the person everyone asks when the Revit model misbehaves, this studio would like to meet you. They want an Architect who can run work on commercial retrofit projects and bring strong BIM skills with them. The salary is £40,000 to £45,000 a year, depending on experience, with hybrid working. About the Practice A design-led London practice with a busy commercial office and retrofit portfolio. You'd work closely with Project Architects, Associates and clients, with room to grow into running projects yourself. The Role You'll take ownership of design and technical packages, and help the team get more out of Revit. A few years in practice after qualifying would suit this well. What You Will Be Working On Commercial office and retrofit projects across several RIBA stages Planning, technical and construction information Coordination with consultants and contractors Good Revit and BIM habits across the project team What You Will Bring ARB registration (essential) Strong, current Revit skills (essential) Commercial office, retrofit or similarly complex experience UK practice experience Why This Role Is Worth Your Time £40,000 to £45,000 a year, depending on experience Private heal",
+      "tools": "Revit, BIM",
+      "affinity": 62,
+      "affinity_notes": "Herramientas: Revit, BIM • Afín: Coordinación multidisciplinar, Fit-out / Comercial • Remoto (Europa)"
     },
     {
       "id": "57b8c1379361c29a0ed860976cb3260f",
@@ -1801,6 +1920,23 @@
       "affinity_notes": "Herramientas: Revit, BIM • En Colombia"
     },
     {
+      "id": "3d8381f6d852f57023774316e55ec9b0",
+      "title": "Junior Architect",
+      "company": "Sohohouseco",
+      "location": "London",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sohohouseco/junior-architect-london-208090",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "<p><strong>The Role...</strong></p> <p>The Junior Architect is responsible for producing high quality project design deliverables from concept through to specification and construction documents. Working on one large, or multiple smaller projects overseen by the Principal/ Project Architect on tasks and deliverables to ensure the successful completion of the projects.</p> <p><strong>Key Responsibilities</strong></p> <p><strong>Project Based:</strong></p> <ul> <li>Producing high quality design work from concept phase to construction packages</li> <li>Responsible for an individual project or package of work, ensure that design follows SH design and operational standards, and relevant statutory requirements under the guidance of the Project Architect.</li> <li>Works closely with the project team following efficient design management processes</li> <li>Ensures project milestones and deadlines are met with the overview of Principal / Project Architect where appropriate</li> <li>Creates project design information as required by Project Architect</li> <li>Assigns project hours to Harvest on a daily basis</li> </ul> <p><strong>Key Attributes</strong></p> <ul> <li>Be industrious, enthusiast",
+      "tools": "AutoCAD",
+      "affinity": 54,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD • Afín: Fit-out / Comercial • En Europa"
+    },
+    {
       "id": "1997c7e782a39f32f39eec75a5279efd",
       "title": "Drafting Career Coach",
       "company": "CourseCareers",
@@ -1901,6 +2037,23 @@
       "tools": "Revit, BIM, SketchUp",
       "affinity": 54,
       "affinity_notes": "Herramientas: Revit, BIM, SketchUp • Remoto (Europa)"
+    },
+    {
+      "id": "5851d86bdbbbea54091caedee50818f0",
+      "title": "Arquitectos",
+      "company": "WorldTeams",
+      "location": "Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/arquitectos-at-worldteams-4494543746",
+      "published_date": "2026-11-30",
+      "salary": "",
+      "description": "Are you passionate about precision and design? If you find joy in translating concepts into detailed drawings, we invite you to explore the opportunity of becoming an integral part of our team! WorldTeams is an ecosystem where we go beyond traditional matchmaking. When you become a part of our network, you enter a world where your career journey is supported by a community of top-tier professionals and cutting-edge resources. You will get the chance to: Prepare construction documents, drawings, and specifications. Ensure compliance with safety standards and local planning regulations. Collaborate on markups and redlines. What you must bring to the table: Bachelor’s degree in Architecture. +3 years of experience as an architect. Demonstrate proficiency in AutoCAD, Revit, Sketchup, ArchiCAD or another architectural software. Strong communication skills. Communicate fluently in English (at least intermediate level) A Great Plus: Previous experience working for the US. Apply now and propel your professional career with WorldTeams!",
+      "tools": "Revit, AutoCAD, ArchiCAD, SketchUp",
+      "affinity": 54,
+      "affinity_notes": "Herramientas: Revit, AutoCAD, ArchiCAD, SketchUp • En Colombia"
     },
     {
       "id": "5a68c5fc66c45ea667c5d2891bd00026",
@@ -2037,40 +2190,6 @@
       "tools": "Revit, BIM",
       "affinity": 52,
       "affinity_notes": "Herramientas: Revit, BIM • Remoto (Worldwide)"
-    },
-    {
-      "id": "b2be4046b54f6e098b84dba302f06ba0",
-      "title": "MEP BIM Specialist",
-      "company": "ENG",
-      "location": "Colombia",
-      "region": "Colombia",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://co.linkedin.com/jobs/view/mep-bim-specialist-at-eng-4504196280",
-      "published_date": "2026-12-19",
-      "salary": "",
-      "description": "MEP BIM Specialist - ENG (Colombia). Búsqueda: Coordinador BIM.",
-      "tools": "BIM",
-      "affinity": 51,
-      "affinity_notes": "Herramientas: BIM • Afín: Coordinación multidisciplinar • En Colombia"
-    },
-    {
-      "id": "2d13916038b959be58c464d532b49c1b",
-      "title": "Proyectista/Modelador BIM",
-      "company": "HMV Ingenieros",
-      "location": "Medellín, Antioquia, Colombia",
-      "region": "Colombia",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://co.linkedin.com/jobs/view/proyectista-modelador-bim-at-hmv-ingenieros-4504137753",
-      "published_date": "2026-12-18",
-      "salary": "",
-      "description": "Proyectista/Modelador BIM - HMV Ingenieros (Medellín, Antioquia, Colombia). Búsqueda: Modelador BIM.",
-      "tools": "BIM",
-      "affinity": 51,
-      "affinity_notes": "Herramientas: BIM • En Colombia"
     },
     {
       "id": "42979800ad574303f0e68e809fa9058a",
@@ -2447,6 +2566,23 @@
       "affinity_notes": "Herramientas: Revit • Afín: Fit-out / Comercial • En Europa"
     },
     {
+      "id": "13b7ceb376c500ea062c3a0a1218a52e",
+      "title": "Aerospace Technical Designer",
+      "company": "OnTarget Communications",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/aerospace-technical-designer-basel-275333",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Bring Exceptional Aircraft Interiors to Life! Are you a creative and technically skilled designer with a passion for aviation and precision engineering? We are seeking an experienced Aerospace Technical Designer to join a dynamic team specialising in aircraft interior design, modifications, refurbishments and completions. This is an exciting opportunity to combine technical expertise with creativity, transforming innovative design concepts into detailed, practical solutions for sophisticated aircraft interiors. Your Role Working closely with interior designers and technical specialists, you will play an important role in turning creative visions into accurate, production-ready technical designs. Key Responsibilities: Develop comprehensive technical drawing packages for aircraft interior modifications, refurbishments and completions, including floor plans, elevations, cross-sections and detailed drawings. Translate initial sketches and conceptual designs into precise technical documentation suitable for customer review and approval. Assess design concepts for technical feasibility, practicality, quality and cost-effectiveness while maintaining the intended aesthetic. Collaborate wit",
+      "tools": "AutoCAD, Adobe Suite, 3D Modeling",
+      "affinity": 45,
+      "affinity_notes": "Herramientas: AutoCAD, Adobe Suite, 3D Modeling • Afín: Documentación técnica • En Europa"
+    },
+    {
       "id": "2beb35ac2db213c4dc5174f2cb8dd78b",
       "title": "Design Manager (EV Infrastructure)",
       "company": "Voltera Power",
@@ -2700,6 +2836,23 @@
       "tools": "AutoCAD, SketchUp",
       "affinity": 40,
       "affinity_notes": "Herramientas: AutoCAD, SketchUp • En Colombia"
+    },
+    {
+      "id": "60f459601a24184ef8c51577e25ec2d0",
+      "title": "Architectural Designer",
+      "company": "CPH",
+      "location": "Sanford, FL (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/architectural-designer-at-cph-4493053270",
+      "published_date": "2026-12-16",
+      "salary": "",
+      "description": "Architectural Designer - CPH (Sanford, FL (Remote)). Búsqueda: Architectural Designer.",
+      "tools": "",
+      "affinity": 39,
+      "affinity_notes": "Remoto (Worldwide)"
     },
     {
       "id": "8f08d414d9543324c59bfcfd18f55eb8",
@@ -3093,6 +3246,23 @@
       "affinity_notes": "Herramientas: BIM • En Europa"
     },
     {
+      "id": "b69b71d4bb17b6a0f72bc41af3e7e222",
+      "title": "SoC Architect",
+      "company": "Optiverus",
+      "location": "Amsterdam",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optiverus/soc-architect-amsterdam-287644",
+      "published_date": "2026-12-22",
+      "salary": "",
+      "description": "<p>We are hiring an experienced SoC Architect to shape and develop the next generation of custom silicon for Optiver's global trading systems. You'll architect high-performance SoCs combining CPUs with custom digital logic, exploring new ways to bring the flexibility of software and the performance of dedicated hardware together. You'll take a hands-on role in implementing these architectures on advanced semiconductor process nodes, working alongside our ASIC, FPGA, software and trading teams to bring new silicon from concept to working system.</p> <p>Hardware Engineers at Optiver build hardware-based trading systems ranging from low-latency algorithms to high-bandwidth computation. They own all aspects of the development process – from ideation to implementation – creating bespoke solutions to our most complex trading problems. Their systems have little room for failure; they add to the stability of the market, not detract from it. Our hardware engineers stay close to the business, translating complex trading challenges into dynamic, well-architected systems that make an impact in a matter of days and weeks rather than months and years.</p> <p>Financial markets are among the most ",
+      "tools": "",
+      "affinity": 34,
+      "affinity_notes": "Afín: Infraestructura / Obra pública, Fit-out / Comercial • En Europa"
+    },
+    {
       "id": "03ef4a39ceedf1cd5afb1feaef51e4cc",
       "title": "Sales Engineer (EMEA)",
       "company": "Constructor",
@@ -3212,6 +3382,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • En Colombia"
     },
     {
+      "id": "a29c93f23b271024d1fd3d329c2473e9",
+      "title": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d)",
+      "company": "Hypertrics GmbH",
+      "location": "Homeoffice (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Alemán / Otro",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/hypertrics-gmbh/remote-teamleiter-kalkulation-schlusselfertiger-hochbau-berlin-54617",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Teamleiter Kalkulation Schlüsselfertiger Hochbau (m/w/d) Standort: Berlin | Vollzeit | Unbefristet Für unseren Mandanten, ein etabliertes Bauunternehmen im Bereich schlüsselfertiger Hochbau mit anspruchsvollen Projekten ausschließlich im Berliner Raum und modernen, digital geprägten Planungs- und Bauprozessen, suchen wir im exklusiven Auftrag zum nächstmöglichen Zeitpunkt einen Teamleiter Kalkulation (m/w/d) . Das Unternehmen steht für ein positives Betriebsklima, offene Kommunikation und eine Kultur, in der individuelle Entwicklung aktiv gefördert wird. Sie erwartet eine Führungsposition mit echtem Handlungsspielraum und Rückhalt durch erfahrene Führungskräfte, bei Projekten mit Volumina von ca. 20 bis 150 Mio. €. Ihre Aufgaben Teamführung: Fachliche und disziplinarische Führung des Kalkulationsteams sowie Organisation des operativen Tagesgeschäfts Mitarbeiterentwicklung: Begleitung der fachlichen Entwicklung der Mitarbeitenden und Umsetzung individueller Entwicklungsmaßnahmen in enger Abstimmung mit dem Leiter Angebotsbearbeitung Ressourcensteuerung: Projektbezogene Zuordnung der Kalkulatoren sowie Priorisierung und Steuerung der laufenden Kalkulationsaufgaben Kalkulationssteueru",
+      "tools": "BIM",
+      "affinity": 33,
+      "affinity_notes": "Herramientas: BIM • Remoto (Worldwide)"
+    },
+    {
       "id": "db92a257ea29d556823027d384f64767",
       "title": "Chargé(e) d'Affaires Ingénieur(e) Structures",
       "company": "PEXIN",
@@ -3261,6 +3448,23 @@
       "tools": "",
       "affinity": 33,
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
+      "id": "61c01c2cead4244116e5883a8f1eaaf5",
+      "title": "Engineering Manager",
+      "company": "Checkout.com",
+      "location": "Paris",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/checkoutcom/engineering-manager-paris-345981",
+      "published_date": "2026-12-22",
+      "salary": "",
+      "description": "Company Description We’re Checkout.com . You might not know our name, but companies like eBay, Spotify, Klarna, Uber, and Sony do, because we’re behind many of the digital experiences you use every day. We are where the world checks out, enabling over 10 billion transactions yearly for more than one billion global shoppers. Whether you want to book a holiday, order food, renew a subscription, or check out online, there’s a good chance our tech powers the payments behind the scenes. Our platform helps the most ambitious businesses deliver effortless digital experiences, at scale. If you want to do career-defining work, you’ve come to the right place. We move fast, think globally, and believe great teams are built by hiring exceptional people with conviction, curiosity, and the desire to make an impact. With 20 offices across six continents and London as our HQ, we’re shaping the future of fintech – and we’re just getting started. Job Description Global payments are complex and ever-evolving. At Checkout our software engineers develop the next-generation payments technologies that enable our Merchants to boost their acceptance rates, cut processing costs, fight fraud, and create cutt",
+      "tools": "",
+      "affinity": 32,
+      "affinity_notes": "Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
     },
     {
       "id": "90347a8d40f41854394ef86996750e75",
@@ -3637,23 +3841,6 @@
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
     },
     {
-      "id": "5851d86bdbbbea54091caedee50818f0",
-      "title": "Arquitectos",
-      "company": "WorldTeams",
-      "location": "Colombia",
-      "region": "Colombia",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://co.linkedin.com/jobs/view/arquitectos-at-worldteams-4494543746",
-      "published_date": "2026-11-30",
-      "salary": "",
-      "description": "Arquitectos - WorldTeams (Colombia). Búsqueda: Arquitecto Junior.",
-      "tools": "",
-      "affinity": 31,
-      "affinity_notes": "Nivel Junior/0-3 años • En Colombia"
-    },
-    {
       "id": "6ecc73499e9fda033fb25a7e930d5510",
       "title": "Technical Designer - Junior",
       "company": "Gensler",
@@ -3977,6 +4164,23 @@
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
+      "id": "f3ce18789b4401501a9997dd3a7c3b83",
+      "title": "Arquitecte Júnior",
+      "company": "Vallribera Noray Arquitectes",
+      "location": "Sabadell, Catalonia, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecte-j%C3%BAnior-at-vallribera-noray-arquitectes-4503589284",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Arquitecte Júnior - Vallribera Noray Arquitectes (Sabadell, Catalonia, Spain). Búsqueda: Junior Architect.",
+      "tools": "",
+      "affinity": 29,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+    },
+    {
       "id": "c3bdbc36e2de27fbf22bb52c8bb9b92e",
       "title": "Data Engineer (m/f/*)",
       "company": "Ultratendency",
@@ -4043,6 +4247,40 @@
       "tools": "",
       "affinity": 29,
       "affinity_notes": "Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
+      "id": "5d5c316d452c70861ce988c840c65849",
+      "title": "Cryogenic Characterization Lead",
+      "company": "Quantware",
+      "location": "Delft",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/quantware/cryogenic-characterization-lead-delft-448600",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "About Us QuantWare is building the world’s most powerful quantum processors to solve humanity's greatest challenges. We do this with our unique VIO™ technology, the only QPU architecture that breaks the hardware barriers that have held quantum computing back, unlocking the path to MegaQubit quantum processors. With VIO, we are paving the way for the hyper-scale quantum computers that will change the world. And delivering on that vision demands people who don’t shy away from tackling the hardest challenges of our time. That’s where you come in! As the Cryogenic Characterization Lead , you will manage the team responsible for testing prototypes critical for VIO development while building the measurement infrastructure for our high-density wiring platform. You will define the team’s technical roadmap, resource allocation, and execution strategy. Your team’s core mission is to build and scale an efficient in-house screening platform capable of testing critical VIO prototypes—ensuring up to 1,000 lines can be characterized reliably across RF, DC, and qubit-specific measurements. What you'll be doing Support growth and development of the team Lead, mentor, and manage the performance of 5",
+      "tools": "",
+      "affinity": 28,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • En Europa"
+    },
+    {
+      "id": "9df090b964d6dfc0ab02c362e5f473c3",
+      "title": "Identity & Access Management Engineer",
+      "company": "Sonarsource",
+      "location": "Geneva",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/identity-access-management-engineer-geneva-392675",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Who is Sonar? Sonar enables organizations to ship agentic code with confidence. Code creation is abundant, but confidence is scarce. Our core platform, SonarQube, verifies over 750 billion lines of code every day, delivering agentic verification and governance for all code. Trusted by more than 7 million developers and 75% of the Fortune 100, including teams at Nvidia, ServiceNow, Booking.com , Goldman Sachs, AstraZeneca, and Ford Motor Company, Sonar enables organizations to reduce outages, improve security, and lower the cost and risk of agentic software development. Founded in Geneva and now headquartered in Austin, Texas, Sonar has a global team working across offices and hubs, including Silicon Valley, London, Bochum, Barcelona, Singapore, Tokyo, and the Washington, D.C. area. At Sonar, we’re enabling enterprises to build agentic software factories that can move quickly while maintaining the control, consistency and evidence required to ship with confidence. Position description Identity is a critical dependency for how Sonar works. Our people need reliable access to the right systems, while the business needs confidence that access is appropriate, traceable, and removed when ",
+      "tools": "",
+      "affinity": 28,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • En Europa"
     },
     {
       "id": "c2a2bfadf71f6a2a8c0f29ebe90bccb1",
@@ -4385,6 +4623,23 @@
       "affinity_notes": "Remoto (Worldwide)"
     },
     {
+      "id": "22495dc21027f02d1c00bca64e1e264e",
+      "title": "Architecture- Designer I",
+      "company": "Ballinger",
+      "location": "Philadelphia, PA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/architecture-designer-i-at-ballinger-4455459035",
+      "published_date": "2026-12-04",
+      "salary": "",
+      "description": "Architecture- Designer I - Ballinger (Philadelphia, PA (Remote)). Búsqueda: Architectural Designer.",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
       "id": "16bcf8d4badbd778ac37e2c226d27663",
       "title": "Designer III",
       "company": "Perkins&Will",
@@ -4400,6 +4655,23 @@
       "tools": "",
       "affinity": 27,
       "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "5594e9a8fbca3fdb554124f05aca95b3",
+      "title": "Tracé ontwerper Energietransitie",
+      "company": "Movares",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/movares/trace-ontwerper-energietransitie-amsterdam-157976",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Jouw impact bij Movares Nederland heeft meer capaciteit op het elektriciteitsnet nodig. Jij ontwerpt de ondergrondse verbindingen die de energietransitie mogelijk maken. Dit ga je doen bij Movares Je ontwerpt ondergrondse middenspanningsverbindingen en werkt aan complexe netuitbreidingsprojecten die Nederland vooruithelpen. Je vertaalt technische, ruimtelijke en omgevingsuitdagingen naar slimme, haalbare en uitvoerbare tracéontwerpen. Je krijgt de ruimte om zelfstandig verantwoordelijkheid te nemen, je expertise te verdiepen en met nieuwe ideeën het verschil te maken. Als tracé ontwerper werk je aan de uitbreiding en verzwaring van het Nederlandse elektriciteitsnet. Van schetsontwerp tot uitvoeringsontwerp vertaal je complexe vraagstukken naar slimme tracéoplossingen. Je onderzoekt ontwerpvarianten, weegt technische en omgevingsbelangen af en stemt jouw ontwerpen af met opdrachtgevers en projectteams. Afhankelijk van je ervaring neem je zelfstandig de rol van hoofdontwerper op je of groei je hier samen met ervaren collega's naartoe. Dit ben jij bij Movares Je denkt in oplossingen, houdt overzicht en weet verschillende belangen bij elkaar te brengen. Je werkt graag zelfstandig, maar",
+      "tools": "AutoCAD, Civil 3D",
+      "affinity": 26,
+      "affinity_notes": "Herramientas: AutoCAD, Civil 3D • Afín: Infraestructura / Obra pública • En Europa"
     },
     {
       "id": "70e5330cfee7156a240c27366a1c8422",
@@ -4844,6 +5116,40 @@
       "affinity_notes": "En Europa"
     },
     {
+      "id": "4c830fb954208e7ea65b418103d4c3bb",
+      "title": "Meewerkstage Landschapsarchitectuur",
+      "company": "Movares",
+      "location": "Utrecht, Utrecht, Nederland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/movares/meewerkstage-landschapsarchitectuur-utrecht-223703",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Jouw impact bij Movares Bouw mee aan een duurzame leefomgeving, met het landschap als stevig fundament voor wonen, werken en recreëren. Dit ga je doen bij Movares Je maakt analyses, schetsen en visualisaties van landschappelijke projecten; Je werkt mee aan ontwerpen voor straten, bouwblokken, woonwijken en openbare ruimte; Je helpt bij visies voor gebieden waar wonen, werken en leven samenkomen; Je werkt kaarten, rapportages en presentaties helder en zorgvuldig uit; Je vertaalt ideeën naar beelden die collega’s en opdrachtgevers verder helpen. In deze meewerkstage draag je bij aan projecten die de leefomgeving beter maken. Je werkt vanuit onze hub in ’s-Hertogenbosch samen met ontwerpers en adviseurs aan doordachte oplossingen voor stedelijke en landschappelijke vragen. Daarbij krijg je ruimte om jouw creativiteit, ruimtelijk inzicht en ontwerpvaardigheden in te zetten in integrale projecten. Van het ontwerpen van straten, bouwblokken en woonwijken tot het opstellen van grootschalige (gebieds)visies: jouw bijdrage maakt het verschil. Dit ben jij bij Movares Voor deze vacature breng jij mee: Je volgt een hbo- of wo-opleiding in de richting van landschapsarchitectuur. Je zoekt een me",
+      "tools": "AutoCAD, SketchUp",
+      "affinity": 23,
+      "affinity_notes": "Herramientas: AutoCAD, SketchUp • En Europa"
+    },
+    {
+      "id": "bcb3a38b12a9e89daf9d3b9cc51e38b3",
+      "title": "Werkstudent (m/w/d) für den Bereich Engineering",
+      "company": "Ircagroup",
+      "location": "Hochheim am Main, Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/ircagroup/werkstudent-fur-den-bereich-engineering-hochheim-am-main-germany-214629",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "IRCA ist ein führender internationaler Anbieter von Halbfertigprodukten für den Bäckerei-, Konditorei- und Eiscrememarkt und bedient sowohl unabhängige Produzenten als auch große Lebensmittelhersteller (z.B. CPG). Zu den Kernprodukten gehören Schokolade, Schokoladendekorationen, Cremes, Teigmischungen, Gelato-Zutaten und andere Bäckerei- / Konditorei-Zutaten. Das Unternehmen, dessen Hauptsitz sich in Italien befindet, wurde im Juli 2022 von Advent International, der globalen Private-Equity-Gesellschaft, übernommen und kann auf ein starkes Wachstum in den letzten zehn Jahren zurückblicken. Diese transformative Übernahme hat einen globalen Marktführer in der Halbfertigprodukte-Industrie geschaffen, mit 22 Produktionsstätten in Europa, den USA und Asien, über 2.000 Mitarbeitern und einem kombinierten Umsatz von 1 Milliarde Euro. Deine Aufgaben Planung & Digitalisierung: Du erstellst, überarbeitest und pflegst R&I-Fließschemata (P&IDs) nach verfahrenstechnischen Vorgaben. Datenmanagement: Du gleichst technische Datenblätter ab und pflegst Komponenten- und Rohrleitungslisten (Stücklisten) in unserem System und erstellst technische Dokumentationen. Schnittstellenarbeit: Du arbeitest eng ",
+      "tools": "AutoCAD",
+      "affinity": 21,
+      "affinity_notes": "Herramientas: AutoCAD • En Europa"
+    },
+    {
       "id": "a85b160c1d52370c445748f4a5e9e4d7",
       "title": "Werkstudent:in Projektentwicklung (m/w/x) im Bereich Erneuerbare Energien – PV & BESS",
       "company": "CCE",
@@ -5012,6 +5318,23 @@
       "tools": "",
       "affinity": 16,
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "a420812507a19b7ba0f9269c09cd1eb1",
+      "title": "CO-LEITER:IN KOMMUNIKATION (80–100 %)",
+      "company": "Penzel Architekten AG",
+      "location": "Zürich, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/co-leiterin-kommunikation-80100",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "CO-LEITER:IN KOMMUNIKATION (80–100 %) at Penzel Architekten AG in Zürich, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "0fd93a742401585646b1bd0130d0ad96",
