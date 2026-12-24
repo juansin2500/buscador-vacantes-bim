@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23 12:49 UTC",
+  "generated_at": "2026-12-24 12:49 UTC",
   "stats": {
-    "total": 398,
+    "total": 412,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 19,
-      "started_at": "2026-12-23 12:47:16",
-      "finished_at": "2026-12-23 12:49:28",
+      "id": 20,
+      "started_at": "2026-12-24 12:47:02",
+      "finished_at": "2026-12-24 12:49:00",
       "status": "completed",
-      "total_scanned": 1351,
-      "total_saved": 151,
-      "total_new": 19,
+      "total_scanned": 1353,
+      "total_saved": 153,
+      "total_new": 14,
       "total_discarded": 1200,
-      "summary": "Escaneadas: 1351 | Aceptadas: 151 (Nuevas: 19) | Descartadas: 1200 | LinkedIn: 61, RIBA Jobs: 37, World-Architects: 35, Archinect: 1, Arbeitnow: 16, RemoteOK: 1, Remotive: 0, Jobicy: 0, Himalayas: 0"
+      "summary": "Escaneadas: 1353 | Aceptadas: 153 (Nuevas: 14) | Descartadas: 1200 | LinkedIn: 64, RIBA Jobs: 36, World-Architects: 35, Archinect: 1, Arbeitnow: 13, RemoteOK: 1, Remotive: 0, Jobicy: 3, Himalayas: 0"
     }
   },
   "jobs": [
@@ -82,6 +82,23 @@
       "tools": "Revit, BIM, AutoCAD, Navisworks",
       "affinity": 93,
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM, AutoCAD, Navisworks • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
+      "id": "9e5e6d5c36fbf279d4d50a6a99ae1513",
+      "title": "Junior Architect - Urban Design",
+      "company": "AECOM",
+      "location": "Bogota, D.C., Capital District, Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/junior-architect-urban-design-at-aecom-4503848736",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations. There has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world. We're one global team driven by our common purpose to deliver a better world. Join us. Job Description The Architect I – Urban Design role supports the planning, design, and delivery of urban design, architecture, public realm, and master planning projects. This role contributes to the development of urban concepts, technical d",
+      "tools": "Revit, BIM, AutoCAD, Twinmotion, Adobe Suite, SketchUp, Enscape / Lumion, Civil 3D",
+      "affinity": 92,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM, AutoCAD, Twinmotion, Adobe Suite • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Colombia"
     },
     {
       "id": "298809f770791f0a9143c38dec429965",
@@ -849,6 +866,23 @@
       "affinity_notes": "Herramientas: Revit, BIM, SketchUp • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
+      "id": "b99aba3f3a428439f0f7a5b89f1060a2",
+      "title": "Arquitecto Junior Estudios y Proyectos (BIM)..",
+      "company": "GRUPO TÉCIMAN I Metrología, Ingeniería, Outsourcing & Digital",
+      "location": "Fuengirola, Andalusia, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Español",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-junior-estudios-y-proyectos-bim-at-grupo-t%C3%A9ciman-i-metrolog%C3%ADa-ingenier%C3%ADa-outsourcing-digital-4504909171",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "GRUPO TÉCIMAN, lleva más de 35 años transmitiendo satisfacción en el desarrollo de Proyectos de Servicios Técnicos y de Ingeniería y Metrología 3D. La manera de ser del equipo de Téciman, se ve reflejado en los trabajos que estamos ejecutando para nuestros clientes. Para nuevos proyectos de en el sector Inmobiliario, precisamos un ARQUITECTO JUNIOR DE ESTUDIOS Y PROYECTOS BIM , reportando a Dirección. Fuengirola Responsabilidades La misión principal será el desarrollo de Estudios Previos, Proyectos Básicos y Proyectos de Ejecución de edificaciones Residenciales, Hoteleras y Comerciales. Participará en el desarrollo de los proyectos en todas sus fases. Requerimientos Arquitecto Se valorará experiencia anterior, laboral o también en prácticas, en otros estudios de arquitectura. Conocimientos y experiencia en metodología BIM Competencias Formación específica en Arquitectura Necesaria experiencia o conocimientos de REVIT Se valorarán conocimientos de otras aplicaciones o Software de diseño BIM Se valorarán otros conocimientos en arquitectura, construcción, ingeniería MEP y estructural Persona metódica, proactiva, con ilusión e inquietud por aprender, y con ganas de trabajar en equipo. ",
+      "tools": "Revit, BIM",
+      "affinity": 72,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, BIM • Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
       "id": "4b36992f7d709fb0c6547ba6459cfc2c",
       "title": "3D Designer - Internship",
       "company": "Outsight",
@@ -1476,6 +1510,23 @@
       "tools": "Revit, AutoCAD, Adobe Suite, SketchUp",
       "affinity": 61,
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, AutoCAD, Adobe Suite, SketchUp • En Europa"
+    },
+    {
+      "id": "7e8f95691c2cc839565059c2e4d3eb2c",
+      "title": "Design Professional",
+      "company": "Cushing Terrell",
+      "location": "Great Falls, MT (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/design-professional-at-cushing-terrell-4505975721",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Position Description As a Design Professional in our Great Falls office, you will help design buildings and turn those designs into drawings that can be built. This is a full-time, on-site position suited to someone in the first five years of an architecture career. Day to day, you will build Revit models, develop plans, elevations, sections, and details, and create 3D views that help people understand a design. You will research materials and building codes, coordinate with engineers and consultants, and visit sites to document existing conditions and construction progress. You will work on a variety of project types and take part in every phase, from early concepts through construction. Experienced architects and engineers will guide your work and help you grow in both design and technical skills. We also support you on the path to licensure, including your Architectural Experience Program (AXP) hours and the Architect Registration Examination (ARE). Please include a portfolio of design and technical work with your application. Position Salary Range* The expected salary range for this position is $60,000 to $67,000 annually. Required Qualifications** Bachelor’s or Master’s degree",
+      "tools": "Revit, AutoCAD, SketchUp",
+      "affinity": 60,
+      "affinity_notes": "Herramientas: Revit, AutoCAD, SketchUp • Afín: Documentación técnica, Coordinación multidisciplinar • Remoto (Worldwide)"
     },
     {
       "id": "eff2773ec5153cada8aacd941720cc7a",
@@ -2107,6 +2158,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD, SketchUp • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
     },
     {
+      "id": "e0d61b4e50c7ff1f2bb12bb9dfcac01a",
+      "title": "Job Captain, Architecture - Advanced Projects Group",
+      "company": "Ware Malcomb",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/170835-job-captain-architecture-advanced-projects-group",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Are you ready to join a growth-oriented team where creativity meets innovation? At Ware Malcomb , we are a dynamic and forward-thinking design firm committed to pushing the boundaries. Our team-oriented, collaborative approach ensures that every project is a blend of visionary design, seamless project delivery, and we are actively engaged with both the community and the industry. Discover our vibrant culture to get an inside look into life at Ware Malcomb and the programs we offer. https://waremalcomb.com/life-at-ware-malcomb/ As a Job Captain at Ware Malcomb, you will support in the delivery of innovative design projects to diverse clients. You will lead project coordination with consultants and internal teams, contribute to all phases of design and provide construction administration support. You will use your technical expertise and knowledge of building codes to produce high-quality construction documents and ensure smooth project execution. This is a great opportunity to collaborate with clients, consultants, contractors, and our dynamic team while advancing your architectural career. You will work on a specialized team focused on some of the most complex, large-scale advanced",
+      "tools": "Revit",
+      "affinity": 52,
+      "affinity_notes": "Herramientas: Revit • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública, Fit-out / Comercial • Remoto (Worldwide)"
+    },
+    {
       "id": "f951fdc132979fe31a2ae219c212cb82",
       "title": "Architect - Retail - Junior",
       "company": "Gensler",
@@ -2345,6 +2413,23 @@
       "affinity_notes": "Herramientas: BIM, Civil 3D • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Colombia)"
     },
     {
+      "id": "f945e1f8707e29083fc01b5d1171b1dc",
+      "title": "Coordinador BIM",
+      "company": "agap2 Spain",
+      "location": "Greater Barcelona Metropolitan Area",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-bim-at-agap2-spain-4506168565",
+      "published_date": "2026-12-24",
+      "salary": "",
+      "description": "Coordinador BIM - agap2 Spain (Greater Barcelona Metropolitan Area). Búsqueda: BIM Coordinator.",
+      "tools": "BIM",
+      "affinity": 49,
+      "affinity_notes": "Herramientas: BIM • En Europa"
+    },
+    {
       "id": "1c5a487a07508c264e419839e377aa0f",
       "title": "Electrical Engineer III",
       "company": "CannonDesign",
@@ -2462,6 +2547,23 @@
       "tools": "Revit",
       "affinity": 48,
       "affinity_notes": "Herramientas: Revit • Afín: Fit-out / Comercial • En Colombia"
+    },
+    {
+      "id": "5b356fd56f1bba1d89a0f9fa437c55dc",
+      "title": "Arquitecto Junior - Documentación Técnica & Gráfica",
+      "company": "Universia España",
+      "location": "Colmenar Viejo, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/arquitecto-junior-documentaci%C3%B3n-t%C3%A9cnica-gr%C3%A1fica-at-universia-espa%C3%B1a-4503817747",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Arquitecto Junior - Documentación Técnica & Gráfica - Universia España (Colmenar Viejo, Community of Madrid, Spain). Búsqueda: Junior Architect.",
+      "tools": "",
+      "affinity": 47,
+      "affinity_notes": "Nivel Junior/0-3 años • Afín: Documentación técnica • En Europa"
     },
     {
       "id": "ba10d9cf5f1a0848f81670095df87594",
@@ -3093,6 +3195,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Afín: Coordinación multidisciplinar • En Europa"
     },
     {
+      "id": "e6ddccbd6eb4d97201ee2d31c83b8970",
+      "title": "Electronic Hardware Engineer",
+      "company": "Quest Defense Systems & Solutions, Inc.",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/170959-electronic-hardware-engineer",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "Embark on a journey with QDSS at the forefront of technological innovation as we seek talented Engineers to shape the future of cutting-edge projects and contribute to a culture of excellence and creativity. What we do matters. As an Electronic Hardware Engineer at Quest Defense Systems & Solutions (QDSS), you’ll design printed circuit boards for a next-generation control system for small modular nuclear reactors. You’ll select components, capture schematics, and lay out boards in Altium Designer. Then you’ll take those same boards into the lab for first power-up and testing. If you’ve worked on safety-related electronics in aerospace, defense, or another highly regulated industry, this is a chance to apply that experience to nuclear control systems. When a board fails a test, you’ll work with senior engineers to trace the fault, track the design revision in a tool such as GitHub or Subversion, and verify the fix on the bench. Location and travel: Remote work is available with travel to Wilmington, NC, for one to two weeks at a time as needed. The team prefers candidates who can work onsite or on a hybrid schedule in Wilmington. Clearance: All applicants must be U.S. Citizens or Pe",
+      "tools": "AutoCAD",
+      "affinity": 35,
+      "affinity_notes": "Herramientas: AutoCAD • Remoto (Worldwide)"
+    },
+    {
       "id": "e11a732586f0954ab71474ce1b6b7712",
       "title": "Migrations Architect",
       "company": "Kaluza",
@@ -3448,6 +3567,23 @@
       "tools": "",
       "affinity": 33,
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
+      "id": "a8c37fc0cfaaf8ac23ed04c8f64fb351",
+      "title": "In-Orbit Services Mechanical Architect [ISOS Host]",
+      "company": "The Exploration Company",
+      "location": "Munich",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/in-orbit-services-mechanical-architect-isos-host-munich-290960",
+      "published_date": "2026-12-24",
+      "salary": "",
+      "description": "Here at The Exploration Company, we are building spacecraft for humanity. We are seeking a talented and experienced Mechanical Architect to help us in our mission by owning the overall mechanical architecture of a robotic space station developed under the frame of ISOS Host project, with a particular focus on the Station Segments owned by The Exploration Company. The role encompasses the coordination of the Segment interfaces with docking systems, robotic manipulators and In-Space Assembly and Manufacturing (ISAM) systems, ensuring a coherent, verifiable and manufacturable design from concept through qualification and in-orbit operations. You will be part of the In-Orbit Services Team within the Physical Design Department, and will report to the Principal Future Projects Engineer. Key Responsibilities In your capacity as Mechanical Architect, your role will be continuously evolving, but day to day your duties will include: Mechanical architecture definition Own the end-to-end mechanical architecture of the module: structural concept and load paths, primary and secondary structure, and internal accommodation, moving from concept to a consolidated detailed design. Define and maintain",
+      "tools": "",
+      "affinity": 32,
+      "affinity_notes": "Afín: Coordinación multidisciplinar • En Europa"
     },
     {
       "id": "61c01c2cead4244116e5883a8f1eaaf5",
@@ -3856,6 +3992,23 @@
       "tools": "",
       "affinity": 31,
       "affinity_notes": "Nivel Junior/0-3 años • Remoto (Worldwide)"
+    },
+    {
+      "id": "de872c64a2e0a030a3f67cc04dabd6be",
+      "title": "Engineering Manager, Infrastructure (Device Trust)",
+      "company": "1Password",
+      "location": "Canada,  USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/170949-engineering-manager-infrastructure-device-trust",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity by helping organizations discover and secure identities and credentials, establish just-in-time access, and protect every interaction across humans, machines, and AI agents. What began as the leading enterprise password manager has grown into something bigger: a modern approach to identity security built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 200,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams protect the secrets and credentials they need to do their best work. If you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, an",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
       "id": "b9131153f840e2f5acb3b55fca8252c4",
@@ -4674,6 +4827,23 @@
       "affinity_notes": "Herramientas: AutoCAD, Civil 3D • Afín: Infraestructura / Obra pública • En Europa"
     },
     {
+      "id": "c6d81dd4e31d1473d7dc114276ef763e",
+      "title": "Internship Data Analytics",
+      "company": "Amsterdam Music Harbour",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/amsterdam-music-harbour/internship-data-analytics-amsterdam-331419",
+      "published_date": "2026-12-23",
+      "salary": "",
+      "description": "At Warner Music Benelux, we’re a collective of music makers and music lovers, innovators and inspired entrepreneurs, game-changing creatives, and passionate team members. Here, we know that each talent makes our collective bolder and brighter. We are guided by four core principles that underpin everything we do across all our diverse businesses: Music is Everything: Music is our passion, and we can never get enough. Tastes, trends, and tech will change, but great artists and songwriters will always be our driving force. Global Growth, Local Expertise: Music is a global language. Through communication and collaboration, our success can come from anywhere and translate everywhere. Innovation and Insight: Pushing the boundaries requires the best information and the boldest imagination. We use both to create the future. Empowered by People: Like the artists we serve and the music they make, our differences make us stronger. This is a place where every talent can belong and build a career. We work for international and domestic artists, like Dua Lipa, Ed Sheeran, Coldplay, Red Hot Chili Peppers, Roxy Dekker, CHO, Ruben Annink, Zoë Livay, Jokke, Jinho9, Antoon etc. About the role: As a D",
+      "tools": "Rhino",
+      "affinity": 25,
+      "affinity_notes": "Herramientas: Rhino • Afín: Fit-out / Comercial • En Europa"
+    },
+    {
       "id": "70e5330cfee7156a240c27366a1c8422",
       "title": "Engineering Manager (hands-on)",
       "company": "GOWAGO AG",
@@ -5252,6 +5422,23 @@
       "affinity_notes": "Herramientas: AutoCAD • En Europa"
     },
     {
+      "id": "5f8d42dab9e025eca1d78d0e8b222c45",
+      "title": "Architekt (m/w/d)",
+      "company": "Planeco",
+      "location": "Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/planeco/architekt-germany-351724",
+      "published_date": "2026-12-24",
+      "salary": "",
+      "description": "Planeco macht Real Estate Planning auf Autopilot. Wir krempeln eine der größten Industrien Deutschlands um. Als Erste in der EU bauen wir einen AI-Agent, der die komplette Planung von Real Estate Projekten übernimmt, und treiben damit die Transformation einer ganzen Branche an. Über 3.000 Projekte im Jahr liefern uns die Daten, mit denen wir unseren AI-Agent bauen mit dem Ziel: die komplette Immobilienplanung auf Knopfdruck in einer Milliardenbranche, die kaum digitalisiert ist. Marktführer in Deutschland 15–20% MoM als bootstrapped Venture Profitabel mit Run Rate > 10 Mio. € 40+ köpfiges, junges Team (START, CEMS, Nova, Mannheim, WHU, ESADE) Warum das zählt Bauen ist eine der größten Industrien Deutschlands und eine der letzten, die noch fast vollständig analog läuft. Genehmigungen dauern Monate, kosten ein Vermögen und hängen an Menschen, die Formulare von Hand ausfüllen. Jedes Jahr scheitern Projekte nicht an der Idee, sondern an der Bürokratie davor. AI hat fast jede Branche erreicht und stoppt am Bauamt. Wir ändern das, mit der Datengrundlage, die sonst niemand hat. KI wird die Architektur verändern. Die Frage ist nur, auf welcher Seite du stehst. In den meisten Büros zeichnes",
+      "tools": "ArchiCAD",
+      "affinity": 19,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: ArchiCAD • En Europa"
+    },
+    {
       "id": "8b89e0f45091e063550037857059ef8e",
       "title": "Lead Architekt & Platform Engineer (m/w/d)",
       "company": "ANGEHEUERT GmbH",
@@ -5267,6 +5454,23 @@
       "tools": "",
       "affinity": 18,
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
+      "id": "9d9021472d98c967e3ab13b4b69a03b2",
+      "title": "(Junior) Tragwerksplaner Hochbau (m/w/d)",
+      "company": "Planeco",
+      "location": "Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/planeco/junior-tragwerksplaner-hochbau-germany-372273",
+      "published_date": "2026-12-24",
+      "salary": "",
+      "description": "Planeco macht Real Estate Planning auf Autopilot. Wir krempeln eine der größten Industrien Deutschlands um. Als Erste in der EU bauen wir einen AI-Agent, der die komplette Planung von Real Estate Projekten übernimmt, und treiben damit die Transformation einer ganzen Branche an. Über 3.000 Projekte im Jahr liefern uns die Daten, mit denen wir unseren AI-Agent bauen mit dem Ziel: die komplette Immobilienplanung auf Knopfdruck in einer Milliardenbranche, die kaum digitalisiert ist. Marktführer in Deutschland 15–20% MoM als bootstrapped Venture Profitabel mit Run Rate > 10 Mio. € 40+ köpfiges, junges Team (START, CEMS, Nova, Mannheim, WHU, ESADE) Warum das zählt Bauen ist eine der größten Industrien Deutschlands und eine der letzten, die noch fast vollständig analog läuft. Genehmigungen dauern Monate, kosten ein Vermögen und hängen an Menschen, die Formulare von Hand ausfüllen. Jedes Jahr scheitern Projekte nicht an der Idee, sondern an der Bürokratie davor. AI hat fast jede Branche erreicht und stoppt am Bauamt. Wir ändern das, mit der Datengrundlage, die sonst niemand hat. Deutsche Bauprojekte · Eigene Projektverantwortung · Prüffähige Statik von A bis Z Du bist eingetragene:r Tragwe",
+      "tools": "",
+      "affinity": 17,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
     },
     {
       "id": "8c6c73c5d2373d5bf5ee14f425618dd8",
@@ -5318,6 +5522,23 @@
       "tools": "",
       "affinity": 16,
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "46155a80e37759805694efd0d3a347c5",
+      "title": "Urban Designer:in / Architekt:in (80-100%)",
+      "company": "sa_partners",
+      "location": "Zürich, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/urban-designerin-architektin-80-100",
+      "published_date": "2026-12-24",
+      "salary": "",
+      "description": "Urban Designer:in / Architekt:in (80-100%) at sa_partners in Zürich, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "a420812507a19b7ba0f9269c09cd1eb1",
@@ -6729,6 +6950,23 @@
       "tools": "",
       "affinity": 13,
       "affinity_notes": "En Europa"
+    },
+    {
+      "id": "a9636166bfb7b95bb73a688771ebe67d",
+      "title": "Bauzeichner Hochbau (m/w/d)",
+      "company": "Planeco",
+      "location": "Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Alemán / Otro",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/planeco/bauzeichner-hochbau-germany-19637",
+      "published_date": "2026-12-24",
+      "salary": "",
+      "description": "Planeco macht Real Estate Planning auf Autopilot. Wir krempeln eine der größten Industrien Deutschlands um. Als Erste in der EU bauen wir einen AI-Agent, der die komplette Planung von Real Estate Projekten übernimmt, und treiben damit die Transformation einer ganzen Branche an. Über 3.000 Projekte im Jahr liefern uns die Daten, mit denen wir unseren AI-Agent bauen mit dem Ziel: die komplette Immobilienplanung auf Knopfdruck in einer Milliardenbranche, die kaum digitalisiert ist. Marktführer in Deutschland 15–20% MoM als bootstrapped Venture Profitabel mit Run Rate > 10 Mio. € 40+ köpfiges, junges Team (START, CEMS, Nova, Mannheim, WHU, ESADE) Warum das zählt Bauen ist eine der größten Industrien Deutschlands und eine der letzten, die noch fast vollständig analog läuft. Genehmigungen dauern Monate, kosten ein Vermögen und hängen an Menschen, die Formulare von Hand ausfüllen. Jedes Jahr scheitern Projekte nicht an der Idee, sondern an der Bürokratie davor. AI hat fast jede Branche erreicht und stoppt am Bauamt. Wir ändern das, mit der Datengrundlage, die sonst niemand hat. Planeco Building ist ein KI-gestütztes Architekturbüro. Wir arbeiten in den Leistungsphasen 1–4 (Grundlagenermit",
+      "tools": "ArchiCAD",
+      "affinity": 11,
+      "affinity_notes": "Herramientas: ArchiCAD • En Europa"
     },
     {
       "id": "be1a7a471ae9ef92107ad451d2996f02",
