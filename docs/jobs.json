@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25 12:44 UTC",
+  "generated_at": "2026-12-26 12:40 UTC",
   "stats": {
-    "total": 423,
+    "total": 429,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 21,
-      "started_at": "2026-12-25 12:42:32",
-      "finished_at": "2026-12-25 12:44:43",
+      "id": 22,
+      "started_at": "2026-12-26 12:38:37",
+      "finished_at": "2026-12-26 12:40:55",
       "status": "completed",
-      "total_scanned": 1344,
-      "total_saved": 153,
-      "total_new": 11,
-      "total_discarded": 1191,
-      "summary": "Escaneadas: 1344 | Aceptadas: 153 (Nuevas: 11) | Descartadas: 1191 | LinkedIn: 60, RIBA Jobs: 35, World-Architects: 35, Archinect: 1, Arbeitnow: 20, RemoteOK: 0, Remotive: 0, Jobicy: 2, Himalayas: 0"
+      "total_scanned": 1338,
+      "total_saved": 142,
+      "total_new": 6,
+      "total_discarded": 1196,
+      "summary": "Escaneadas: 1338 | Aceptadas: 142 (Nuevas: 6) | Descartadas: 1196 | LinkedIn: 60, RIBA Jobs: 31, World-Architects: 35, Archinect: 1, Arbeitnow: 9, RemoteOK: 0, Remotive: 0, Jobicy: 5, Himalayas: 1"
     }
   },
   "jobs": [
@@ -711,6 +711,23 @@
       "tools": "Revit, BIM, Adobe Suite, BIM 360 / ACC",
       "affinity": 76,
       "affinity_notes": "Herramientas: Revit, BIM, Adobe Suite, BIM 360 / ACC • Afín: Infraestructura / Obra pública • En Colombia"
+    },
+    {
+      "id": "f945e1f8707e29083fc01b5d1171b1dc",
+      "title": "Coordinador BIM",
+      "company": "agap2 Spain",
+      "location": "Greater Barcelona Metropolitan Area",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-bim-at-agap2-spain-4506168565",
+      "published_date": "2026-12-24",
+      "salary": "",
+      "description": "Desde Agap2, empresa internacional de consultoría en ingeniería, buscamos un/a Coordinador/a BIM para incorporarse a nuestro equipo como consultor/a y prestar servicio a uno de nuestros clientes del sector industrial. Principales funciones: Coordinar modelos BIM de distintas disciplinas, como arquitectura, estructuras e instalaciones MEP. Revisar la calidad, coherencia y grado de desarrollo de los modelos y la documentación asociada. Detectar, gestionar y hacer seguimiento de interferencias mediante herramientas de coordinación BIM. Coordinar la resolución de incidencias con los equipos de diseño, ingeniería y obra. Gestionar modelos, documentación y entregables en entornos comunes de datos (CDE). Participar en reuniones de coordinación y realizar el seguimiento de acuerdos, hitos y entregables. Colaborar en la preparación y aplicación de procedimientos y estándares BIM, incluido el BEP. Dar soporte a los equipos de modelado y facilitar la comunicación entre las distintas disciplinas y partes interesadas. Requisitos mínimos: Experiencia previa en coordinación BIM en proyectos industriales, de edificación o instalaciones complejas. Experiencia coordinando modelos multidisciplinares ",
+      "tools": "Revit, BIM, Navisworks, BIM 360 / ACC",
+      "affinity": 75,
+      "affinity_notes": "Herramientas: Revit, BIM, Navisworks, BIM 360 / ACC • Afín: Coordinación multidisciplinar • En Europa"
     },
     {
       "id": "56291e3e41ecfd6f3d46af59c8129827",
@@ -2362,6 +2379,23 @@
       "affinity_notes": "Herramientas: BIM • En Colombia"
     },
     {
+      "id": "0cc62bb610772b061fd322e896ad16df",
+      "title": "Revit Expert – Architectural / Structural",
+      "company": "BenchmarkStudio",
+      "location": "Lahore District, Punjab, Pakistan (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://pk.linkedin.com/jobs/view/revit-expert-%E2%80%93-architectural-structural-at-benchmarkstudio-4504269222",
+      "published_date": "2026-12-25",
+      "salary": "",
+      "description": "Company: Benchmark Studio Basic Salary: 50,000 to 65,000 2 Years Experience Required Job Type: Full-Time Shift Timings: 6PM to 3AM Work Location: Onsite – 1- Montgomery Road, Lahore Working Days: Monday to Saturday Job Description Benchmark Studio is looking for a skilled and experienced Revit Expert to join our professional team. The ideal candidate should have strong knowledge of Autodesk Revit and the ability to develop accurate 3D models, architectural drawings, and construction documentation. Responsibilities Create and modify 3D models using Autodesk Revit. Prepare architectural and structural drawings. Develop detailed floor plans, elevations, and sections. Prepare construction drawings and documentation. Coordinate Revit models with other disciplines. Review drawings and ensure accuracy and quality. Meet project deadlines and maintain professional standards. Requirements Strong command of Autodesk Revit. Practical experience in architectural or structural modeling. Knowledge of 2D drafting and 3D modeling. Understanding of construction drawings and detailing. Ability to work independently and in a team. Relevant diploma, degree, or professional experience preferred.",
+      "tools": "Revit, 3D Modeling",
+      "affinity": 50,
+      "affinity_notes": "Herramientas: Revit, 3D Modeling • Afín: Documentación técnica • Remoto (Worldwide)"
+    },
+    {
       "id": "4194b6b3109d2f051eb583dca506b179",
       "title": "Revit modelleur | Wijchen",
       "company": "Aalberts advanced mechatronics",
@@ -2428,23 +2462,6 @@
       "tools": "BIM, Civil 3D",
       "affinity": 50,
       "affinity_notes": "Herramientas: BIM, Civil 3D • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Colombia)"
-    },
-    {
-      "id": "f945e1f8707e29083fc01b5d1171b1dc",
-      "title": "Coordinador BIM",
-      "company": "agap2 Spain",
-      "location": "Greater Barcelona Metropolitan Area",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://es.linkedin.com/jobs/view/coordinador-bim-at-agap2-spain-4506168565",
-      "published_date": "2026-12-24",
-      "salary": "",
-      "description": "Coordinador BIM - agap2 Spain (Greater Barcelona Metropolitan Area). Búsqueda: BIM Coordinator.",
-      "tools": "BIM",
-      "affinity": 49,
-      "affinity_notes": "Herramientas: BIM • En Europa"
     },
     {
       "id": "1c5a487a07508c264e419839e377aa0f",
@@ -3858,6 +3875,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • En Europa"
     },
     {
+      "id": "c0b234042f20f91a000a376c609a7265",
+      "title": "Engineering Manager, Product Engineering",
+      "company": "TRM Labs",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/171783-engineering-manager-product-engineering-2",
+      "published_date": "2026-12-26",
+      "salary": "",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As an Engineering Manager on the Product Engineering team, you will re-imagine from first principles how people interact with software — unencumbered by the legacy of traditional SaaS. You'll lead a multidisciplinary pod of frontend, backend, and full-stack engineers to build tooling that enables crime fighters to keep pace with the growing threat of AI-powered crime. That means shipping workflows that are more autonomous, auditable, and 10x more effective than current SaaS-based tools. This role blends people leadership, technical judgment, and end-to-end ownership — from 0→1 product bets through to scaled, reliable production systems. You'll partner closely with Product, Design, and AI-focused teams to translate ambiguous ideas into intuitive, scalable product experiences. This role is for you if… You’re an Engin",
+      "tools": "",
+      "affinity": 31,
+      "affinity_notes": "Afín: Coordinación multidisciplinar • Remoto (Worldwide)"
+    },
+    {
       "id": "eccfc535407c4d2099617cdb22127dd5",
       "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
       "company": "BrowserStack",
@@ -4026,6 +4060,23 @@
       "tools": "",
       "affinity": 31,
       "affinity_notes": "Nivel Junior/0-3 años • Remoto (Worldwide)"
+    },
+    {
+      "id": "a19c3542b4ecb24b7693f828122f361f",
+      "title": "Lead Engineer (Philippines)",
+      "company": "BJAK",
+      "location": "Philippines (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/171670-lead-engineer-philippines",
+      "published_date": "2026-12-25",
+      "salary": "",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. The Role We are looking for a Lead Engineer to take technical ownership of complex products and systems and raise the engineering bar across the team. This is a hands-on technical leadership role",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
       "id": "de872c64a2e0a030a3f67cc04dabd6be",
@@ -4657,6 +4708,57 @@
       "affinity_notes": "En Europa"
     },
     {
+      "id": "3adf0f1111fc4f300da3d93d3ae6b804",
+      "title": "Staff Engineer",
+      "company": "Key Data",
+      "location": "United States (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Himalayas",
+      "url": "https://himalayas.app/companies/key-data/jobs/staff-engineer?utm_source=api",
+      "published_date": "2026-12-26",
+      "salary": "",
+      "description": "About Key Data Key Data is the most trusted platform for short-term rental (\"STR\") market data. With data sourced directly from our co-op of millions of vacation rental properties worldwide, OTA's, and hotels, we create market and property-level intelligence for the vacation rental industry, destinations, hoteliers, and investors. Key Data is an Inc. 5000 recipient, given to America's fastest-growing companies. We've been recognized throughout the travel industry with awards for innovation and service. Our all-remote team ranks us as a \"best-in-class\" place to work. In 2024, Key Data partnered with primary institutional investor Pamlico to guide us through our next growth phase. Role Overview The Staff Engineer is a senior individual contributor on Key Data 's engineering team. You start by working across our systems (the customer-facing application, the services and integrations that feed it, and the cloud platform underneath), taking on the hardest problems wherever they sit. Within your first 90 days, you take ownership of one critical system: its architecture, its hardest problems, and the standards it is built to. You lead through technical judgment, written decisions, and the",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "66476d4ca8c7857bd277c3def15fad1c",
+      "title": "Software Developer",
+      "company": "Tubi",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/171678-software-developer-3",
+      "published_date": "2026-12-26",
+      "salary": "",
+      "description": "Software Developer ( Tubi , Inc.; San Francisco, California): Work with product management and other stakeholders (Backend, product, and UI/UX) to iterate on new features. Expertise as a technical subject matter expert: Mentoring fellow engineers, demonstrating technical expertise, and leading a small team in solving challenging programming and design problems. Consistently ship small features and improvements with minimal guidance and support from other team members. Collaborate with the team on larger projects. Help improve the overall experience of our product by improving the quality of the Frontend features in your group and those that benefit other groups. Help identify areas of improvement in the code base, both specific to your group and outside your group (e.g. component library), and help contribute to making it better. Drive innovation on the team with a willingness to experiment and boldly confront problems of immense complexity and scope. Demonstrated ability to quickly translate insights into mockups, wireframes, and working proof-of-concept code. Advocate for improvements to product quality, security, and performance that have a particular impact on your team and oth",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
+      "id": "6167470d5460ca4217fb49338962b88e",
+      "title": "Billing Engineer",
+      "company": "Tailscale",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/171784-billing-engineer-3",
+      "published_date": "2026-12-26",
+      "salary": "",
+      "description": "Thank you for considering Tailscale . If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. About the Role We’re seeking a highly skilled and motivated Software Engineer to join our growing team. You will work as part of the engineering team to: Deliver projects related to pricing plans and billing Develop our billing integration with third party services, strengthening our end-to-end billing experience. Take ownership of the entire",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
       "id": "6061e20f3455d940902d5609c800f20b",
       "title": "Staff Android Engineer",
       "company": "AlphaSense",
@@ -4872,7 +4974,7 @@
       "url": "https://www.linkedin.com/jobs/view/designer-iii-at-perkins-will-4498296592",
       "published_date": "2026-12-04",
       "salary": "",
-      "description": "Designer III - Perkins&Will (San Diego, CA (Remote)). Búsqueda: Architectural Designer.",
+      "description": "Designer III - Perkins&Will (Toronto, Ontario, Canada (Remote)). Búsqueda: Architectural Designer.",
       "tools": "",
       "affinity": 27,
       "affinity_notes": "Remoto (Worldwide)"
