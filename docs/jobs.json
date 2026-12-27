@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26 12:40 UTC",
+  "generated_at": "2026-12-27 12:42 UTC",
   "stats": {
-    "total": 429,
+    "total": 433,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 22,
-      "started_at": "2026-12-26 12:38:37",
-      "finished_at": "2026-12-26 12:40:55",
+      "id": 23,
+      "started_at": "2026-12-27 12:40:18",
+      "finished_at": "2026-12-27 12:42:23",
       "status": "completed",
-      "total_scanned": 1338,
-      "total_saved": 142,
-      "total_new": 6,
-      "total_discarded": 1196,
-      "summary": "Escaneadas: 1338 | Aceptadas: 142 (Nuevas: 6) | Descartadas: 1196 | LinkedIn: 60, RIBA Jobs: 31, World-Architects: 35, Archinect: 1, Arbeitnow: 9, RemoteOK: 0, Remotive: 0, Jobicy: 5, Himalayas: 1"
+      "total_scanned": 1342,
+      "total_saved": 133,
+      "total_new": 4,
+      "total_discarded": 1209,
+      "summary": "Escaneadas: 1342 | Aceptadas: 133 (Nuevas: 4) | Descartadas: 1209 | LinkedIn: 60, RIBA Jobs: 31, World-Architects: 34, Archinect: 1, Arbeitnow: 3, RemoteOK: 0, Remotive: 0, Jobicy: 4, Himalayas: 0"
     }
   },
   "jobs": [
@@ -2311,6 +2311,23 @@
       "affinity_notes": "Herramientas: BIM • En Colombia"
     },
     {
+      "id": "bcc2caabc84a07bb3939a91462c273b8",
+      "title": "BIM Modeler Data Centre (Johor)",
+      "company": "B-Global Tech",
+      "location": "Nusa Jaya, Johore, Malaysia (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://my.linkedin.com/jobs/view/bim-modeler-data-centre-johor-at-b-global-tech-4501645029",
+      "published_date": "2026-12-17",
+      "salary": "",
+      "description": "BIM Modeler Data Centre (Johor) - B-Global Tech (Nusa Jaya, Johore, Malaysia (Remote)). Búsqueda: BIM Modeler.",
+      "tools": "BIM",
+      "affinity": 51,
+      "affinity_notes": "Herramientas: BIM • Remoto (Worldwide)"
+    },
+    {
       "id": "fbb8f9b491438ffd768df9f90a9f9d40",
       "title": "Part 2 Architectural Assistant",
       "company": "Michael Conoley Associates",
@@ -2462,6 +2479,23 @@
       "tools": "BIM, Civil 3D",
       "affinity": 50,
       "affinity_notes": "Herramientas: BIM, Civil 3D • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Colombia)"
+    },
+    {
+      "id": "77056dab8352afd4dbdbba3bbf71bf16",
+      "title": "Electrical III",
+      "company": "CannonDesign",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/171842-electrical-iii",
+      "published_date": "2026-12-26",
+      "salary": "",
+      "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This role is remote within the U.S., with a preference for candidates located in or near: Arlington, VA; Baltimore, MD; Boston, MA; Buffalo, NY; Chicago, IL; Dallas, TX; Denver, CO; Los Angeles, CA; San Diego, CA; St. Louis, MO; or Pittsburgh, PA. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the direction of a licensed engineer. Projects may include new construction and renovation in educational, healthcare, sports, corporate commercial and science and technology. HERE'S WHAT YOU'LL DO Participate in project teamwork planning sessions and may take a lead role. May assume project engineering responsibilities and adhere to financial and work goals. Initiate project designs and help to develop design goals and systems. Perform electrical engineering systems design for building construction. Design lighting, power distribution, signaling, communications and/or telecommunication systems for healthcare, education/higher education and commercial clients per applicable codes. Prepare construction documents including drawings and ",
+      "tools": "Revit",
+      "affinity": 49,
+      "affinity_notes": "Herramientas: Revit • Afín: Coordinación multidisciplinar, Fit-out / Comercial • Remoto (Worldwide)"
     },
     {
       "id": "1c5a487a07508c264e419839e377aa0f",
@@ -3399,6 +3433,23 @@
       "affinity_notes": "Herramientas: BIM • En Europa"
     },
     {
+      "id": "4800ec9286c6fdeac68e790edd8c0443",
+      "title": "Support Engineer I | UK",
+      "company": "ExtraHop",
+      "location": "UK (Remote)",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/172063-support-engineer-i-uk-2",
+      "published_date": "2026-12-27",
+      "salary": "",
+      "description": "At ExtraHop , we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visibility into the cyber threats, vulnerabilities, and network performance issues that evade their existing security and IT tools. With this insight, organizations can investigate smarter, stop threats faster, and keep operations running. Our mission is fueled by a profound social and moral responsibility to be the best at what we do, ensuring a secure world where everyone can thrive. If this sounds like a place you’d like to spend the next chapter of your career, we’d love to hear from you. Position Summary We are looking for a Global Support Engineer I who can support a remote-first, flexible shift schedule. This is a growth role—you will advance your career as a support engineering professional while simultaneously increasing your knowledge and hands-on experience with networking infrastructure as a service. You will regularly support interesting and challenging technical matters and qu",
+      "tools": "",
+      "affinity": 34,
+      "affinity_notes": "Nivel Junior/0-3 años • Afín: Infraestructura / Obra pública • Remoto (Europa)"
+    },
+    {
       "id": "b69b71d4bb17b6a0f72bc41af3e7e222",
       "title": "SoC Architect",
       "company": "Optiverus",
@@ -4060,6 +4111,23 @@
       "tools": "",
       "affinity": 31,
       "affinity_notes": "Nivel Junior/0-3 años • Remoto (Worldwide)"
+    },
+    {
+      "id": "ce7ba16b870ec92436e6869917eab473",
+      "title": "Lead Engineer (US)",
+      "company": "BJAK",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/172130-lead-engineer-us",
+      "published_date": "2026-12-27",
+      "salary": "",
+      "description": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in the region. Today, its the leading insurance platform in Southeast Asia. Today, we are expanding ways to help people in the region — this includes spending, saving, investing, exchanging, travelling, and more. Our mission is help people get more from their money every day. We have teams working around the world, with over 20 nationalities from our offices and remotely, who truly enjoys their work. We are looking for the most talented and driven people we can find. We are looking for people who work for their passion, not counting hours. Who loves building great next-generation products, not status quo. Who cares about redefining how everyone around us can get the best financial applications, not for an exclusive few. The Role We are looking for a Lead Engineer to take technical ownership of complex products and systems and raise the engineering bar across the team. This is a hands-on technical leadership role",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
       "id": "a19c3542b4ecb24b7693f828122f361f",
