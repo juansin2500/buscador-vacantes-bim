@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 12:42 UTC",
+  "generated_at": "2026-12-28 12:51 UTC",
   "stats": {
-    "total": 433,
+    "total": 439,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 23,
-      "started_at": "2026-12-27 12:40:18",
-      "finished_at": "2026-12-27 12:42:23",
+      "id": 24,
+      "started_at": "2026-12-28 12:48:53",
+      "finished_at": "2026-12-28 12:51:00",
       "status": "completed",
-      "total_scanned": 1342,
-      "total_saved": 133,
-      "total_new": 4,
-      "total_discarded": 1209,
-      "summary": "Escaneadas: 1342 | Aceptadas: 133 (Nuevas: 4) | Descartadas: 1209 | LinkedIn: 60, RIBA Jobs: 31, World-Architects: 34, Archinect: 1, Arbeitnow: 3, RemoteOK: 0, Remotive: 0, Jobicy: 4, Himalayas: 0"
+      "total_scanned": 1338,
+      "total_saved": 135,
+      "total_new": 6,
+      "total_discarded": 1203,
+      "summary": "Escaneadas: 1338 | Aceptadas: 135 (Nuevas: 6) | Descartadas: 1203 | LinkedIn: 59, RIBA Jobs: 32, World-Architects: 33, Archinect: 1, Arbeitnow: 6, RemoteOK: 0, Remotive: 0, Jobicy: 4, Himalayas: 0"
     }
   },
   "jobs": [
@@ -1444,6 +1444,23 @@
       "affinity_notes": "Herramientas: Revit, BIM • Afín: Coordinación multidisciplinar, Fit-out / Comercial • Remoto (Europa)"
     },
     {
+      "id": "f951fdc132979fe31a2ae219c212cb82",
+      "title": "Architect - Retail - Junior",
+      "company": "Gensler",
+      "location": "Bogota, D.C., Capital District, Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/architect-retail-junior-at-gensler-4505129171",
+      "published_date": "2026-12-22",
+      "salary": "",
+      "description": "Description Your Role As a Gensler Architect with a focus on Retail and Retail Roll-out projects, your job is to combine creativity and technical knowledge with business skills and understanding to help guide our clients. You have experience in the design and execution of commercial development and have developed communication and team-building skills which have prepared you to manage projects. In this role, you will have opportunities to develop your existing strengths in design and technical coordination. What You Will Do Manage multiple aspects of client, project coordination, and general contractors including full documentation coordination with structural, MEP, lighting, AV, landscape, and civil consultants Manage client relationships and team communication Resolve complex technical and design issues Maintain the project manual and specifications Review drawings for code compliance Conduct on-site observations and document site reviews Process submittals, RFIs, substitution request, etc. during construction Interface with building and permitting officials during the permitting and construction phases of the project Participate in office culture and initiatives Your Qualificati",
+      "tools": "Revit",
+      "affinity": 62,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública, Fit-out / Comercial • En Colombia"
+    },
+    {
       "id": "57b8c1379361c29a0ed860976cb3260f",
       "title": "Arquitecto",
       "company": "CORE INTERIORISMO",
@@ -1510,6 +1527,23 @@
       "tools": "Revit, AutoCAD",
       "affinity": 62,
       "affinity_notes": "Herramientas: Revit, AutoCAD • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "c9a6d1448d416fa54b1f54aaf5ac06ee",
+      "title": "Architectural Technologist",
+      "company": "Hunter Dunning",
+      "location": "Manchester, UK",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32756/architectural-technologist/",
+      "published_date": "2026-12-06",
+      "salary": "£33000 - £55000 per annum",
+      "description": "Job Title Architectural Technologist Salary £40,000 - £50,000 per annum, depending on experience Location Whitechapel, East London Job Type Full time Overview of the Role An Architectural Technologist is required to support technical design and project delivery for large-scale residential and commercial schemes. Based in Whitechapel, the role involves developing buildable details, producing coordinated Revit information and working with architects and consultants through design and construction stages. This position suits someone with at least 3 years of experience in architectural practice who enjoys technical problem-solving. Practice & Project Information This architecture practice delivers residential and commercial projects, bringing design and technical teams together throughout project development and construction. Work includes detailed design, construction documentation and coordination with specialist consultants. The collaborative studio places emphasis on technical accuracy, regulatory compliance and considered detailing, with opportunities to develop technical knowledge across larger architectural schemes. Key Responsibilities - Produce detailed architectural drawings,",
+      "tools": "Revit",
+      "affinity": 62,
+      "affinity_notes": "Herramientas: Revit • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
     },
     {
       "id": "b9f24c6c85739d3cdc33e972fcb84272",
@@ -1663,23 +1697,6 @@
       "tools": "Revit, Rhino, Adobe Suite",
       "affinity": 59,
       "affinity_notes": "Herramientas: Revit, Rhino, Adobe Suite • Afín: Fit-out / Comercial • En Europa"
-    },
-    {
-      "id": "c9a6d1448d416fa54b1f54aaf5ac06ee",
-      "title": "Architectural Technologist",
-      "company": "Hunter Dunning",
-      "location": "Manchester, UK",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "RIBA Jobs",
-      "url": "https://jobs.architecture.com/job/32756/architectural-technologist/",
-      "published_date": "2026-12-06",
-      "salary": "£33000 - £55000 per annum",
-      "description": "Overview of the Role Architectural Technologist job in Manchester, focused on technical delivery across education and remediation projects throughout the UK. The role involves working across RIBA Stages 2 to 4 within a collaborative studio environment, supporting structured project delivery using Revit and established technical workflows. Practice & Project Information This established practice has a strong reputation delivering education-led projects nationwide, supported by extensive Department for Education framework experience. The Manchester office forms part of a long-term regional growth strategy, with projects including SEND, primary, secondary and further education schemes alongside remediation and selected commercial work. Key Responsibilities Deliver technical drawing packages across RIBA Stages 2 to 4 using Revit on live projects Prepare technical documentation, specifications and coordinated drawing information Support education, remediation and commercial projects through structured technical delivery processes Coordinate project information following established quality and workflow standards Attend project meetings and contribute to technical coordination discussion",
-      "tools": "Revit",
-      "affinity": 59,
-      "affinity_notes": "Herramientas: Revit • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
     },
     {
       "id": "036256e7834a59cd3ca70742fc52bed0",
@@ -1867,6 +1884,23 @@
       "tools": "Revit",
       "affinity": 56,
       "affinity_notes": "Herramientas: Revit • Remoto (Worldwide)"
+    },
+    {
+      "id": "1974e3ef354a6fa269c4578c1caef503",
+      "title": "Mechanical II",
+      "company": "CannonDesign",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/172161-mechanical-ii",
+      "published_date": "2026-12-27",
+      "salary": "",
+      "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. Candidates must be located in or near a CannonDesign office. ABOUT THE ROLE You will be a member of our multi-disciplinary team and will work under the direction of a licensed engineer. Projects may include new construction and renovation in educational, healthcare, corporate commercial and science and technology. HERE'S WHAT YOU WILL DO Perform designs of ductwork, piping, equipment selection for HVAC systems for building design, independently for smaller/less technical projects; under the supervision of a professional engineer for complex projects. As necessary assist with Plumbing and Fire Protection Designs. Calculate heating and cooling loads, layout and design ductwork and piping using energy modeling software. Prepare Revit/BIM modeling of construction drawings of HVAC systems from schematic design to construction administration phases including layout, sketches and detail drawings as required. As necessary perform Revit/BIM modeling for plumbing and fire protection systems. Edit specifications relating to existing or new projects. Specify mechanical equip",
+      "tools": "Revit, BIM",
+      "affinity": 55,
+      "affinity_notes": "Herramientas: Revit, BIM • Afín: Fit-out / Comercial • Remoto (Worldwide)"
     },
     {
       "id": "333bf816fce4a42fa090ba1ae8e5b55a",
@@ -2207,23 +2241,6 @@
       "tools": "Revit",
       "affinity": 52,
       "affinity_notes": "Herramientas: Revit • Afín: Coordinación multidisciplinar, Infraestructura / Obra pública, Fit-out / Comercial • Remoto (Worldwide)"
-    },
-    {
-      "id": "f951fdc132979fe31a2ae219c212cb82",
-      "title": "Architect - Retail - Junior",
-      "company": "Gensler",
-      "location": "Bogota, D.C., Capital District, Colombia",
-      "region": "Colombia",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://co.linkedin.com/jobs/view/architect-retail-junior-at-gensler-4505129171",
-      "published_date": "2026-12-22",
-      "salary": "",
-      "description": "Architect - Retail - Junior - Gensler (Bogota, D.C., Capital District, Colombia). Búsqueda: Arquitecto Revit.",
-      "tools": "Revit",
-      "affinity": 52,
-      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit • Afín: Fit-out / Comercial • En Colombia"
     },
     {
       "id": "172242980b72f6df22f30ae504cc0fe9",
@@ -4113,6 +4130,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Remoto (Worldwide)"
     },
     {
+      "id": "e7f742a68f6000c0ae90f45d1cfe009c",
+      "title": "Platform Engineer - Database",
+      "company": "Supabase",
+      "location": "EMEA (Remote)",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/172421-platform-engineer-database-2",
+      "published_date": "2026-12-28",
+      "salary": "",
+      "description": "We're looking for a Platform Database Engineer to join our team to drive improvements to our internal databases. The focus of this role is around owning stability and deployment of our internal databases. Supabase ’s internal databases are the backbone of our service offerings. You will play a critical role in architecture and optimizations of the databases in partnership with the platform service teams, both strategically and tactically. In this role, your primary responsibilities will include: Partnering closely with service teams to understand their workloads and growth, so our databases are sized, configured, and pooled to sustain current and future load. Performance tuning AWS RDS instances running postgres Automation and Improvement to operations, including infrastructure as code and scripting Schema and query optimizations across multiple services Timely PostgreSQL major, minor, and extension upgrades. Engaging in proactive identification and resolution of production issues in customer deployments. Spearheading the creation of best practices, tools, and tests to ensure enhanced stability and decreased deployment risks over time (minimal downtime, blue/green deployments, roll",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Europa)"
+    },
+    {
       "id": "ce7ba16b870ec92436e6869917eab473",
       "title": "Lead Engineer (US)",
       "company": "BJAK",
@@ -4555,6 +4589,40 @@
       "affinity_notes": "Afín: Coordinación multidisciplinar • En Europa"
     },
     {
+      "id": "2253d3c6cacfcef02fde2cefed75ec8a",
+      "title": "Digital Architect Cloud (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859",
+      "published_date": "2026-12-27",
+      "salary": "",
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Der Geschäftsbereich Cloud Platform beschäftigt sich mit der Digitalisierung der Geschäftsprozesse unsere Kunden. Unabhängig von der aktuellen Systemarchitektur - ob Cloud, Hybrid oder On-Premise - die Beraterinnen und Berater planen gemeinsam mit den Kunden die End-to-End Architektur. Der Hauptfokus eines Digital Architects ist das tiefe Verständnis der Business-Prozesse unserer Kunden , um darauf passen",
+      "tools": "",
+      "affinity": 28,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "4ce36f675eefc86fa85b690476647c09",
+      "title": "Infrastructure / Platform Engineer (London)",
+      "company": "Neuphonic",
+      "location": "London",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/infrastructure-platform-engineer-london-273458",
+      "published_date": "2026-12-27",
+      "salary": "",
+      "description": "Location: London, UK Type: Full-time, in office About Neuphonic Neuphonic is building the next generation of voice AI, making natural, real-time speech accessible across devices, languages, and applications. Our technology enables ultra-low-latency text-to-speech, voice cloning, and multilingual speech generation. We're pushing the boundaries of what's possible with speech models, from high-performance cloud inference to running AI directly on everyday devices without expensive GPUs or an internet connection. We're a small, ambitious team of researchers and engineers building technology used by developers and businesses around the world. Our open-source releases have reached millions of downloads, and we're growing quickly. Why we're hiring As our customer base grows, we need to scale our production infrastructure while maintaining the performance, reliability, and low latency that our products depend on. We're looking for an Infrastructure / Platform Engineer to take ownership of our cloud infrastructure and inference systems. You'll work closely with our engineering and ML teams to build scalable, reliable, and cost-efficient systems. What you'll own Cloud infrastructure: Build, ",
+      "tools": "",
+      "affinity": 28,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • En Europa"
+    },
+    {
       "id": "dfd342d911b18bb573e7fc4406ba6ab7",
       "title": "Engineering Manager, Alwin Agent Runtime",
       "company": "Datasnipper",
@@ -4774,6 +4842,23 @@
       "tools": "",
       "affinity": 28,
       "affinity_notes": "En Europa"
+    },
+    {
+      "id": "50c6102580cee3f524bc01b9c958dfca",
+      "title": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
+      "company": "cbs Corporate Business Solutions GmbH",
+      "location": "Heidelberg, Baden-Württemberg, Deutschland",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
+      "published_date": "2026-12-27",
+      "salary": "",
+      "description": "Wir sind die Berater der Weltmarktführer: Hochmotivierte Expertinnen und Experten, die als erfolgreiches Team digitale End-to-End-Geschäftsprozesslösungen vorantreiben. Gemeinsam stärken wir die Zukunft der beeindruckendsten Unternehmen der Welt aus Maschinen- und Anlagenbau, Automotive, Life Science, Pharma und Chemie, mit denen wir viel gemeinsam haben. Unser ausgezeichneter Ruf bei Hidden Champions öffnet Dir die Türen für anspruchsvolle Projekte mit einzigartigen Gestaltungsmöglichkeiten. Werde Teil einer der besten und verlässlichsten Beratungen und nutze vielfältige Entwicklungschancen. Als engagiertes Teammitglied kannst Du bei uns schnell Verantwortung übernehmen und über Dich hinauswachsen. Du triffst auf ein starkes Team, das zusammenhält und wirklich etwas bewegen will. Wir fangen da an, wo der SAP Standard endet - Im Bereich Business Application Technology beraten wir unsere Kunden im Rahmen des SAP Global Trade Services Management und Compliance dabei, passende Zielarchitekturen aufzuzeigen sowie hybride Landschaften nachhaltig und flexibel zu entwickeln. Dabei setzen wir state-of-the-art Technologien wie ABAP, On-stack extensibility, RAP, HANA, OData oder SAPUI5 / Fio",
+      "tools": "",
+      "affinity": 27,
+      "affinity_notes": "Remoto (Europa)"
     },
     {
       "id": "3adf0f1111fc4f300da3d93d3ae6b804",
@@ -5879,6 +5964,23 @@
       "tools": "",
       "affinity": 16,
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "e47488d2b32519479a3bbe3ed59ce170",
+      "title": "Architekt*IN",
+      "company": "felberfendt Architekten GmbH",
+      "location": "Zürich, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/architektin-928",
+      "published_date": "2026-12-28",
+      "salary": "",
+      "description": "Architekt*IN at felberfendt Architekten GmbH in Zürich, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "46155a80e37759805694efd0d3a347c5",
