@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28 12:51 UTC",
+  "generated_at": "2026-12-29 12:50 UTC",
   "stats": {
-    "total": 439,
+    "total": 447,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 24,
-      "started_at": "2026-12-28 12:48:53",
-      "finished_at": "2026-12-28 12:51:00",
+      "id": 25,
+      "started_at": "2026-12-29 12:48:01",
+      "finished_at": "2026-12-29 12:50:05",
       "status": "completed",
-      "total_scanned": 1338,
-      "total_saved": 135,
-      "total_new": 6,
-      "total_discarded": 1203,
-      "summary": "Escaneadas: 1338 | Aceptadas: 135 (Nuevas: 6) | Descartadas: 1203 | LinkedIn: 59, RIBA Jobs: 32, World-Architects: 33, Archinect: 1, Arbeitnow: 6, RemoteOK: 0, Remotive: 0, Jobicy: 4, Himalayas: 0"
+      "total_scanned": 1340,
+      "total_saved": 139,
+      "total_new": 8,
+      "total_discarded": 1201,
+      "summary": "Escaneadas: 1340 | Aceptadas: 139 (Nuevas: 8) | Descartadas: 1201 | LinkedIn: 60, RIBA Jobs: 32, World-Architects: 33, Archinect: 1, Arbeitnow: 7, RemoteOK: 0, Remotive: 0, Jobicy: 6, Himalayas: 0"
     }
   },
   "jobs": [
@@ -1829,7 +1829,7 @@
       "url": "https://ph.linkedin.com/jobs/view/architect-revit-modeler-at-ghd-4498492617",
       "published_date": "2026-12-07",
       "salary": "",
-      "description": "Architect/Revit Modeler - GHD (Cebu, Central Visayas, Philippines (Remote)). Búsqueda: Revit Architect.",
+      "description": "Architect/Revit Modeler - GHD (Quezon City, National Capital Region, Philippines (Remote)). Búsqueda: Revit Architect.",
       "tools": "Revit",
       "affinity": 56,
       "affinity_notes": "Herramientas: Revit • Remoto (Worldwide)"
@@ -1884,6 +1884,23 @@
       "tools": "Revit",
       "affinity": 56,
       "affinity_notes": "Herramientas: Revit • Remoto (Worldwide)"
+    },
+    {
+      "id": "1c5ce07efbe24a727b22b769fb4f668a",
+      "title": "Architect II",
+      "company": "CannonDesign",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167998-architect-ii",
+      "published_date": "2026-12-28",
+      "salary": "",
+      "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This position may be filled anywhere in the United States. ABOUT THE ROLE This position will have a design/technical focus and be a member of our multi-disciplinary team, collaborating with design and technical leadership and will be an integral part of project teams. Your initial assignment will be on a 2.0+ million square foot healthcare facility at Mayo Clinic’s campus. HERE'S WHAT YOU'LL DO Independently and under limited direction, contribute as part of a multi-disciplinary team; design, selection, coordination and architectural detailing. Prepare and contribute to design and presentation efforts utilizing Illustrator, Photoshop, Sketch-Up, and other programs as required. Independently develop and manage the REVIT model to produce plans, elevations, and sections. With limited direction, produce REVIT section and plan details within all architectural phases. Prepare preliminary design sketches of small to moderate-sized site plans. Communicate with other disciplines to ensure coordination of project documents. Assist in the development of design and concept d",
+      "tools": "Revit, Adobe Suite, Enscape / Lumion",
+      "affinity": 55,
+      "affinity_notes": "Herramientas: Revit, Adobe Suite, Enscape / Lumion • Afín: Coordinación multidisciplinar • Remoto (Worldwide)"
     },
     {
       "id": "1974e3ef354a6fa269c4578c1caef503",
@@ -2498,6 +2515,23 @@
       "affinity_notes": "Herramientas: BIM, Civil 3D • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Colombia)"
     },
     {
+      "id": "f8ccb9bb5a0ff07a83b2e1433044a296",
+      "title": "COORDINADOR BIM | DATA CENTER GETAFE",
+      "company": "Carbonell Figueras",
+      "location": "Getafe, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-bim-data-center-getafe-at-carbonell-figueras-4506206411",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "COORDINADOR BIM | DATA CENTER GETAFE - Carbonell Figueras (Getafe, Community of Madrid, Spain). Búsqueda: BIM Coordinator.",
+      "tools": "BIM",
+      "affinity": 49,
+      "affinity_notes": "Herramientas: BIM • En Europa"
+    },
+    {
       "id": "77056dab8352afd4dbdbba3bbf71bf16",
       "title": "Electrical III",
       "company": "CannonDesign",
@@ -3025,6 +3059,23 @@
       "affinity_notes": "Herramientas: AutoCAD, SketchUp • En Colombia"
     },
     {
+      "id": "39dad1ec925f8b8f1a57e30ee3f963e2",
+      "title": "Architectural Designer",
+      "company": "Gensler",
+      "location": "Raleigh, NC (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://www.linkedin.com/jobs/view/architectural-designer-at-gensler-4506839781",
+      "published_date": "2026-12-28",
+      "salary": "",
+      "description": "Architectural Designer - Gensler (Raleigh, NC (Remote)). Búsqueda: Architectural Designer.",
+      "tools": "",
+      "affinity": 39,
+      "affinity_notes": "Remoto (Worldwide)"
+    },
+    {
       "id": "60f459601a24184ef8c51577e25ec2d0",
       "title": "Architectural Designer",
       "company": "CPH",
@@ -3280,6 +3331,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Afín: Coordinación multidisciplinar • En Europa"
     },
     {
+      "id": "fe6956b2fde70c33a902f7812d3f9ea2",
+      "title": "COORDINADOR/A BIM | DATA CENTER",
+      "company": "Carbonell Figueras",
+      "location": "Getafe, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-a-bim-data-center-at-carbonell-figueras-4505864965",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "COORDINADOR/A BIM | DATA CENTER - Carbonell Figueras (Getafe, Community of Madrid, Spain). Búsqueda: BIM Coordinator.",
+      "tools": "BIM",
+      "affinity": 35,
+      "affinity_notes": "Herramientas: BIM • En Europa"
+    },
+    {
       "id": "e6ddccbd6eb4d97201ee2d31c83b8970",
       "title": "Electronic Hardware Engineer",
       "company": "Quest Defense Systems & Solutions, Inc.",
@@ -3448,6 +3516,23 @@
       "tools": "BIM",
       "affinity": 35,
       "affinity_notes": "Herramientas: BIM • En Europa"
+    },
+    {
+      "id": "bf1b925f016e9d7f985daa25e8a5e667",
+      "title": "Electrical Assessor II",
+      "company": "CannonDesign",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168877-electrical-assessor-ii",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "The Opportunity: Facility Optimization Solutions, LLC (FOS), is a subsidiary of CannonDesign . At FOS, it’s all about the people. We’re constantly growing, and that’s where this new opportunity comes in. This role is remote within the U.S., with a preference for candidates located in or near: Buffalo, NY; Houston, TX; Denver, CO; Chicago, IL. In this position, the ideal candidate will be responsible for conducting facility condition assessments of the electrical and low-voltage systems for various building types, including healthcare, education, sports, municipal, and commercial facilities across the US. This is an excellent opportunity for someone who gets restless sitting behind a desk and likes to travel! Candidates who do well in this role often have a background as a Journeyman or Master Electrician, Maintenance Electrician, and/or Instrumentational and Electrical Technician for an institutional employer. Projects are typically short and range from one to six months. Field deployments are typically one week in length and usually not more than two per month. Your Responsibilities: Conduct on-site facility assessments as part of a multidisciplinary team on existing buildings, ev",
+      "tools": "",
+      "affinity": 34,
+      "affinity_notes": "Afín: Coordinación multidisciplinar, Fit-out / Comercial • Remoto (Worldwide)"
     },
     {
       "id": "4800ec9286c6fdeac68e790edd8c0443",
@@ -3686,6 +3771,23 @@
       "tools": "",
       "affinity": 33,
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
+      "id": "24a07758e59e54f2bdaa6c2e2af45182",
+      "title": "Cloud Engineer (m/w/d)",
+      "company": "Rewire",
+      "location": "Heidelberg, Baden-Württemberg, Germany",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/rewire/cloud-engineer-heidelberg-174485",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "Make impact. Be human. Stay curious. Who we are Founded in 2006, Rewire is an applied AI company helping organizations reinvent how they work with data and AI. We partner with leading organizations across industries to create scalable business impact by solving complex challenges through data, AI, and technology. Our team of 100+ data scientists, engineers, and change agents operates across Europe from offices in the Netherlands and Germany. Strategic in intent and pragmatic in execution, we combine deep Data & AI expertise with close, committed collaboration. Collaboration, knowledge sharing, and continuous learning are at the heart of our culture. Through topic communities, expert colleagues, and our internal academy, GAIN, you'll have plenty of opportunities to develop your skills in areas such as Agentic AI, Data Strategy, AI Product Development, and Technology Platforms, while helping clients achieve measurable results. Join a team that loves learning, solving challenges together, and having fun along the way. Ready to join the ride? Where you’ll make a difference Own and architect cloud foundations that power digital transformations – design and implement the core infrastruct",
+      "tools": "",
+      "affinity": 32,
+      "affinity_notes": "Afín: Coordinación multidisciplinar, Infraestructura / Obra pública • En Europa"
     },
     {
       "id": "a8c37fc0cfaaf8ac23ed04c8f64fb351",
@@ -3943,6 +4045,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • En Europa"
     },
     {
+      "id": "9aa1e5a6d290988c5c385552ff2abf4d",
+      "title": "1279 | Technical Project Manager / Technical Lead",
+      "company": "Intetics 2",
+      "location": "France (Remote)",
+      "region": "Europa",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1279-technical-project-manager-technical-lead-france-214518",
+      "published_date": "2026-12-28",
+      "salary": "",
+      "description": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for a Technical Project Manager / Technical Lead to join our team and provide exceptional customer support. The specialist will oversee the planning, coordination and technical delivery of digital solutions for a major international organisation, ensuring alignment between business objectives, technical requirements and project deliverables. The role combines project management and technical leadership, with a focus on delivering high-quality, scalable, secure and sustainable digital solutions in a multidisciplinary and international environment. Responsibilities: Plan, coordinate and oversee the delivery of digital and software development projects. Translate business needs into technical requirements, project plans and actionable deliverables. Provide technical leadership and guidance to development teams, contributing to architectural and technology-related decisions. Manage project scope, timelines, resources, risks and dependencies. Coordi",
+      "tools": "",
+      "affinity": 31,
+      "affinity_notes": "Afín: Coordinación multidisciplinar • Remoto (Europa)"
+    },
+    {
       "id": "c0b234042f20f91a000a376c609a7265",
       "title": "Engineering Manager, Product Engineering",
       "company": "TRM Labs",
@@ -4128,6 +4247,23 @@
       "tools": "",
       "affinity": 31,
       "affinity_notes": "Nivel Junior/0-3 años • Remoto (Worldwide)"
+    },
+    {
+      "id": "047e0a6e673ae4c54e3c2ae7cb063548",
+      "title": "Staff Engineer, Data & ML Infrastructure",
+      "company": "Motional",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/173063-staff-engineer-data-ml-infrastructure",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "Mission Summary: We are seeking a highly skilled and motivated Staff Engineer for our large-scale autonomous vehicle evaluation framework. The ideal candidate will have a strong background in cloud infrastructure, distributed systems and technical leadership, with experience in developing and deploying advanced large-scale orchestration frameworks to support simulation and evaluation workloads. At Motional , large-scale orchestration for simulation, evaluation, and data analysis plays a critical role in delivering our ML-centered autonomous driving vehicle. Our robo-taxi ML Models and software are developed by hundreds of engineers and deployed multiple times a day. The Ground Truth Regression team provides a large-scale perception analysis framework for validating all changes to perception that can impact the autonomous vehicle behavior. The GTRegression team validates the end impact of ML and software changes to the autonomous vehicle while those changes are in development, providing the tools for Root Cause Analysis, and safety consideration. We monitor for model errors, anomalies, rare objects & long-tail driving scenarios across thousands of driving hours. The team develops th",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
       "id": "e7f742a68f6000c0ae90f45d1cfe009c",
