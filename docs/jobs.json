@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 12:50 UTC",
+  "generated_at": "2026-12-30 12:47 UTC",
   "stats": {
-    "total": 447,
+    "total": 461,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 25,
-      "started_at": "2026-12-29 12:48:01",
-      "finished_at": "2026-12-29 12:50:05",
+      "id": 26,
+      "started_at": "2026-12-30 12:45:27",
+      "finished_at": "2026-12-30 12:47:49",
       "status": "completed",
-      "total_scanned": 1340,
-      "total_saved": 139,
-      "total_new": 8,
-      "total_discarded": 1201,
-      "summary": "Escaneadas: 1340 | Aceptadas: 139 (Nuevas: 8) | Descartadas: 1201 | LinkedIn: 60, RIBA Jobs: 32, World-Architects: 33, Archinect: 1, Arbeitnow: 7, RemoteOK: 0, Remotive: 0, Jobicy: 6, Himalayas: 0"
+      "total_scanned": 1336,
+      "total_saved": 134,
+      "total_new": 14,
+      "total_discarded": 1202,
+      "summary": "Escaneadas: 1336 | Aceptadas: 134 (Nuevas: 14) | Descartadas: 1202 | LinkedIn: 47, RIBA Jobs: 38, World-Architects: 33, Archinect: 1, Arbeitnow: 10, RemoteOK: 0, Remotive: 0, Jobicy: 5, Himalayas: 0"
     }
   },
   "jobs": [
@@ -1325,6 +1325,23 @@
       "affinity_notes": "Herramientas: Revit, BIM • Afín: Documentación técnica, Fit-out / Comercial • En Europa"
     },
     {
+      "id": "fa062c3a66c8abd51ae76aca46564ba6",
+      "title": "Modelador/a MEP",
+      "company": "CAD & BIM SERVICES",
+      "location": "Valencia, Valencian Community, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Español",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/modelador-a-mep-at-cad-bim-services-4497617892",
+      "published_date": "2026-12-02",
+      "salary": "",
+      "description": "En CAD & BIM SERVICES somos especialistas en metodología BIM, estando presentes en la actualidad en el desarrollo de los principales proyectos de implantación BIM en España. A lo largo de más de 15 años de trayectoria hemos desarrollado más de 1.000 proyectos nacionales e internacionales, lo que ha requerido de equipos multidisciplinares, innovación constante y de la aplicación de las técnicas novedosas en las diferentes áreas. Llevamos a cabo el diseño y cálculo de proyectos, con el trabajo de nuestros delineantes, modeladores e ingenieros. Proyectos propios y asistencia técnica para empresas de ingeniería, constructoras y gestoras de patrimonio inmobiliario. Además, nos dedicamos a la prestación de servicios de asesoramiento y consultoría BIM y tecnológica a empresas en diferentes etapas. Actualmente estamos seleccionando un/a Modelador/a BIM ME P para proyecto de DATA CENTER en Valencia . Principales Funciones Modelado BIM de instalaciones mecánicas y eléctricas mediante Revit MEP. Trazado y desarrollo de instalaciones de climatización (HVAC), electricidad, fontanería, saneamiento, ventilación y protección contra incendios (PCI). Creación y gestión de familias y parámetros de in",
+      "tools": "Revit, BIM, Navisworks, BIM 360 / ACC",
+      "affinity": 65,
+      "affinity_notes": "Herramientas: Revit, BIM, Navisworks, BIM 360 / ACC • Afín: Documentación técnica, Coordinación multidisciplinar • En Europa"
+    },
+    {
       "id": "9b4de997f4f3e92b42eea3a39efd6f64",
       "title": "Arquitecto/a o Ingeniero/a  junior de Diseño (Revit)",
       "company": "People Strategy Lorena Corell",
@@ -1561,6 +1578,23 @@
       "tools": "Revit, BIM, Navisworks",
       "affinity": 62,
       "affinity_notes": "Herramientas: Revit, BIM, Navisworks • Afín: ISO 19650, Coordinación multidisciplinar • En Europa"
+    },
+    {
+      "id": "8de35400b81924a117a02068028ad8b1",
+      "title": "Architect",
+      "company": "Miller Bourne Architects",
+      "location": "Brighton & Hove, UK",
+      "region": "Europa",
+      "modality": "Híbrido",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32819/architect/",
+      "published_date": "2026-12-30",
+      "salary": "Dependent on experience",
+      "description": "We are looking for a skilled and enthusiastic, full-time architect to join our friendly team in our Brighton and Hove studio. Miller Bourne Architects is a practice of 16 people, based in open plan studios overlooking the sea on the coast in Hove. We work on projects ranging from £1M to £25M, predominantly in the education, residential, community and sporting sectors, and so experience in these sectors would be advantageous. New staff are expected to work in the office for an initial period, but following that, we offer hybrid working. Brighton and Hove is a fantastic place to live and work, being a vibrant and diverse city located close to the South Downs and is easily accessible from London. Key Responsibilities Work directly with clients, consultants, and contractors Run projects and leading design teams Ensure compliance with relevant UK building codes, standards, and regulations. Preparation and coordination of tender and construction documents. Presentations of design proposals at all stages Conduct site visits and inspections to monitor construction progress and quality. Maintain accurate project documentation and drawing registers. Skills, Qualifications and Experience RIBA",
+      "tools": "Revit, AutoCAD, Navisworks, SketchUp",
+      "affinity": 61,
+      "affinity_notes": "Herramientas: Revit, AutoCAD, Navisworks, SketchUp • Afín: Coordinación multidisciplinar • En Europa"
     },
     {
       "id": "bcb79106815d608b5bba99f065cd3b60",
@@ -2328,6 +2362,23 @@
       "affinity_notes": "Herramientas: Revit, BIM • Remoto (Worldwide)"
     },
     {
+      "id": "7c52cafdec9ced3b92abf519e867e19d",
+      "title": "BIM Modeler",
+      "company": "WSP en Colombia",
+      "location": "Bogota, D.C., Capital District, Colombia",
+      "region": "Colombia",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://co.linkedin.com/jobs/view/bim-modeler-at-wsp-en-colombia-4505091427",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "BIM Modeler - WSP en Colombia (Bogota, D.C., Capital District, Colombia). Búsqueda: Modelador BIM.",
+      "tools": "BIM",
+      "affinity": 51,
+      "affinity_notes": "Herramientas: BIM • En Colombia"
+    },
+    {
       "id": "42979800ad574303f0e68e809fa9058a",
       "title": "Modelador BIM",
       "company": "TELVAL SAS",
@@ -2736,6 +2787,23 @@
       "affinity_notes": "Herramientas: AutoCAD • Afín: Documentación técnica, Coordinación multidisciplinar, Fit-out / Comercial • En Europa"
     },
     {
+      "id": "9d70d833a63d52d4160eeb02813c1731",
+      "title": "Health Project Planner V",
+      "company": "CannonDesign",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/172158-health-project-planner-v",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "If you think your skills, experience and aspirations make you a good match for this position, we encourage you to apply. This position can be filled in our St. Louis, MO; Dallas, TX; Houston, TX offices. ABOUT THE ROLE You will perform in a lead high-level specialist role, as a subject matter expert on health projects, focused on team and client leadership, mentoring our people, and advancing the quality of our work. HERE'S WHAT YOU'LL DO Actively seek to further the state of the art within our industry and develop innovative solutions and responses as the needs of researchers evolve. Effectively collaborate with a project team to provide technical expertise in the programming and planning for projects. Lead user group meetings to collect and refine program needs and assess space utilization. Communicate planning concepts to project teams and owners, verbally and through graphic and written reports and work effectively with architectural designers to optimize plans that further owners’ goals and objectives. Translate planning concepts into comprehensible terms for clients, designers, and project team members. Lead the development, modification and/or review of planning concepts and",
+      "tools": "Revit",
+      "affinity": 46,
+      "affinity_notes": "Herramientas: Revit • Afín: Coordinación multidisciplinar • Remoto (Worldwide)"
+    },
+    {
       "id": "e20db565fff842545bffc3148f0633d7",
       "title": "Expression of Interest – Contractor Engagement – BIM Information Managers",
       "company": "Bakerhicks",
@@ -2904,6 +2972,23 @@
       "tools": "Revit",
       "affinity": 45,
       "affinity_notes": "Herramientas: Revit • En Colombia"
+    },
+    {
+      "id": "0105bd9cc2ccd9409e8c7d120e75c173",
+      "title": "Architect with 1-2 years experience or experienced Part II",
+      "company": "4SA",
+      "location": "Covent Garden, London (Greater), UK",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32822/architect-with-1-2-years-experience-or-experienced-part-ii/",
+      "published_date": "2026-12-30",
+      "salary": "£38,000. - £42, 000 depending on experience",
+      "description": "4SA is a small RIBA chartered practice that transforms existing heritage buildings into inspiring workplaces and homes through expert design, planning and conservation. We are now looking for an enthusiastic and proactive architect to join the team for the start of February THE ROLE You will be given responsibility to run projects from £500-£2M construction value as the lead project architect, and will work across all RIBA work stages. You will lead on technical detailing and contribute strong design thinking at every stage. You will work directly with clients, consultants and contractors to prepare coordinated drawings and specifications. ABOUT YOU — You are an ARB registered architect, with at least two years of UK experience post Part 3 (or an experienced Part 2 with 3-4 years experience and strong technical skills working towards their Part 3) — You have good design skills — You detail confidently and understand how new work should meet historic fabric. — You are familiar with the Building Safety Act and how it shapes design and delivery. — You are proficient in AutoCAD, InDesign and Photoshop. — You take initiative, are proactive and enjoy bringing a considered solution to the",
+      "tools": "AutoCAD, Adobe Suite",
+      "affinity": 44,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: AutoCAD, Adobe Suite • En Europa"
     },
     {
       "id": "a37e4a4d20e4e5ab73aef0d5a056bc5c",
@@ -3773,6 +3858,23 @@
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
+      "id": "a9e83f8997f30a2144619697a230e717",
+      "title": "Conservation Architect",
+      "company": "Penguin Recruitment",
+      "location": "Cambridgeshire, Cambridge, UK",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32824/conservation-architect/",
+      "published_date": "2026-12-30",
+      "salary": "£40000 - £48000 per annum + Company Benefits",
+      "description": "Conservation Architect Location: Cambridge Salary: £40-48,000 A long-established, award-winning architectural practice is seeking a talented Conservation Architect to join its growing Cambridge studio. Recognised for its creative, sustainable and technically assured approach to design, the practice works across the residential, healthcare, education and cultural sectors. This is an exciting opportunity to become part of a collaborative, forward-thinking team delivering high-quality projects from initial concept to completion. The successful candidate will lead conservation and repair work on historic buildings, bringing sensitive, well-considered design to heritage settings. This position is ideal for an accredited Conservation Architect with broad experience of historic building projects and a willingness to support and mentor colleagues. Benefits An employee-owned practice, offering the chance to share in its success. Studios in both Cambridge and Brighton. A varied portfolio covering different sectors, scales and historic periods. The opportunity to work on heritage-funded projects of national significance. A supportive and collaborative studio environment. The chance to mentor ",
+      "tools": "",
+      "affinity": 32,
+      "affinity_notes": "Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
       "id": "24a07758e59e54f2bdaa6c2e2af45182",
       "title": "Cloud Engineer (m/w/d)",
       "company": "Rewire",
@@ -4043,6 +4145,23 @@
       "tools": "",
       "affinity": 32,
       "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+    },
+    {
+      "id": "873489f716ddc322ef0ed6576d75a776",
+      "title": "Staff Platform Engineer",
+      "company": "hyperexponential",
+      "location": "London (hybrid)",
+      "region": "Europa",
+      "modality": "Híbrido",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hyperexponential/staff-platform-engineer-london-145055",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "About hyperexponential (hx) At hyperexponential, we're building the AI-powered platform that enables the world's most critical decisions in a £7 trillion industry, which risks to take, and how to price them. These are the decisions that shape real-world outcomes: whether rockets successfully launch into space, autonomous vehicles make it to market, or communities recover after major storms. Until now, insurance has been making billion-pound decisions using outdated tools. We're changing that. Our platform brings together data, AI, and human expertise to give insurers the fastest path from submission to decision - helping them move faster, act smarter, and take on more risk with confidence. Backed by a16z, Highland Europe, and Battery Ventures, we're scaling globally - already trusted by nearly 50 of the world's largest insurers, with zero churn and billions in premiums flowing through hx. What began as a single product in one market has rapidly evolved into a multi-product, multi-territory platform powering every stage of pricing and underwriting. AI is at the core of what we do - from building the world's first domain-specific AI peer programmer for insurance (think GitHub Copilot",
+      "tools": "",
+      "affinity": 31,
+      "affinity_notes": "Afín: Infraestructura / Obra pública, Fit-out / Comercial • En Europa"
     },
     {
       "id": "9aa1e5a6d290988c5c385552ff2abf4d",
@@ -4640,6 +4759,40 @@
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
+      "id": "f352e0869379de0f6118b1bcc856cd2a",
+      "title": "Engineering Manager - Risk Monitoring",
+      "company": "Alma",
+      "location": "Paris",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alma/engineering-manager-risk-monitoring-paris-220757",
+      "published_date": "2026-12-30",
+      "salary": "",
+      "description": "🧡 About Alma At Alma, we believe sustainable commerce depends on fair, well‑balanced trade. Because finance plays a pivotal role in business, our mission is to put it back in its rightful place - serving merchants and consumers. Our installment and deferred payment solutions help merchants boost sales by 20% or more, increase customer loyalty, and deliver a seamless shopping experience - without encouraging bad debt. As the buy now pay later leader in France and active in 10 European countries, we've empowered over +25,000 merchants and 10 million consumers. With 400+ Almakers and €100M+ ARR, Alma is scaling rapidly across Europe as a member of the Next40, and we're just getting started! 👐 About the team Risk Monitoring is a newly created squad dedicated to building and improving the systems that support Alma’s risk monitoring capabilities. You will join a squad made up of 4 engineers and 1 Product Manager, as its Engineering Manager. You will report directly to Paul Louis and work closely with Product, Engineering and other relevant stakeholders to align priorities, manage dependencies and deliver the squad’s roadmap. This position is a CDI based in Paris or open to full remote. 💼",
+      "tools": "",
+      "affinity": 29,
+      "affinity_notes": "Nivel Junior/0-3 años • En Europa"
+    },
+    {
+      "id": "9a3ead4ad9e1c6c3588eb0e60e8bca21",
+      "title": "Mechanical Engineer - Actuator Engineer",
+      "company": "Coprod",
+      "location": "Lausanne",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/mechanical-engineer-actuator-engineer-lausanne-163318",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "About coprod At coprod, we're building the hardware ecosystem that powers the next generation of robots. We design and develop high-performance robotic actuators: the backbone of modern robotic systems. From mechanical architecture and precision gearing to transmissions, structural components, and manufacturing, we take ownership of the entire design process. Our ambition is to develop world-class robotic components that push the boundaries of performance, reliability, and manufacturability. We're looking for mechanical engineers who want to tackle demanding engineering challenges and take products from their earliest concepts to real-world production. What You'll Work On You'll contribute to the development of our robotic actuators, with the opportunity to take ownership of complete mechanical subsystems and influence key architectural decisions. Your responsibilities will include: Design and develop high-performance robotic actuators, including gearboxes, transmissions, shafts, bearings, housings, and structural components. Contribute to the mechanical architecture of our products, balancing torque density, stiffness, efficiency, precision, reliability, weight, and cost. Perform ",
+      "tools": "",
+      "affinity": 29,
+      "affinity_notes": "Afín: Documentación técnica • En Europa"
+    },
+    {
       "id": "f3ce18789b4401501a9997dd3a7c3b83",
       "title": "Arquitecte Júnior",
       "company": "Vallribera Noray Arquitectes",
@@ -4723,6 +4876,23 @@
       "tools": "",
       "affinity": 29,
       "affinity_notes": "Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
+      "id": "155c5a70080fec6480fefbca5708296e",
+      "title": "Architect",
+      "company": "Reigate Architects Ltd",
+      "location": "Reigate, Surrey, UK",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "RIBA Jobs",
+      "url": "https://jobs.architecture.com/job/32818/architect/",
+      "published_date": "2026-12-30",
+      "salary": "Negotiable",
+      "description": "An exciting opportunity for for an accomplished, motivated and talented architect to join Reigate Architects, an established, profitable and friendly architectural practice, with the potential to become a business partner. A general architectural practice, we pride ourselves on providing a personal, professional service to our clients and delivering high-quality designs for a varied range of projects. We are seeking someone with significant, rounded experience who is passionate about architecture, confident in managing projects and client relationships, and keen to play an active role in the continued growth and development of the practice. We are not offering visa sponsorship with this position. For the right individual, there is the expectation to progress towards partnership and become an integral part of the future of the business. The ideal candidate will: Be a fully-qualified architect with a minimum of 10 years' professional experience Have strong design, technical and project management skills Be confident dealing directly with clients, consultants and contractors Be thoroughly conversant with UK planning and building regulations requirements Be commercially aware, proactiv",
+      "tools": "",
+      "affinity": 28,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "2253d3c6cacfcef02fde2cefed75ec8a",
@@ -5286,6 +5456,40 @@
       "affinity_notes": "Herramientas: AutoCAD, Civil 3D • Afín: Infraestructura / Obra pública • En Europa"
     },
     {
+      "id": "bb0e7d9e44fd5c2db7244f7c67941c99",
+      "title": "Embedded Firmware Engineer – Robotics & Embedded Systems",
+      "company": "Coprod",
+      "location": "Lausanne",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/embedded-firmware-engineer-robotics-embedded-systems-lausanne-29428",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "About coprod At coprod, we're building the hardware that powers the next generation of robotics. We're developing a complete ecosystem of high-performance robotic components, including actuators, sensors, power systems, embedded controllers, and communication interfaces. Each component is designed to work seamlessly with the others, enabling increasingly capable robotic systems. We take ownership of the entire development process, from hardware architecture and firmware development to integration, testing, and production. Our ambition is to develop world-class robotic hardware and firmware that push the boundaries of performance, reliability, and integration. We're looking for embedded firmware engineers with strong technical fundamentals, a deep understanding of microcontrollers, and a passion for developing reliable, efficient, and well-architected software that interacts directly with hardware. What You'll Work On You'll develop embedded firmware across our ecosystem of robotic components, with the opportunity to own complete firmware subsystems and influence key architectural decisions. Your responsibilities will include: Develop embedded firmware for sensors, power management ",
+      "tools": "",
+      "affinity": 25,
+      "affinity_notes": "En Europa"
+    },
+    {
+      "id": "c45db510da109aa0b2d8dcfa3c227a06",
+      "title": "Electronics Engineer - Embedded Hardware, Electronics Design",
+      "company": "Coprod",
+      "location": "Lausanne",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/electronics-engineer-embedded-hardware-electronics-design-lausanne-94087",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "About coprod At coprod, we're building the hardware that powers the next generation of robotics. We're developing a complete ecosystem of high-performance robotic components, from actuators and sensors to power distribution systems, embedded electronics, and communication interfaces. Each component is designed to work seamlessly with the others, enabling increasingly capable robotic systems. We take ownership of the entire development process, from initial architecture and component selection to hardware design, prototyping, testing, and manufacturing. Our ambition is to develop world-class robotic hardware that pushes the boundaries of performance, reliability, and integration. We're looking for electrical engineers with strong technical fundamentals, a passion for hardware development, and the ability to take ownership of complex electronic designs from concept to production. What You'll Work On You'll contribute to the development of a broad range of electronic systems for robotics, with the opportunity to own complete hardware subsystems and influence key architectural decisions. Your responsibilities will include: Design electronic hardware for robotics, including sensor syste",
+      "tools": "",
+      "affinity": 25,
+      "affinity_notes": "En Europa"
+    },
+    {
       "id": "c6d81dd4e31d1473d7dc114276ef763e",
       "title": "Internship Data Analytics",
       "company": "Amsterdam Music Harbour",
@@ -5745,6 +5949,23 @@
       "affinity_notes": "En Europa"
     },
     {
+      "id": "87ac1dc305947865e7e14ca6a476d796",
+      "title": "Stage PFE Ingénieur Géotechnique F/H",
+      "company": "Groupe Fondasol",
+      "location": "Avignon, Provence-Alpes-Côte d'Azur, France",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.fr/jobs/companies/groupe-fondasol/stage-pfe-ingenieur-geotechnique-f-h-avignon-163044",
+      "published_date": "2026-12-29",
+      "salary": "",
+      "description": "Vous cherchez à découvrir un métier apprenant qui fait sens ? A bénéficier d'un encadrement technique fort ? Rejoignez le Groupe Fondasol en tant qu'Ingénieur Stagiaire et entrez dans une dimension favorisant la synergie de ses métiers et mobilisant données du sous-sol et révolution digitale. Votre rôle ? En collaboration avec les Ingénieurs et votre tuteur : Vous participez à l'accompagnement de nos clients sur l’ensemble de leurs problématiques liées à la donnée du sous-sol , quels que soient le type de projet ou la mission géotechnique , ou en synergie avec les ingénieries du Groupe. Du terrain aux logiciels, vous découvrez la chaine d’essais, mobilisez les datas disponibles et les méthodes et outils de calculs les plus avancés pour optimiser le modèle du sous-sol , les préconisations techniques et les solutions de travaux associées . Quelles seront plus précisément vos missions ? Vous vous verrez confier des missions variées avec la prise en main progressive d'affaires : organisation du chantier d'investigations, suivi des forages et échange avec les équipes de forage, exploitation et synthèse des données géotechniques. Sous la supervision de votre tuteur : Vous participez aux ",
+      "tools": "AutoCAD",
+      "affinity": 24,
+      "affinity_notes": "Herramientas: AutoCAD • Afín: Infraestructura / Obra pública • En Europa"
+    },
+    {
       "id": "d842ad741d923cdeb2a7c2675d4402e2",
       "title": "Commercial Associate",
       "company": "Spruce",
@@ -6100,6 +6321,23 @@
       "tools": "",
       "affinity": 16,
       "affinity_notes": "Afín: Fit-out / Comercial • En Europa"
+    },
+    {
+      "id": "d45393845adb315b61c22a25a61415fb",
+      "title": "Projektarchitekt:in Wohnungsbau in Zürich",
+      "company": "MMMR Architekten",
+      "location": "Zürich, Switzerland",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "World-Architects",
+      "url": "https://www.world-architects.com/en/jobs/projektarchitektin-wohnungsbau-in-zürich",
+      "published_date": "2026-12-30",
+      "salary": "",
+      "description": "Projektarchitekt:in Wohnungsbau in Zürich at MMMR Architekten in Zürich, Switzerland.",
+      "tools": "",
+      "affinity": 13,
+      "affinity_notes": "En Europa"
     },
     {
       "id": "e47488d2b32519479a3bbe3ed59ce170",
