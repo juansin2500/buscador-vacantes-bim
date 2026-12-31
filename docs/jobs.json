@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30 12:47 UTC",
+  "generated_at": "2026-12-31 12:47 UTC",
   "stats": {
-    "total": 461,
+    "total": 468,
     "tools": [
       "Revit",
       "BIM",
@@ -20,15 +20,15 @@
       "Grasshopper"
     ],
     "last_run": {
-      "id": 26,
-      "started_at": "2026-12-30 12:45:27",
-      "finished_at": "2026-12-30 12:47:49",
+      "id": 27,
+      "started_at": "2026-12-31 12:45:30",
+      "finished_at": "2026-12-31 12:47:56",
       "status": "completed",
-      "total_scanned": 1336,
-      "total_saved": 134,
-      "total_new": 14,
-      "total_discarded": 1202,
-      "summary": "Escaneadas: 1336 | Aceptadas: 134 (Nuevas: 14) | Descartadas: 1202 | LinkedIn: 47, RIBA Jobs: 38, World-Architects: 33, Archinect: 1, Arbeitnow: 10, RemoteOK: 0, Remotive: 0, Jobicy: 5, Himalayas: 0"
+      "total_scanned": 1314,
+      "total_saved": 130,
+      "total_new": 7,
+      "total_discarded": 1184,
+      "summary": "Escaneadas: 1314 | Aceptadas: 130 (Nuevas: 7) | Descartadas: 1184 | LinkedIn: 43, RIBA Jobs: 37, World-Architects: 32, Archinect: 1, Arbeitnow: 10, RemoteOK: 0, Remotive: 0, Jobicy: 7, Himalayas: 0"
     }
   },
   "jobs": [
@@ -2090,6 +2090,23 @@
       "affinity_notes": "Herramientas: Revit, BIM • En Colombia"
     },
     {
+      "id": "387e066319e11de4aa3b3f1eb12d7830",
+      "title": "Engineering Manager - Mission Critical Systems Integration",
+      "company": "Upchurch",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/173733-engineering-manager-mission-critical-systems-integration",
+      "published_date": "2026-12-31",
+      "salary": "",
+      "description": "Company Overview Upchurch is a rapidly growing , full-service building engineering company providing mechanical, plumbing, HVAC, and electrical services across the southeastern United States. Founded in 1970 and headquartered in Horn Lake, MS, Upchurch has grown through both organic expansion and strategic acquisitions , establishing a strong reputation for quality, reliability, and service excellence. We offer end-to-end solutions—from design and installation to ongoing maintenance and emergency support— helping clients maximize building performance, energy efficiency, and equipment lifespan . Position Summary Upchurch Services is a national mechanical, electrical, and building-technology services company — Better Buildings. Better Lives. Our newest division, Mission Critical Systems Integration (MCSI) , delivers building automation (BMS) and electrical power monitoring (EPMS) systems for hyperscale data centers — today with more than $91 million in active delivery across four regions for the world's largest cloud provider, and a nine-figure pipeline behind it. MCSI is in the middle of a deliberate transformation: from a field-based installation contractor to a full-scope master s",
+      "tools": "Revit, AutoCAD",
+      "affinity": 54,
+      "affinity_notes": "Nivel Junior/0-3 años • Herramientas: Revit, AutoCAD • Remoto (Worldwide)"
+    },
+    {
       "id": "3d8381f6d852f57023774316e55ec9b0",
       "title": "Junior Architect",
       "company": "Sohohouseco",
@@ -2566,6 +2583,23 @@
       "affinity_notes": "Herramientas: BIM, Civil 3D • Afín: Documentación técnica, Coordinación multidisciplinar, Infraestructura / Obra pública • Remoto (Colombia)"
     },
     {
+      "id": "9a6cebcbbd8a52c098a31ce18b9974e5",
+      "title": "COORDINADOR BIM | DATA CENTER MADRID",
+      "company": "Carbonell Figueras",
+      "location": "Madrid, Community of Madrid, Spain",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://es.linkedin.com/jobs/view/coordinador-bim-data-center-madrid-at-carbonell-figueras-4506522505",
+      "published_date": "2026-12-30",
+      "salary": "",
+      "description": "COORDINADOR BIM | DATA CENTER MADRID - Carbonell Figueras (Madrid, Community of Madrid, Spain). Búsqueda: BIM Coordinator.",
+      "tools": "BIM",
+      "affinity": 49,
+      "affinity_notes": "Herramientas: BIM • En Europa"
+    },
+    {
       "id": "f8ccb9bb5a0ff07a83b2e1433044a296",
       "title": "COORDINADOR BIM | DATA CENTER GETAFE",
       "company": "Carbonell Figueras",
@@ -2730,7 +2764,7 @@
       "url": "https://es.linkedin.com/jobs/view/arquitecto-junior-documentaci%C3%B3n-t%C3%A9cnica-gr%C3%A1fica-at-universia-espa%C3%B1a-4503817747",
       "published_date": "2026-12-23",
       "salary": "",
-      "description": "Arquitecto Junior - Documentación Técnica & Gráfica - Universia España (Colmenar Viejo, Community of Madrid, Spain). Búsqueda: Junior Architect.",
+      "description": "Buscamos un arquitecto junior, titulado o con poca experiencia, con ganas de trabajar, aprender y crecer profesionalmente. Te incorporarás a nuestro equipo y participarás desde el primer día en proyectos reales, acompañado/a por arquitectos con experiencia que te guiarán en el desarrollo técnico y en la gestión de proyectos. El puesto es a tiempo completo y en formato híbrido: trabajarás en nuestras oficinas de Colmenar Viejo y podrás trabajar desde casa algunos días a la semana. Responsabilidades Colaborar en la redacción de proyectos de edificación de obra nueva y de proyectos de implantación de actividad: planos, memorias, mediciones y apoyo en el dimensionado de instalaciones, bajo la supervisión del director técnico. Preparar documentación gráfica y técnica: plantas, secciones, detalles constructivos y modelos 3D. Acompañar al equipo en visitas de obra para conocer de primera mano el proceso constructivo.",
       "tools": "",
       "affinity": 47,
       "affinity_notes": "Nivel Junior/0-3 años • Afín: Documentación técnica • En Europa"
@@ -2849,7 +2883,7 @@
       "url": "https://jobs.architecture.com/job/32778/project-architect/",
       "published_date": "2026-12-06",
       "salary": "£38000 - £45000 per annum + plus benefits",
-      "description": "Job Title: Project Architect Ref: BM427 Location: Harrogate Salary: £38,000 - £45,000 This is a fantastic opportunity to join one of Yorkshire's leading RIBA chartered practices who offer award-winning design services to the retail, commercial, and logistics sectors. They are on the lookout for an experienced job running Project Architect to join their growing team in Harrogate. Benefits for the role of Project Architect include: Highly competitive salary Contributory pension scheme Hybrid working Generous holiday allowance Professional development Personal development Duties for the role of Project Architect include: Manage and deliver projects from inception through to completion Produce detailed project information for all RIBA stages Work alongside the design team on day-to-day project information Liaise with main contractors and sub-contractor teams Attend design team meetings and site visits Skills and experience for the role of Project Architect: ARB registered Strong post RIBA Part 3 qualification experience as an Architect within a UK practice Proficiency with Revit is desirable Experience managing projects across various sectors Previous experience managing a small team J",
+      "description": "Job Title: Project Architect Ref: BM456 Location: Birmingham Salary: £38,000 - £45,000 This is a fantastic opportunity to join one the West Midlands leading RIBA chartered practice who provide award-winning expertise to the commercial, education, and healthcare sectors. They are on the lookout for an experienced, job running Project Architect to join their Birmingham studio Benefits for the role of Project Architect include: Highly competitive salary Generous holiday allowance Hybrid working Contributory pension scheme Professional development Personal development Duties for the role of Project Architect include: Lead on design development across all RIBA work stages Undertake site visits and surveys to ensure compliance is achieved Liaise with clients, other members of multidisciplined teams and contractors Prepare and develop planning scheme to detailed construction drawings Produce technical specifications, tender, and working drawing packages Ensure high quality delivery of producing drawings Skills and experience for the role of Project Architect: ARB registered Strong Post RIBA Part 3 Qualification experience as an Architect within a UK practice Proficiency with Revit Job Run",
       "tools": "Revit",
       "affinity": 46,
       "affinity_notes": "Herramientas: Revit • Afín: Fit-out / Comercial • En Europa"
@@ -3399,6 +3433,40 @@
       "affinity_notes": "Herramientas: BIM • Remoto (Worldwide)"
     },
     {
+      "id": "31ad553e5bd7e4e9f2cf4baf1c261c81",
+      "title": "BIM modelleur",
+      "company": "WSP in the Netherlands",
+      "location": "Arnhem-Nijmegen Region",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "LinkedIn",
+      "url": "https://nl.linkedin.com/jobs/view/bim-modelleur-at-wsp-in-the-netherlands-4339833574",
+      "published_date": "2026-11-29",
+      "salary": "",
+      "description": "BIM modelleur - WSP in the Netherlands (Arnhem-Nijmegen Region (Remote)). Búsqueda: BIM Modeler.",
+      "tools": "BIM",
+      "affinity": 37,
+      "affinity_notes": "Herramientas: BIM • Remoto (Worldwide)"
+    },
+    {
+      "id": "60c1e2e28208f66cfde22749c4664ced",
+      "title": "Electrical Engineer - Wiring & Assembly",
+      "company": "Oxa",
+      "location": "Oxford",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/oxa/electrical-engineer-wiring-assembly-oxford-167442",
+      "published_date": "2026-12-30",
+      "salary": "",
+      "description": "At Oxa, we're building the future of Industrial Mobile Autonomy (IMA) and are in the market for new talent. Oxa’s customers are the operators of some of the world's largest industrial facilities. Our technology transforms existing industrial vehicles into intelligent autonomous fleets, unlocking new levels of productivity, safety, and performance. ‘The phone in your hand, the coffee on your desk, the shirt on your back - they all moved through a web of ports (air and sea), distribution yards and manufacturing hubs. This is the invisible circulatory system of global trade, and it relies entirely on a relentless, repetitive shuffle of goods. Towing. This towing task happens in complex, commerce-critical industrial environments. Here, having self driving technology “do the driving” delivers immediate, measurable impact. IMA will revolutionise the movement of goods across the world's ports, airports, and yards. You can be part of that as an Oxbot’ ‘Paul Newman - Founder and CEO’ Our Products: Our products are built on four core technology pillars which come together to build a complete system: Oxa Ware – Our modular autonomy hardware systems for consistent and repeatable integration of",
+      "tools": "AutoCAD",
+      "affinity": 36,
+      "affinity_notes": "Herramientas: AutoCAD • Afín: Infraestructura / Obra pública • En Europa"
+    },
+    {
       "id": "1e94c24147c9cb493a43bd0c2078ccda",
       "title": "Associate Architect",
       "company": "Penguin Recruitment",
@@ -3414,6 +3482,23 @@
       "tools": "",
       "affinity": 36,
       "affinity_notes": "Nivel Junior/0-3 años • Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
+      "id": "f9ea719d676d4d062c79cac641fd8561",
+      "title": "Network Automation Engineer (EU)",
+      "company": "Megaport",
+      "location": "United Kingdom",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/megaport/network-automation-engineer-eu-united-kingdom-61174",
+      "published_date": "2026-12-31",
+      "salary": "",
+      "description": "About Megaport We’re not your typical tech company - and don’t want to be. Megaport’s global automated infrastructure platform has transformed the way businesses connect to the cloud, data centers, and each other. We did it by combining the world’s largest Network as a Service (NaaS) platform and the bare-metal compute capabilities of our Latitude.sh subsidiary with object, block, and file storage. We’re publicly listed on the Australian Securities Exchange and partnered with the biggest names in tech like Amazon, Microsoft, Google, and more. Headquartered in Brisbane with a crew of over 600 people spread across Asia-Pacific, Europe, and the Americas, our employees enjoy an environment that is collaborative, supportive, and (actually) fun. Our Team Culture We’re a team of problem solvers, pixel pushers, code slingers, and cloud fanatics. Culture is more than a poster on the wall here - collaboration beats hierarchy, curiosity fuels our growth, and everyone’s voice matters. We take our work seriously, but not ourselves. We work across time zones to execute on our global vision, trust each other to get things done, and never compromise our values for commercial gain. Most importantly",
+      "tools": "",
+      "affinity": 35,
+      "affinity_notes": "Nivel Junior/0-3 años • Afín: Infraestructura / Obra pública, Fit-out / Comercial • En Europa"
     },
     {
       "id": "fe6956b2fde70c33a902f7812d3f9ea2",
@@ -3581,23 +3666,6 @@
       "published_date": "2026-11-30",
       "salary": "",
       "description": "BIM-Modelleerder - InterStep (Arnhem, Gelderland, Netherlands). Búsqueda: BIM Modeler.",
-      "tools": "BIM",
-      "affinity": 35,
-      "affinity_notes": "Herramientas: BIM • En Europa"
-    },
-    {
-      "id": "31ad553e5bd7e4e9f2cf4baf1c261c81",
-      "title": "BIM modelleur",
-      "company": "WSP in the Netherlands",
-      "location": "Arnhem-Nijmegen Region",
-      "region": "Europa",
-      "modality": "Presencial",
-      "language": "Inglés",
-      "source": "LinkedIn",
-      "url": "https://nl.linkedin.com/jobs/view/bim-modelleur-at-wsp-in-the-netherlands-4339833574",
-      "published_date": "2026-11-29",
-      "salary": "",
-      "description": "BIM modelleur - WSP in the Netherlands (Arnhem-Nijmegen Region). Búsqueda: BIM Modeler.",
       "tools": "BIM",
       "affinity": 35,
       "affinity_notes": "Herramientas: BIM • En Europa"
@@ -4368,6 +4436,23 @@
       "affinity_notes": "Nivel Junior/0-3 años • Remoto (Worldwide)"
     },
     {
+      "id": "3b67c68ec4b6278cfa714af17ea0add6",
+      "title": "Mission Integration Engineer",
+      "company": "webAI",
+      "location": "USA (Remote)",
+      "region": "Worldwide",
+      "modality": "Remoto",
+      "language": "Inglés",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/173636-mission-integration-engineer",
+      "published_date": "2026-12-30",
+      "salary": "",
+      "description": "About Us: At webAI we firmly believe that the future of AI lies in distributed processing at the edge, bringing computation closer to the source of data generation. Our mission is to build a future where local and private is the default, servers and data centers are optional. Where valuable data and intellectual property remain entirely private, enabling the deployment of large-scale AI models directly on standard consumer hardware without compromising the information embedded within those models. We are developing an end-to-end platform that is secure, scalable, and fully under the control of our users, empowering enterprises with AI that understands their unique business. About the Role: We are seeking a Mission Integration Engineer to support our Public Sector initiatives focused on building and optimizing production ready systems for secure and distributed environments. This role will demand a high degree of ownership and the engineers that we hire will be expected to work on a variety of domains including, but not limited to, system design, full-stack, networking, and infrastructure. You will be responsible for developing and productionizing our software solutions into scalabl",
+      "tools": "",
+      "affinity": 30,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
+    },
+    {
       "id": "047e0a6e673ae4c54e3c2ae7cb063548",
       "title": "Staff Engineer, Data & ML Infrastructure",
       "company": "Motional",
@@ -4759,6 +4844,23 @@
       "affinity_notes": "Afín: Infraestructura / Obra pública • Remoto (Worldwide)"
     },
     {
+      "id": "88e4988c4db4037affa71bbf04f4f5dd",
+      "title": "Data Engineering Lead / Manager",
+      "company": "ManyPets",
+      "location": "London, England, United Kingdom",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/manypets/data-engineering-lead-manager-london-303117",
+      "published_date": "2026-12-30",
+      "salary": "",
+      "description": "About us We love pets - which is why we're on a mission to make the world a better place for pets and their parents. We offer pet insurance policies with generous pet health benefits that are designed with their needs in mind. We've helped half a million pets stay happy and healthy since 2017 - and many more customers throughout the world are joining us every day. Our company is respectful, fun-loving and passionate about pets and their wellbeing. Throughout our business you'll meet people who think differently, aim for impact, and love to try new things. Want to join our pack? Join us. Love every moment. Love ManyPets. We are seeking a highly capable Senior Data Engineering Lead / Manager to guide and develop our Data Platform team within a dynamic UK insurance company. This role blends hands on technical leadership with emerging people management responsibilities, making it ideal for someone looking to progress into a full Engineering Manager role. You will lead a team of four data engineers (2 Senior, 2 Data Engineers), shaping the technical direction of our GCP based platform while ensuring high quality delivery across multiple workstreams. You will design and implement scalabl",
+      "tools": "",
+      "affinity": 29,
+      "affinity_notes": "Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
       "id": "f352e0869379de0f6118b1bcc856cd2a",
       "title": "Engineering Manager - Risk Monitoring",
       "company": "Alma",
@@ -4876,6 +4978,23 @@
       "tools": "",
       "affinity": 29,
       "affinity_notes": "Afín: Coordinación multidisciplinar • En Europa"
+    },
+    {
+      "id": "65df2cab27f21a10b54a9e713ac917fa",
+      "title": "Cybersecurity Engineer - Threat Modelling",
+      "company": "Janestreet",
+      "location": "London",
+      "region": "Europa",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/janestreet/cybersecurity-engineer-threat-modelling-london-39265",
+      "published_date": "2026-12-31",
+      "salary": "",
+      "description": "<h3>About the Position</h3> <p>We're looking for a hands-on Cybersecurity Engineer to join our Cybersecurity team to strengthen the security posture of our applications, data, infrastructure, and processes.</p> <p>The role combines both hands-on technical expertise to uncover and remediate vulnerabilities and people skills to partner with various teams across the firm, guide teams to analyze the security implications of design decisions and guide them to build security into their applications from the ground up.</p> <p>The role will leverage your hands-on offensive background to identify threats and require you to dive deep into the technical details and help build tailored security solutions and develop creative approaches to complex challenges. This role will require practical threat modeling skills and the ability to translate security principles into concrete architectural improvements.</p> <p>The role also involves having conversations with system owners who understand their applications but may not recognize potential exploits, partnering with them to identify and help resolve vulnerabilities, and balancing tradeoffs between security controls and business requirements.</p> <p",
+      "tools": "",
+      "affinity": 28,
+      "affinity_notes": "Afín: Infraestructura / Obra pública • En Europa"
     },
     {
       "id": "155c5a70080fec6480fefbca5708296e",
